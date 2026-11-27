@@ -99,6 +99,8 @@ const CareerFactBase = z.object({
 
 /** 最高官 / 末任：有值写 office（category 可选），无值写 status=unknown + note。 */
 export const CareerFactSchema = CareerFactBase.superRefine(factChecks);
+/** 官职分类使用 OFFICE_BANDS，禁止混入 final_category 的旧词表。 */
+export const OfficeFactSchema = CareerFactBase.extend({ category: z.enum(OFFICE_BANDS).optional() }).superRefine(factChecks);
 /** 去向：category 取 LIFE_PATHS。 */
 export const WhereaboutsFactSchema = CareerFactBase.extend({ category: z.enum(LIFE_PATHS).optional() }).superRefine(factChecks);
 /** 死亡：category 取 DEATH_EVENTS。 */
@@ -112,8 +114,8 @@ export const CareerSchema = z.object({
   final_office: z.string().optional(), // 旧字段：官职、去向或死亡混用，只读；不得据此推导下面四维
   final_category: z.enum(CAREER_FINAL_CATEGORIES).optional(),
   // 四维事实（v1）：字段缺省 = 尚未迁移，不能从 final_* 自动填。
-  highest: CareerFactSchema.optional(),
-  last: CareerFactSchema.optional(),
+  highest: OfficeFactSchema.optional(),
+  last: OfficeFactSchema.optional(),
   whereabouts: WhereaboutsFactSchema.optional(),
   death: DeathFactSchema.optional(),
 });

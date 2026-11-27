@@ -1,34 +1,53 @@
 id: z0593
 name: 金榜
+zi: 蕊中
+hao: 檠斋
 dynasty: qing
 exam_year: 1772
 reign: 乾隆三十七年
+birth_year: 1735
+death_year: 1801
 native_hist: 安徽省徽州府歙县
 native_modern: 安徽省黄山市歙县
 ke_ci: 乾隆三十七年壬辰科
-bio_short: 清1772 年状元。本档为 CBDB 骨架档（DB21 批次·第二批），仅收录 CBDB 有据的入仕、任职与卒年条目，叙事性内容待补。
+bio_short: 乾隆三十七年状元，歙县人，官止翰林院修撰而久不迁。经学家：师承江永，与戴震同门，礼学造诣深湛，著《礼笺》十卷——清代朴学名家「金榜」与状元金榜为同一人。
 tags:
-  - DB21骨架档
+  - 礼笺
+  - 江永门人
+  - 与戴震同门
 events:
   - year: 1772
     type: 夺魁
     title: 乾隆三十七年壬辰科状元
-    description: 'CBDB 入仕记录：examination: jinshi，科年与本站名录一致。'
-    source_id: s0010
+    description: 歙县人。乾隆三十七年殿试一甲第一，授翰林院修撰，此后久不升迁。
+    source_id: s0064
     evidence: secondary
-  - year: 1777
-    type: 升迁
-    title: 典試
-    description: CBDB 任职表首条。
-    source_id: s0010
+  - year_label: 平生
+    precision: range
+    type: 著作
+    title: 礼学名家，著《礼笺》十卷
+    description: 师承婺源江永，与戴震同门。专精三礼之学，著《礼笺》十卷，融会郑玄注与宋儒之说而断以己意，为清代礼学要籍。官止修撰，学问名世。嘉庆六年卒，年六十七。
+    source_id: s0064
     evidence: secondary
-  - year: 1801
-    type: 卒
-    title: 卒
-    description: 享年 67（CBDB 记载）。
-    source_id: s0010
-    evidence: secondary
+career:
+  highest:
+    office: 翰林院修撰
+    category: 翰林文教
+    source_id: s0064
+    note: 久不升迁
+  last:
+    office: 翰林院修撰
+    source_id: s0064
+    note: 以修撰终
+  whereabouts:
+    status: unknown
+    note: 晚年居乡著述，未见明确致仕记载
+  death:
+    category: 待核
+    year: 1801
+    precision: circa
+    source_id: s0064
+    note: 嘉庆六年卒，年六十七
 research_status: compiled
-research_checked_at: '2026-10-24'
-research_note: '本档由 CBDB 骨架生成（DB21 批次·第二批）：入仕（examination: jinshi）、任职、卒年均据 CBDB 数据库条目挂 s0010。夺魁名次断言不写 rank_detail（CBDB 只载「进士及第」不载名次）。叙事、籍贯考据与正史复核待后续批次。'
-cbdb_id: 83020
+research_checked_at: '2026-10-25'
+research_note: 2026-10-25 A1 批1 考据（清朝状元列表 + 徽州状元史料交叉，B 级）。字号蕊中、檠斋取通行记载。《礼笺》为通行学术史所载，evidence 维持 secondary。

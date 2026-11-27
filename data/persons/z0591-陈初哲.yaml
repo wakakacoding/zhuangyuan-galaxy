@@ -1,34 +1,53 @@
 id: z0591
 name: 陈初哲
+zi: 在初
 dynasty: qing
 exam_year: 1769
 reign: 乾隆三十四年
+birth_year: 1736
+death_year: 1787
 native_hist: 江苏省苏州府元和县
 native_modern: 江苏省苏州市
 ke_ci: 乾隆三十四年己丑科
-bio_short: 清1769 年状元。本档为 CBDB 骨架档（DB21 批次·第二批），仅收录 CBDB 有据的入仕、任职与卒年条目，叙事性内容待补。
+bio_short: 乾隆三十四年状元，苏州元和人，官至湖北荆宜施道道员兼管荆关税务监督。卒年五十二。仕履细节史传不详。
 tags:
-  - DB21骨架档
+  - 荆宜施道
 events:
   - year: 1769
     type: 夺魁
     title: 乾隆三十四年己丑科状元
-    description: 'CBDB 入仕记录：examination: jinshi，科年与本站名录一致。'
-    source_id: s0010
+    description: 元和人，字在初。乾隆三十四年殿试一甲第一，授翰林院修撰。
+    source_id: s0064
     evidence: secondary
-  - year: 1775
+  - year_label: 夺魁后
+    precision: range
     type: 升迁
-    title: 同考官
-    description: CBDB 任职表首条。
-    source_id: s0010
+    title: 外放荆宜施道
+    description: 仕至湖北荆宜施道道员，兼管荆关税务监督。卒于乾隆五十二年，年五十二。中间仕履方志无详载，留待核补。
+    office: 湖北荆宜施道
+    rank_grade: 4.0
+    estimated: true
+    source_id: s0064
     evidence: secondary
-  - year: 1787
-    type: 卒
-    title: 卒
-    description: 享年 51（CBDB 记载）。
-    source_id: s0010
-    evidence: secondary
+career:
+  highest:
+    office: 湖北荆宜施道道员
+    category: 地方
+    source_id: s0064
+    note: 正四品道员
+  last:
+    office: 湖北荆宜施道
+    source_id: s0064
+    note: 所见终官
+  whereabouts:
+    status: unknown
+    note: 无致仕记载
+  death:
+    category: 待核
+    year: 1787
+    precision: circa
+    source_id: s0064
+    note: 乾隆五十二年卒，年五十二
 research_status: compiled
-research_checked_at: '2026-10-24'
-research_note: '本档由 CBDB 骨架生成（DB21 批次·第二批）：入仕（examination: jinshi）、任职、卒年均据 CBDB 数据库条目挂 s0010。夺魁名次断言不写 rank_detail（CBDB 只载「进士及第」不载名次）。叙事、籍贯考据与正史复核待后续批次。'
-cbdb_id: 68818
+research_checked_at: '2026-10-25'
+research_note: 2026-10-25 A1 批1 考据（清朝状元列表 + Wikiwand 苏州状元条，B 级）。史料单薄，如实留白。

@@ -1,34 +1,75 @@
 id: z0439
 name: 普颜不花
+zi: 希古
 dynasty: yuan
 exam_year: 1345
-reign: 至正五
+reign: 至正五年
 native_hist: 蒙古
-native_modern: ""
-ke_ci: 至正五年右榜进士
-bio_short: 蒙古人。至正五年右榜进士第一。累迁淮南行省平章政事。守益都，城破死。右榜是蒙古、色目人的榜，不是汉人榜。
-tags: []
+ke_ci: 至正五年乙酉科（右榜）
+rank_detail: 一甲第一名（右榜）
+bio_short: 至正五年右榜状元——由国子生「登右榜进士第一人」，蒙古氏，右榜为蒙古色目人之榜。倜傥有大志。建宁经略江南，同僚皆夜遁，独曰「我承制来此，去将何之？誓与此城同存亡耳」，筑瓮城拒战六十四日大败贼众。官至知枢密院事、平章山东行省，守御益都。城陷，平章保保出降；拜母曰「儿忠孝不能两全，有二弟当为终养」，趋官舍坐堂上，主将召之再三不往，面缚不屈：「我元朝进士，官至极品，臣各为其主。」死之。妻阿鲁真携女眷阖门赴井，满门忠烈。
+tags:
+  - 右榜第一
+  - 誓与城存亡
+  - 益都殉国
+  - 满门忠烈
 events:
   - year: 1345
-    type: 中举
-    title: 传为1345年进士第一
-    description: 元史卷 196 忠义传。名次取本传，本轮未逐字核录。
+    type: 夺魁
+    title: 至正五年乙酉科右榜状元
+    description: 蒙古氏，倜傥有大志。至正五年由国子生登右榜进士第一人，授翰林修撰，调河南行省员外郎。（右榜为蒙古、色目人之榜）
     source_id: s0057
-    evidence: secondary
+    evidence: primary
+  - year_label: 至正十一—十六年
+    precision: range
+    type: 升迁
+    title: 江西战守却徐寿辉
+    description: 迁江西行省左右司郎中。蕲黄徐寿辉来寇，普颜不花战守之功为多。十六年除江西廉访副使；召还授益都路达鲁花赤，迁山东廉访使，再转为中书参知政事。
+    office: 中书参知政事
+    rank_grade: 2.5
+    estimated: true
+    source_id: s0057
+    evidence: primary
+  - year: 1358
+    type: 升迁
+    title: 建宁誓与城存亡，拒战六十四日
+    description: 十八年诏与治书侍御史李国凤同经略江南。至建宁，陈友谅遣邓克明来寇，平章阿鲁温沙等皆夜遁，国凤分镇延平城陷遁去。普颜不花曰：「我承制来此，去将何之？誓与此城同存亡耳。」命筑各门瓮城，前后拒战六十四日，既而大败贼众。
+    source_id: s0057
+    evidence: primary
+  - year: 1367
+    type: 卒
+    title: 益都城陷，不屈死之
+    description: 明年召还授山东宣慰使，再转知枢密院事、平章山东行省，守御益都。大明兵压境，捍城力战。城陷而平章政事保保出降；还告其母曰：「儿忠孝不能两全，有二弟，当为终养。」拜母趋官舍坐堂上，主将素闻其贤召之再三不往；既而面缚之，曰：「我元朝进士，官至极品，臣各为其主。」不屈，死之。
+    source_id: s0057
+    evidence: primary
+  - year_label: 阖门殉难
+    precision: range
+    type: 轶事
+    title: 妻阿鲁真率女眷赴井，满门忠烈
+    description: 先是其妻阿鲁真历呼家人告之曰：「我夫受国恩，我亦封齐国夫人，今事至此，唯有死耳。」已而二弟之妻各抱幼子及婢妾溺舍南井死；比阿鲁真欲下，井填咽不可容，遂抱子投舍北井。其女及妾女、孙女皆随溺焉。
+    source_id: s0057
+    evidence: primary
 career:
   highest:
-    office: 平章政事
+    office: 知枢密院事、平章山东行省
+    category: 宰辅与执政
+    year_label: 至正二十六年
     source_id: s0057
-    note: 本传所记最高官
+    note: 本传明文「再转知枢密院事、平章山东行省」；旧档记「淮南行省平章政事」与本传不合，已纠正
   last:
-    office: 平章政事
+    office: 平章山东行省（守御益都殉国）
+    year_label: 至正二十七年
     source_id: s0057
-    note: 本传所记终官
+    note: 城陷不屈死之
   whereabouts:
     status: unknown
-    note: 材料只记官历，未见致仕或归里的记载
+    note: 终身仕宦至殉国，无归隐记载
   death:
-    status: unknown
-    note: 卒年没有可靠记载
+    category: 殉职或死事
+    year: 1367
+    precision: circa
+    source_id: s0057
+    note: 本传「不屈，死之」；益都城破在至正二十七年末（1367），旧档系 1368 待核——卒年从城破之役
 research_status: compiled
-research_checked_at: "2026-10-21"
+research_checked_at: '2026-10-25'
+research_note: 2026-10-25 A1 批1 本传逐字核录（元史卷196 忠义传，维基文库 zh-hans）；「登右榜进士第一人」为夺魁明文。旧档「累迁淮南行省平章政事」「卒年 1368」两处与本传文义不合，已按本传改为「知枢密院事、平章山东行省」与 1367（城破之役跨年末）。

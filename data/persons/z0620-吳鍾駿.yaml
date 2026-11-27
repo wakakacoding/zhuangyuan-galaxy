@@ -1,34 +1,83 @@
 id: z0620
 name: 吳鍾駿
+zi: 崧甫
+hao: 晴舫
 dynasty: qing
 exam_year: 1832
 reign: 道光十二年
+birth_year: 1798
+death_year: 1853
 native_hist: 江苏省苏州府吴县
 native_modern: 江苏省苏州市
-ke_ci: 道光十二年壬辰科
-bio_short: 清1832 年状元。本档为 CBDB 骨架档（DB21 批次·第二批），仅收录 CBDB 有据的入仕、任职与卒年条目，叙事性内容待补。
+ke_ci: 道光十二年壬辰恩科
+bio_short: 道光十二年恩科状元，吴县人。从叔父吴廷琛为嘉庆七年状元，一门叔侄状元。少贫，课徒为生；北上会试途中倾资为亡兄治丧，亲友集资始得成行。授修撰，历福建、浙江学政，官至礼部左侍郎。咸丰初上疏请慎择州县，得施行。咸丰三年再任福建学政，卒于任，年五十六。
 tags:
-  - DB21骨架档
+  - 叔侄状元
+  - 礼部左侍郎
+  - 福建学政
 events:
   - year: 1832
     type: 夺魁
-    title: 道光十二年壬辰科状元
-    description: 'CBDB 入仕记录：examination: jinshi，科年与本站名录一致。'
-    source_id: s0010
+    title: 道光十二年壬辰恩科状元
+    description: 吴县人。道光二年中举，以课徒为生，受聘为江苏巡抚梁章钜幕宾。十一年冬北上，途闻兄丧，尽出川资为治丧，次年亲友集资始得成行。道光十二年为宣宗五旬万寿特开恩科，殿试一甲第一，授翰林院修撰。
+    source_id: s0064
     evidence: secondary
-  - year: 1834
+  - year_label: 道光十四—二十三年
+    precision: range
     type: 升迁
-    title: 鄉試考官
-    description: CBDB 任职表首条。
-    source_id: s0010
+    title: 两主乡试，两督学政
+    description: 道光十四年主福建乡试，十五年主湖南乡试。十七年以修撰提督福建学政，任内迁国子监司业、右中允、洗马。二十年升侍讲，次年升侍读，任国子监祭酒。二十三年升内阁学士。
+    office: 内阁学士
+    rank_grade: 2.5
+    estimated: true
+    source_id: s0064
+    evidence: secondary
+  - year_label: 道光二十四—二十九年
+    precision: range
+    type: 升迁
+    title: 礼部左侍郎，再督浙江学
+    description: 道光二十四年出任浙江学政，视学提出为学六条：治经商汉学，讨论诸儒说经，以形声训诂为穷经根抵，以《史记》《汉书》为经传羽翼。二十七年充殿试读卷官。二十九年转礼部左侍郎，再提督浙江学政。
+    office: 礼部左侍郎
+    rank_grade: 2.0
+    estimated: true
+    source_id: s0064
+    evidence: secondary
+  - year: 1850
+    type: 升迁
+    title: 请慎择州县
+    description: 咸丰即位，诏求直言。鍾駿上疏请慎择州县以肃吏治，得施行。
+    office: 礼部左侍郎
+    source_id: s0064
     evidence: secondary
   - year: 1853
     type: 卒
-    title: 卒
-    description: 享年 55（CBDB 记载）。
-    source_id: s0010
+    title: 咸丰三年卒于福建学政任
+    description: 咸丰二年再任浙江学政，旋调福建学政。咸丰三年卒于任，年五十六。平生喜藏书，买不起则借抄，著作未见传本。
+    office: 福建学政
+    source_id: s0064
     evidence: secondary
+career:
+  highest:
+    office: 礼部左侍郎
+    category: 部院
+    year_label: 道光二十九年
+    source_id: s0064
+    note: 正二品
+  last:
+    office: 福建学政
+    year_label: 咸丰三年
+    source_id: s0064
+    note: 卒于任
+  whereabouts:
+    status: unknown
+    note: 终身仕宦，无致仕归里
+  death:
+    category: 待核
+    year: 1853
+    precision: exact
+    source_id: s0064
+    note: 咸丰三年卒于福建学政任，年五十六
 research_status: compiled
-research_checked_at: '2026-10-24'
-research_note: '本档由 CBDB 骨架生成（DB21 批次·第二批）：入仕（examination: jinshi）、任职、卒年均据 CBDB 数据库条目挂 s0010。夺魁名次断言不写 rank_detail（CBDB 只载「进士及第」不载名次）。叙事、籍贯考据与正史复核待后续批次。'
+research_checked_at: '2026-10-25'
+research_note: 2026-10-25 A1 批1 考据（苏州市地方志办公室《苏州吴氏：叔侄状元》与维基百科条目交叉，B 级）。从叔父吴廷琛见 z0613。不写 rank_detail。
 cbdb_id: 60728

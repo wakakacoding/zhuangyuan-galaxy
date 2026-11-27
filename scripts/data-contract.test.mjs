@@ -146,6 +146,20 @@ test('status=unknown 同时写 office 被拒绝（未知不等于有值）', () 
   rmSync(fx.base, { recursive: true, force: true });
 });
 
+test('highest/last category 必须使用 OFFICE_BANDS，拒绝 final_category 旧词表', () => {
+  const fx = prepare('office-bands');
+  editPerson(fx.dataDir, 'z0001', (d) => {
+    d.career = {
+      highest: { office: '礼部尚书', category: '部院高官', source_id: 's0006' },
+      last: { office: '大学士', category: '宰辅', source_id: 's0006' },
+    };
+  });
+  const r = run(fx);
+  assert.notEqual(r.status, 0);
+  assert.match(r.stderr + r.stdout, /category|invalid/i);
+  rmSync(fx.base, { recursive: true, force: true });
+});
+
 test('事件 evidence=primary 但无 source_id 被拒绝', () => {
   const fx = prepare('evidence');
   editPerson(fx.dataDir, 'z0001', (d) => {

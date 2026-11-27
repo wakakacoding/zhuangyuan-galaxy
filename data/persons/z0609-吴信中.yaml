@@ -1,28 +1,80 @@
 id: z0609
 name: 吴信中
+zi: 阅甫
+hao: 蔼人
 dynasty: qing
 exam_year: 1808
 reign: 嘉庆十三年
-native_hist: 江苏省苏州府吴县
+birth_year: 1772
+death_year: 1827
+native_hist: 江苏省苏州府吴县（祖籍休宁）
 native_modern: 江苏省苏州市
 ke_ci: 嘉庆十三年戊辰科
-bio_short: 清1808 年状元。本档为 CBDB 骨架档（DB21 批次·第二批），仅收录 CBDB 有据的入仕、任职与卒年条目，叙事性内容待补。
+bio_short: 嘉庆十三年状元，祖籍休宁，寄籍吴县。道旁弃婴，为彰德知府吴云收养；及第后知生母尚在，迎养终其天年。授修撰，历典河南、广东、湖北乡试，大考一等擢左庶子，入直南书房，迁侍读学士。道光元年请归养父，道光七年卒，年五十六。著《玉树楼稿》。
 tags:
-  - DB21骨架档
+  - 弃婴及第
+  - 侍读学士
+  - 南书房
 events:
   - year: 1808
     type: 夺魁
     title: 嘉庆十三年戊辰科状元
-    description: 'CBDB 入仕记录：examination: jinshi，科年与本站名录一致。'
-    source_id: s0010
+    description: 祖籍休宁长丰，寄籍吴县。同治《苏州府志》载：嘉庆戊辰一甲一名进士，授修撰。殿试读卷时戴衢亨欲以同乡谢阶树为元，卷由第五进至第二；总考官不许再更第一，仁宗朱笔定信中第一。此说出后人记载，作轶事。
+    source_id: s0064
+    evidence: secondary
+  - year_label: 嘉庆十五—二十五年
+    precision: range
+    type: 升迁
+    title: 三典乡试，官至侍读学士
+    description: 历典河南、广东、湖北乡试。嘉庆二十三年翰詹大考一等，擢左庶子，入直南书房；迁侍讲学士，转侍读学士。尝充文渊阁直阁事，典守《四库全书》。
+    office: 翰林院侍读学士
+    rank_grade: 4.0
+    estimated: true
+    source_id: s0064
     evidence: secondary
   - year: 1821
-    type: 卒
-    title: 卒
-    description: 享年 56（CBDB 记载）。
-    source_id: s0010
+    type: 致仕
+    title: 请归养父
+    description: 养父吴云由河南彰德知府移疾归里。道光元年信中奏请开缺回籍养亲，得允，其后不复出仕。
+    source_id: s0064
     evidence: secondary
+  - year_label: 及第之后
+    precision: range
+    type: 轶事
+    title: 迎养生母
+    description: 信中原为道旁弃婴，吴云抱养。状元及第后吴云说明原委；知生母尚在，信中迎养，待以孝，生母得终其天年。此事出后人转述，本档作轶事。
+    source_id: s0064
+    evidence: secondary
+  - year: 1827
+    type: 卒
+    title: 道光七年卒
+    description: 道光七年卒于里，年五十六。著《玉树楼稿》。与石韫玉、潘世恩、吴廷琛诸状元雅集，有《四元倡和诗》。
+    source_id: s0064
+    evidence: secondary
+career:
+  highest:
+    office: 翰林院侍读学士
+    category: 翰林文教
+    year_label: 嘉庆二十五年
+    source_id: s0064
+    note: 从四品
+  last:
+    office: 翰林院侍读学士（开缺归养）
+    year_label: 道光元年
+    source_id: s0064
+    note: 请养后不复出
+  whereabouts:
+    category: 归隐或讲学
+    year_label: 道光元年
+    source_id: s0064
+    note: 归吴县养父
+  death:
+    category: 待核
+    year: 1827
+    precision: exact
+    source_id: s0064
+    note: 道光七年卒，年五十六
 research_status: compiled
-research_checked_at: '2026-10-24'
-research_note: '本档由 CBDB 骨架生成（DB21 批次·第二批）：入仕（examination: jinshi）、任职、卒年均据 CBDB 数据库条目挂 s0010。夺魁名次断言不写 rank_detail（CBDB 只载「进士及第」不载名次）。叙事、籍贯考据与正史复核待后续批次。'
+research_checked_at: '2026-10-25'
+research_note: 2026-10-25 A1 批1 考据（同治《苏州府志》卷八十四引文，江苏省地方志办公室转述，B 级）。弃婴迎养、戴衢亨更动名次两事无方志原文，作轶事。不写 rank_detail。
 cbdb_id: 78488

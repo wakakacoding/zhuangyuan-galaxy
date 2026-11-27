@@ -1,28 +1,82 @@
 id: z0627
 name: 孫毓溎
+zi: 犀源
+hao: 梧江
 dynasty: qing
 exam_year: 1844
 reign: 道光二十四年
+birth_year: 1803
+death_year: 1867
 native_hist: 山东省濟寧直隸州
 native_modern: 山东省济宁市
 ke_ci: 道光二十四年甲辰科
-bio_short: 清1844 年状元。本档为 CBDB 骨架档（DB21 批次·第二批），仅收录 CBDB 有据的入仕、任职与卒年条目，叙事性内容待补。
+bio_short: 道光二十四年状元，济宁人，体仁阁大学士孙玉庭之孙，江苏巡抚孙善宝之子。四岁丧父，十一岁丧母。授修撰，道光二十六年出任云南学政，与云贵总督林则徐同事三年。咸丰元年破格授山西按察使，旋调浙江按察使，署浙江布政使。积劳请归。同治六年卒于京邸，年六十五。
 tags:
-  - DB21骨架档
+  - 济宁孙氏
+  - 浙江布政使
+  - 林则徐同事
 events:
   - year: 1844
     type: 夺魁
     title: 道光二十四年甲辰科状元
-    description: 'CBDB 入仕记录：examination: jinshi，科年与本站名录一致。'
-    source_id: s0010
+    description: 济宁直隶州人，孙玉庭孙。四岁丧父，十一岁丧母，由祖母与叔婶供养。道光十一年中举，二十四年殿试一甲第一，授翰林院修撰。
+    source_id: s0064
     evidence: secondary
-  - year: 1856
+  - year: 1846
+    type: 升迁
+    title: 云南学政，与林则徐同事
+    description: 道光二十六年出任云南学政。永昌回汉争斗，滇西道阻，毓溎建议云贵总督林则徐公平处理，事得解决。二人同事三年，道光二十九年正月同游昆明黑龙潭，林则徐有诗寄之。
+    office: 云南学政
+    source_id: s0064
+    evidence: secondary
+  - year: 1851
+    type: 升迁
+    title: 破格授山西按察使
+    description: 任满回京，教习庶吉士。咸丰元年授江西吉安知府，未及到任，破格升山西按察使：清理积案，罢免不称职县令。同年调浙江按察使。
+    office: 山西按察使
+    rank_grade: 3.0
+    estimated: true
+    source_id: s0064
+    evidence: secondary
+  - year: 1852
+    type: 升迁
+    title: 署浙江布政使，积劳请归
+    description: 咸丰二年宁波鄞县征粮案激起民变，奉化民众与石山盐枭同时起事。毓溎带兵赴宁波，首从分别处置，一月而定，以功署浙江布政使。同年积劳称病辞归。
+    office: 浙江布政使（署）
+    rank_grade: 2.5
+    estimated: true
+    source_id: s0064
+    evidence: secondary
+  - year: 1867
     type: 卒
-    title: 卒
-    description: 卒年据 CBDB。
-    source_id: s0010
+    title: 同治六年卒于京邸
+    description: 归里后捻军入山东，大学士贾桢荐其督办团练，带病视事，病加重。同治六年赴京就医，卒于京邸，年六十五。工书法，著《桑梓之遗》。骨架档所引 CBDB 作咸丰六年卒，与此不合，不采。
+    source_id: s0064
     evidence: secondary
+career:
+  highest:
+    office: 浙江布政使（署）
+    category: 地方
+    year_label: 咸丰二年
+    source_id: s0064
+    note: 从二品；署任，非实授
+  last:
+    office: 浙江布政使（署，病免）
+    year_label: 咸丰二年
+    source_id: s0064
+    note: 称病辞归
+  whereabouts:
+    category: 归隐或讲学
+    year_label: 咸丰二年
+    source_id: s0064
+    note: 辞归济宁；后曾督办乡团
+  death:
+    category: 待核
+    year: 1867
+    precision: exact
+    source_id: s0064
+    note: 同治六年卒于京邸，年六十五
 research_status: compiled
-research_checked_at: '2026-10-24'
-research_note: '本档由 CBDB 骨架生成（DB21 批次·第二批）：入仕（examination: jinshi）、任职、卒年均据 CBDB 数据库条目挂 s0010。夺魁名次断言不写 rank_detail（CBDB 只载「进士及第」不载名次）。叙事、籍贯考据与正史复核待后续批次。'
+research_checked_at: '2026-10-25'
+research_note: 2026-10-25 A1 批1 考据（济宁方志人物条与齐鲁晚报转述交叉，B 级）。百科条目把山西按察使系于道光三十年，与方志条不合，本档从方志。不写 rank_detail。
 cbdb_id: 60577

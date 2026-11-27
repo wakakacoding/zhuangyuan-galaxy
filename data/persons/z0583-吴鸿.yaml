@@ -1,28 +1,61 @@
 id: z0583
 name: 吴鸿
+zi: 颉云
+hao: 云岩
 dynasty: qing
 exam_year: 1751
 reign: 乾隆十六年
+birth_year: 1725
+death_year: 1763
 native_hist: 浙江省杭州府仁和县
 native_modern: 浙江省杭州市
 ke_ci: 乾隆十六年辛未科
-bio_short: 清1751 年状元。本档为 CBDB 骨架档（DB21 批次·第二批），仅收录 CBDB 有据的入仕、任职与卒年条目，叙事性内容待补。
+bio_short: 乾隆十六年状元，二十七岁夺魁而三十九岁早逝。授修撰，历福建、广西乡试主考，湖南、陕西学政；久病，乾隆二十八年前后卒于京师——科名最盛而仕宦最短的一类状元。
 tags:
-  - DB21骨架档
+  - 早逝状元
 events:
   - year: 1751
     type: 夺魁
     title: 乾隆十六年辛未科状元
-    description: 'CBDB 入仕记录：examination: jinshi，科年与本站名录一致。'
-    source_id: s0010
+    description: 仁和人。乾隆十六年殿试一甲第一，授翰林院修撰。
+    source_id: s0064
     evidence: secondary
-  - year: 1752
+  - year_label: 乾隆二十六—三十二年
+    precision: range
     type: 升迁
-    title: 鄉試考官
-    description: CBDB 任职表首条。
-    source_id: s0010
+    title: 历典闽粤乡试，督学湘陕
+    description: 二十六年任福建乡试主考；二十七年广西乡试主考；三十年起历湖南学政、陕西学政；三十二年回京署翰林院侍讲学士。
+    office: 陕西学政
+    rank_grade: 4.0
+    estimated: true
+    source_id: s0064
     evidence: secondary
+  - year: 1763
+    type: 卒
+    title: 久病早逝，年三十九
+    description: 久病，乾隆二十八年前后卒于京师，年三十九。
+    source_id: s0064
+    evidence: secondary
+career:
+  highest:
+    office: 翰林院侍讲学士（署）
+    category: 翰林文教
+    source_id: s0064
+    note: 署理，未实授
+  last:
+    office: 翰林院侍讲学士（署）
+    year_label: 乾隆三十二年
+    source_id: s0064
+    note: 久病卒于京师
+  whereabouts:
+    status: unknown
+    note: 卒于京师
+  death:
+    category: 早逝
+    year: 1763
+    precision: circa
+    source_id: s0064
+    note: 乾隆二十八年前后病卒，年三十九（生卒年有 1725–1763 通行说）
 research_status: compiled
-research_checked_at: '2026-10-24'
-research_note: '本档由 CBDB 骨架生成（DB21 批次·第二批）：入仕（examination: jinshi）、任职、卒年均据 CBDB 数据库条目挂 s0010。夺魁名次断言不写 rank_detail（CBDB 只载「进士及第」不载名次）。叙事、籍贯考据与正史复核待后续批次。'
-cbdb_id: 59690
+research_checked_at: '2026-10-25'
+research_note: 2026-10-25 A1 批1 考据（清朝状元列表 + 上海名家艺术研究协会状元榜交叉，B 级）。无清史稿单传且史料单薄，此档为「知其盛而不知其详」的诚实实录——事件密度低是史料实况，evidence 维持 secondary。

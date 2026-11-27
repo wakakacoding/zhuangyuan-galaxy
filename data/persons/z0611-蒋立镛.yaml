@@ -1,34 +1,75 @@
 id: z0611
 name: 蒋立镛
+zi: 序东
+hao: 笙陔
 dynasty: qing
 exam_year: 1811
 reign: 嘉庆十六年
+birth_year: 1782
+death_year: 1842
 native_hist: 湖北省安陸府天门縣
 native_modern: 湖北省天门市
 ke_ci: 嘉庆十六年辛未科
-bio_short: 清1811 年状元。本档为 CBDB 骨架档（DB21 批次·第二批），仅收录 CBDB 有据的入仕、任职与卒年条目，叙事性内容待补。
+bio_short: 嘉庆十六年状元，天门人，天门历史上唯一状元。授修撰，历国史馆纂修、河南乡试副主考、广西乡试主考，官至内阁学士。父蒋祥墀以下五代进士，父子三代翰林；子蒋元溥为探花，一门两登鼎甲。同科二甲第四名林则徐。道光二十二年卒，年六十一。著《香案集》。
 tags:
-  - DB21骨架档
+  - 五代进士
+  - 两登鼎甲
+  - 内阁学士
 events:
   - year: 1811
     type: 夺魁
     title: 嘉庆十六年辛未科状元
-    description: 'CBDB 入仕记录：examination: jinshi，科年与本站名录一致。'
-    source_id: s0010
+    description: 竟陵（今天门）净潭人。少年父亲蒋祥墀置之于粟洞，隔离读书。嘉庆十六年殿试一甲第一，授翰林院修撰。同科二甲第四名林则徐。殿试对联「青衿争出玉宫，朱笔独点天门」为后人传说，本档作轶事。
+    source_id: s0064
     evidence: secondary
   - year: 1813
     type: 升迁
-    title: 鄉試考官
-    description: CBDB 任职表首条。
-    source_id: s0010
+    title: 河南乡试副主考
+    description: 授修撰后充国史馆纂修、协修。嘉庆十八年出为河南乡试副主考官。
+    office: 河南乡试副主考官
+    source_id: s0064
     evidence: secondary
-  - year: 1847
+  - year: 1819
+    type: 升迁
+    title: 广西乡试主考
+    description: 嘉庆二十四年出为广西乡试主考官，并充朝考阅卷大臣。官至内阁学士。性格耿直，仕途不畅。
+    office: 内阁学士
+    rank_grade: 2.5
+    estimated: true
+    source_id: s0064
+    evidence: secondary
+  - year_label: 一门
+    precision: range
+    type: 轶事
+    title: 五代进士，两登鼎甲
+    description: 自父蒋祥墀起，蒋氏一门蒋祥墀、蒋立镛、蒋元溥、蒋启勋、蒋传燮五代进士，父子三代翰林。子蒋元溥为探花，与立镛合为一门两登鼎甲。
+    source_id: s0064
+    evidence: secondary
+  - year: 1842
     type: 卒
-    title: 卒
-    description: 享年 62（CBDB 记载）。
-    source_id: s0010
+    title: 道光二十二年卒
+    description: 道光二十二年卒，年六十一。善书法，藏前人墨迹，著《香案集》。名录卒年与此合；骨架档所引 CBDB 作道光二十七年，不采。
+    source_id: s0064
     evidence: secondary
+career:
+  highest:
+    office: 内阁学士
+    category: 部院
+    source_id: s0064
+    note: 从二品；礼部侍郎一说未核到授任年，不作最高官
+  last:
+    status: unknown
+    note: 未见末任官职记载，不从最高官推导
+  whereabouts:
+    status: unknown
+    note: 晚年是否致仕归里，资料未载
+  death:
+    category: 待核
+    year: 1842
+    precision: exact
+    source_id: s0064
+    note: 道光二十二年卒，年六十一
 research_status: compiled
-research_checked_at: '2026-10-24'
-research_note: '本档由 CBDB 骨架生成（DB21 批次·第二批）：入仕（examination: jinshi）、任职、卒年均据 CBDB 数据库条目挂 s0010。夺魁名次断言不写 rank_detail（CBDB 只载「进士及第」不载名次）。叙事、籍贯考据与正史复核待后续批次。'
+research_checked_at: '2026-10-25'
+research_note: 2026-10-25 A1 批1 考据（天门市人民政府人物条与湖北日报转述交叉，B 级）。殿试对联为传说，作轶事。不写 rank_detail。
 cbdb_id: 89606

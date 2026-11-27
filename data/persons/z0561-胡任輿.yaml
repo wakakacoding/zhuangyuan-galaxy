@@ -1,26 +1,74 @@
 id: z0561
 name: 胡任輿
+zi: 孟行
+hao: 芝山
 dynasty: qing
 exam_year: 1694
-native_hist: 江苏省江宁府上元县
-ke_ci: 1694 年科
-bio_short: 清1694 年状元。本档为 CBDB 骨架档（DB21 批次·第二批），仅收录 CBDB 有据的入仕、任职与卒年条目，叙事性内容待补。
+reign: 康熙三十三年
+death_year: 1704
+native_hist: 江南江宁府上元县
+native_modern: 江苏省南京市
+ke_ci: 康熙三十三年甲戌科
+bio_short: 康熙三十三年状元——解元出身的大器晚成者：康熙二十年江南乡试第一，此后三次会试不中，至三十三年会试第二、殿试夺魁。名士朱彝尊赏其文「气体高华，此人必魁天下」。充日讲起居注官「每进讲声若金石，侃侃而谈」深得帝意；三十七年湖广吴三桂余乱平后倡导义捐赈济难民，难民设「报恩院」祭祀。三十八年受顺天乡试案牵连被指「虽无子入考，却也从中渔利」解职，无功而终——状元的黄昏。存殿试试卷局部。
 tags:
-  - DB21骨架档
+  - 解元状元
+  - 报恩院
+  - 科案牵连
 events:
   - year: 1694
     type: 夺魁
-    title: 1694 年科状元
-    description: 'CBDB 入仕记录：examination: jinshi，科年与本站名录一致。'
-    source_id: s0010
+    title: 康熙三十三年甲戌科状元
+    description: 上元人。书香门第，父胡禹翼顺治二年举人。康熙二十年江南乡试第一（解元），此后三次会试不中；三十三年会试第二，殿试一甲一名。朱彝尊赏其文：「气体高华，此人必魁天下。」
+    source_id: s0064
+    evidence: secondary
+  - year_label: 康熙三十三年后
+    precision: range
+    type: 升迁
+    title: 授修撰充日讲官，进讲声若金石
+    description: 授翰林院修撰掌修国史，充日讲起居注官——恪尽职守，每次进讲声若金石、侃侃而谈，深得康熙帝满意。
+    office: 翰林院修撰
+    rank_grade: 7.5
+    estimated: true
+    source_id: s0064
     evidence: secondary
   - year: 1697
-    type: 升迁
-    title: 同考官
-    description: CBDB 任职表首条。
-    source_id: s0010
+    type: 授官
+    title: 典会试，赈济湖广难民
+    description: 康熙三十六年任丁丑科会试同考官，取士公正。三十七年湖广吴三桂残余作乱平息后民众流离失所，任舆倡导义捐赈济难民，该地难民极为感激，设「报恩院」祭祀他。
+    source_id: s0064
     evidence: secondary
+  - year: 1699
+    type: 贬谪
+    title: 顺天乡试案牵连解职
+    description: 康熙三十八年顺天乡试主考李蟠、副主考姜宸英营私受贿案发，任舆受牵连——被告发称其「虽无子入考，却也从中渔利」，遭解职，无功而终。
+    source_id: s0064
+    evidence: secondary
+  - year: 1704
+    type: 卒
+    title: 康熙四十三年卒
+    description: 解职后郁郁，康熙四十三年卒。今存其殿试试卷局部（清代状元真迹）。
+    source_id: s0064
+    evidence: secondary
+career:
+  highest:
+    office: 翰林院侍讲（一作詹事府谕德）
+    category: 翰林文教
+    source_id: s0064
+    note: 日讲官多年后升侍讲；一说官至詹事府谕德——两说并存
+  last:
+    office: 翰林院侍讲（解职）
+    year_label: 康熙三十八年
+    source_id: s0064
+    note: 科案牵连解职
+  whereabouts:
+    status: unknown
+    note: 解职后无记载
+  death:
+    category: 待核
+    year: 1704
+    precision: circa
+    source_id: s0064
+    note: 康熙四十三年卒；生年不详
 research_status: compiled
-research_checked_at: '2026-10-24'
-research_note: '本档由 CBDB 骨架生成（DB21 批次·第二批）：入仕（examination: jinshi）、任职、卒年均据 CBDB 数据库条目挂 s0010。夺魁名次断言不写 rank_detail（CBDB 只载「进士及第」不载名次）。叙事、籍贯考据与正史复核待后续批次。'
-cbdb_id: 365587
+research_checked_at: '2026-10-25'
+research_note: 2026-10-25 A1 批1 考据（东城区图书馆科举人物库胡任舆条 + 百度百科交叉，B 级）。无清史稿单传，evidence 维持 secondary。「报恩院」祭祀为口碑资料（B/C 边缘），按轶事区处理。

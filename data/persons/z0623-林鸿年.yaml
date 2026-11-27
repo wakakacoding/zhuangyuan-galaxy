@@ -1,34 +1,79 @@
 id: z0623
 name: 林鸿年
+zi: 勿村
+hao: 康石（晚号艮谷）
 dynasty: qing
 exam_year: 1836
 reign: 道光十六年
-native_hist: 福建省福州府侯官县
+birth_year: 1805
+death_year: 1885
+native_hist: 福建省福州府侯官县（祖籍福清）
 native_modern: 福建省福州市
-ke_ci: 道光十六年丙申科
-bio_short: 清1836 年状元。本档为 CBDB 骨架档（DB21 批次·第二批），仅收录 CBDB 有据的入仕、任职与卒年条目，叙事性内容待补。
+ke_ci: 道光十六年丙申恩科
+bio_short: 道光十六年恩科状元——清代福建第一位状元。落第归途赋诗自励「状元二字消难去，我亦摩挲铁砚来」，七年后再试，廷试对策拟第三，宣宗亲拔第一。道光十八年册封琉球国王正使，留 160 天廉洁自守：婉拒宴金、禁随从勒售，把出使节余 240 万贯钱悉数交琉球国王赈恤，琉球举国感戴——名胜瑞泉旁存其手书「源远流长」石刻。历琼州知府、云南布政使、云南巡抚；同治五年以「畏寇逗留」革职。归里掌福州正谊书院十九年，培育陈宝琛、林纾、陈衍等百余人。孙林时爽（林文）为黄花岗七十二烈士之一。
 tags:
-  - DB21骨架档
+  - 福建首状元
+  - 册封琉球
+  - 源远流长
+  - 正谊书院
 events:
   - year: 1836
     type: 夺魁
-    title: 道光十六年丙申科状元
-    description: 'CBDB 入仕记录：examination: jinshi，科年与本站名录一致。'
-    source_id: s0010
+    title: 道光十六年丙申恩科状元
+    description: 侯官人，祖籍福清。师从槐轩学派，闽人视为「川西夫子」一脉。道光九年会试落第，归途赋诗自励：「状元二字消难去，我亦摩挲铁砚来。」十六年再试，廷试对策进呈拟第三，宣宗亲拔一甲第一，授翰林院修撰，时年三十二——清代福建第一位状元。
+    source_id: s0064
     evidence: secondary
-  - year: 1840
+  - year: 1838
+    type: 轶事
+    title: 册封琉球正使，赈恤 240 万贯
+    description: 道光十八年奉旨为册封琉球国王正使，钦加正一品衔赐一品服。五月出五虎门，经钓鱼岛、久米岛抵那霸；谕祭故王尚灏，册封世子尚育，赐御书「弼服海隅」匾。留琉球 160 天廉洁自守：婉拒国王馈赠的宴金，禁止随从携货勒售；知琉球民生困苦，把出使费用节余的 240 万贯钱悉数交国王赈恤，举国感戴。琉球名胜瑞泉旁存其手书「源远流长」石刻。归著《使琉球录》。
+    source_id: s0064
+    evidence: secondary
+  - year_label: 道光二十—同治三年
+    precision: range
     type: 升迁
-    title: 鄉試考官
-    description: CBDB 任职表首条。
-    source_id: s0010
+    title: 琼州知府到云南巡抚
+    description: 二十年出山东乡试副考官，继任国史馆协修、文渊阁校理、方略馆纂修。二十六年京察一等，简放广东琼州知府——充实琼台、罗峰两书院图书，增加学生津贴，文风大振；二十九年护理雷琼道，招抚海盗、平定儋州刘文楷之乱。咸丰九年授云南临安府知府；同治二年擢按察使，旋补布政使；三年授云南巡抚。
+    office: 云南巡抚
+    rank_grade: 2.0
+    source_id: s0064
     evidence: secondary
-  - year: 1885
-    type: 卒
-    title: 卒
-    description: 享年 81（CBDB 记载）。
-    source_id: s0010
+  - year: 1866
+    type: 贬谪
+    title: 以「畏寇逗留」革职
+    description: 云南巡抚任上太平军石达开部入滇，各地反清斗争日炽；同治五年正月清政府据骆秉章、崇实合劾「畏寇逗留」，将林鸿年革职。
+    source_id: s0064
     evidence: secondary
+  - year_label: 同治六年—光绪十一年
+    precision: range
+    type: 著作
+    title: 掌正谊书院十九年
+    description: 归里受聘福州正谊书院首任山长（闽浙总督左宗棠奏设），掌教十九年，专课十郡举贡以器识为先；培育陈宝琛、林纾、陈衍、叶大焯、吴曾祺等百余人，琉球最后一批官生林世功亦出其门下。光绪八年吏部以「经术湛深，品行峻洁」奏，特赏三品卿衔。光绪十一年十二月卒于家，年八十一。著《松风仙馆诗草》，审校道光《福建通志》并作序。孙林时爽（林文）为黄花岗七十二烈士之一。
+    source_id: s0064
+    evidence: secondary
+career:
+  highest:
+    office: 云南巡抚
+    category: 地方
+    year_label: 同治三年
+    source_id: s0064
+    note: 从二品巡抚
+  last:
+    office: 云南巡抚（革职）
+    year_label: 同治五年
+    source_id: s0064
+    note: 以「畏寇逗留」革职
+  whereabouts:
+    category: 归隐或讲学
+    year_label: 同治六年
+    source_id: s0064
+    note: 革职归里掌正谊书院十九年
+  death:
+    category: 待核
+    year: 1885
+    precision: circa
+    source_id: s0064
+    note: 光绪十一年卒于家，年八十一（生年 1804/1805 两说）
 research_status: compiled
-research_checked_at: '2026-10-24'
-research_note: '本档由 CBDB 骨架生成（DB21 批次·第二批）：入仕（examination: jinshi）、任职、卒年均据 CBDB 数据库条目挂 s0010。夺魁名次断言不写 rank_detail（CBDB 只载「进士及第」不载名次）。叙事、籍贯考据与正史复核待后续批次。'
-cbdb_id: 59254
+research_checked_at: '2026-10-25'
+research_note: 2026-10-25 A1 批1 考据（闽侯县政府林鸿年传 + 莆田市政协 + 福建日报三源交叉，B 级）。无清史稿单传，evidence 维持 secondary。生年取名录 1805。

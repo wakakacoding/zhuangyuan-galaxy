@@ -1,34 +1,72 @@
 id: z0636
 name: 徐郙
+zi: 寿蘅
+hao: 颂阁
 dynasty: qing
 exam_year: 1862
 reign: 同治元年
-native_hist: 江苏省太仓直隸州嘉定县
-native_modern: 江苏省太仓市
+birth_year: 1836
+death_year: 1907
+native_hist: 江苏省太仓直隶州嘉定县
+native_modern: 上海市嘉定区
 ke_ci: 同治元年壬戌科
-bio_short: 清1862 年状元。本档为 CBDB 骨架档（DB21 批次·第二批），仅收录 CBDB 有据的入仕、任职与卒年条目，叙事性内容待补。
+bio_short: 同治元年状元——与康熙状元王敬铭、乾隆状元秦大成并称「嘉定三状元」，世称徐相国。官至礼部尚书、协办大学士。光绪元年江苏漕粮减免独嘉定、宝山除外，与同乡廖寿丰联名上奏，二县税额得减、民负得轻。擅诗词书法、工山水，慈禧常赞其字「有福气」，传世慈禧画作多见其行楷诗题；黄宾虹评「为乾嘉画家所不逮」。庚辰本《脂砚斋重评石头记》曾为其旧藏。
 tags:
-  - DB21骨架档
+  - 嘉定三状元
+  - 协办大学士
+  - 减漕粮
+  - 慈禧画题
 events:
   - year: 1862
     type: 夺魁
     title: 同治元年壬戌科状元
-    description: 'CBDB 入仕记录：examination: jinshi，科年与本站名录一致。'
-    source_id: s0010
+    description: 嘉定人。同治元年殿试一甲一名，授翰林院修撰，召入南书房。
+    source_id: s0064
     evidence: secondary
-  - year: 1867
+  - year_label: 同治六年—光绪初
+    precision: range
     type: 升迁
-    title: 鄉試考官
-    description: CBDB 任职表首条。
-    source_id: s0010
+    title: 历皖赣学政，奏减嘉定宝山漕粮
+    description: 同治六年出任江西学政（一作安徽学政），九年任侍读学士，不久侍讲学士，授兵部侍郎。光绪元年江苏各州县所征漕粮皆得减免，独嘉定、宝山二县除外；徐郙与同乡廖寿丰等联名据实上奏，光绪帝谕令户部重议二县税额，百姓负担因得减轻。
+    office: 兵部侍郎
+    rank_grade: 2.5
+    source_id: s0064
+    evidence: secondary
+  - year_label: 光绪二十一—二十二年
+    precision: range
+    type: 升迁
+    title: 公车上书悉数代奏，刊刻《承华事略补图》
+    description: 历礼部左侍郎、左都御史、兵部尚书、礼部尚书，封协办大学士，世称徐相国。二十一年康有为等公车上书请都察院代奏，都察院迟迟不上；光绪廷寄诘问，都御史裕德、徐郙始惧，不数日悉数上呈。二十二年奉诏与李文田等刊刻《钦定元王恽承华事略补图》，图像仿汉石室画像及顾恺之画风，具西方石印技术风格，为武英殿图文并茂刻本。
+    office: 礼部尚书
+    rank_grade: 1.5
+    source_id: s0064
     evidence: secondary
   - year: 1907
     type: 卒
-    title: 卒
-    description: 享年 71（CBDB 记载）。
-    source_id: s0010
+    title: 光绪三十三年卒
+    description: 擅诗词、工书法、善山水。慈禧常称其字有福气，晚年亲自作画命徐郙题字，传世慈禧画作多见其行楷诗题；黄宾虹评「徐颂阁、张野樵一流，为乾嘉画家所不逮」。收藏金石拓片与名画甚富，庚辰本《脂砚斋重评石头记》曾为其旧藏。光绪三十三年卒。
+    source_id: s0064
     evidence: secondary
+career:
+  highest:
+    office: 协办大学士兼礼部尚书
+    category: 宰辅与执政
+    source_id: s0064
+    note: 协办大学士从一品
+  last:
+    office: 协办大学士兼礼部尚书
+    year_label: 光绪三十三年
+    source_id: s0064
+    note: 卒于任
+  whereabouts:
+    status: unknown
+    note: 卒于京师
+  death:
+    category: 待核
+    year: 1907
+    precision: circa
+    source_id: s0064
+    note: 光绪三十三年卒（一说 1908）
 research_status: compiled
-research_checked_at: '2026-10-24'
-research_note: '本档由 CBDB 骨架生成（DB21 批次·第二批）：入仕（examination: jinshi）、任职、卒年均据 CBDB 数据库条目挂 s0010。夺魁名次断言不写 rank_detail（CBDB 只载「进士及第」不载名次）。叙事、籍贯考据与正史复核待后续批次。'
-cbdb_id: 64961
+research_checked_at: '2026-10-25'
+research_note: 2026-10-25 A1 批1 考据（快懂百科徐郙条 + 清朝状元列表交叉，B 级）。无清史稿单传，evidence 维持 secondary。卒年 1907/1908 两说，取 1907 标 circa。

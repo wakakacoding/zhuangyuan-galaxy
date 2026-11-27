@@ -1,46 +1,97 @@
 id: z0629
 name: 张之万
 zi: 子青
+hao: 銮坡
 dynasty: qing
 exam_year: 1847
-reign: 道光二十七
+reign: 道光二十七年
 birth_year: 1811
 death_year: 1897
 native_hist: 直隶南皮
-native_modern: ""
-ke_ci: 1847年进士
-bio_short: 字子青，直隶南皮人。道光二十七年进士第一。授翰林修撰。累迁体仁阁大学士。卒年八十七，谥文达。张之洞的堂兄。
-tags: []
+native_modern: 河北省沧州市南皮县
+ke_ci: 道光二十七年丁未科
+rank_detail: 一甲第一名
+bio_short: 道光二十七年状元，四朝元老。同治间署河南巡抚、督师剿捻，汝南肃清；历河道总督、漕运总督、江苏巡抚、闽浙总督。光绪十年入军机，充上书房总师傅，官至东阁大学士，赐双眼花翎、紫缰——甲午事棘先罢退。张之洞从兄。工诗词、善书画，山水简淡苍润与戴熙齐名，人称「南戴北张」。卒赠太傅，谥文达。
+tags:
+  - 四朝元老
+  - 军机大臣
+  - 南戴北张
+  - 督师剿捻
 events:
   - year: 1847
-    type: 中举
-    title: 传为1847年进士第一
-    description: 正史本传。名次取本传，本轮未逐字核录。
+    type: 夺魁
+    title: 道光二十七年丁未科状元
+    description: 直隶南皮人。道光二十七年以一甲一名进士授修撰。
     source_id: s0059
-    evidence: secondary
-  - year: 1897
-    type: 卒
-    title: 卒
-    description: 卒年取本传或年谱，本轮未逐字核录。
+    evidence: primary
+  - year_label: 咸丰二年—同治元年
+    precision: range
+    type: 升迁
+    title: 督河南学政，条上防剿；授钟郡王读
+    description: 咸丰二年出督河南学政。粤贼破归德近偪开封，之万条上防剿事宜，多允行。俄召还，授钟郡王读；由侍读累迁内阁学士。同治元年擢礼部侍郎，兼署工部；被诏偕许彭寿等汇辑前代帝王及垂帘事迹可法戒者上之，锡名《治平宝鉴》。
+    office: 礼部侍郎
+    rank_grade: 2.5
+    estimated: true
     source_id: s0059
-    evidence: secondary
+    evidence: primary
+  - year: 1862
+    type: 升迁
+    title: 署河南巡抚，督师剿捻
+    description: 会河南州县以苛派擅杀为御史奏劾，命之万往按得实，巡抚郑元善以下降黜有差，即以之万署巡抚事。疏陈军兴财匮，请仿湖北变通漕折，允行。捻酋陈大喜犯南阳，之万亲赴汝州督师，连战皆捷，汝南肃清；后亳捻乘虚袭许陷两寨，坐降二级留任。
+    office: 河南巡抚（署）
+    rank_grade: 2.0
+    estimated: true
+    source_id: s0059
+    evidence: primary
+  - year_label: 同治四年—九年
+    precision: range
+    type: 升迁
+    title: 河道总督、漕运总督，东捻平
+    description: 四年迁河道总督。僧格林沁战殁曹州，督兵大臣皆获咎，之万亦革职留任，以助防省城功给二品顶戴。五年移督漕运，以里下河为财赋所出，严防清、淮及六塘河诸要地。六年淮军获赖文光于扬州，东捻平，赐花翎、头品顶戴。七年会剿西捻，总愚溺死，东南大定。九年调江苏巡抚，迁浙闽总督，以母老乞养归。
+    office: 漕运总督
+    rank_grade: 1.5
+    estimated: true
+    source_id: s0059
+    evidence: primary
+  - year_label: 光绪八年—二十二年
+    precision: range
+    type: 升迁
+    title: 入军机，官至东阁大学士
+    description: 光绪八年起兵部尚书，调刑部。十年入军机，兼署吏部，充上书房总师傅、协办大学士。十五年授体仁阁大学士，转东阁，赐双眼花翎、紫缰。二十年免直军机——入直凡十年，领枢密者为礼亲王世铎，治尚安静故得无事；及日韩事棘，之万乃先罢退。又二年以病致仕。卒年八十七，赠太傅，谥文达。
+    office: 东阁大学士
+    rank_grade: 1.0
+    source_id: s0059
+    evidence: primary
+  - year_label: 艺事
+    precision: range
+    type: 著作
+    title: 山水与戴熙齐名，「南戴北张」
+    description: 工诗词，善书画。山水画简淡苍润，骨秀神清，与同时代戴熙齐名，人称「南戴北张」。与许彭寿等编纂《治平宝鉴》，著有《张文达公遗集》。
+    source_id: s0059
+    evidence: primary
 career:
   highest:
-    office: 体仁阁大学士
+    office: 东阁大学士
+    category: 宰辅与执政
+    year_label: 光绪十五年
     source_id: s0059
-    note: 清史稿卷 437
+    note: 本传明文「授体仁阁大学士，转东阁」
   last:
-    office: 体仁阁大学士
+    office: 东阁大学士（甲午后罢直，又二年以病致仕）
+    year_label: 光绪二十二年
     source_id: s0059
-    note: 清史稿卷 437
+    note: 本传「又二年，以病致仕。卒，年八十七」
   whereabouts:
-    status: unknown
-    note: 材料只记官历，未见致仕或归里的记载
+    category: 归隐或讲学
+    year_label: 光绪二十二年
+    source_id: s0059
+    note: 以病致仕归里逾年而卒——致仕归养论
   death:
     category: 待核
     year: 1897
     precision: circa
     source_id: s0059
-    note: 卒年取本传或年谱，死因未见记载
+    note: 本传「卒，年八十七」（光绪二十二年前后=1897），赠太傅谥文达；死因未载
 research_status: compiled
-research_checked_at: "2026-10-21"
+research_checked_at: '2026-10-25'
+research_note: 2026-10-25 A1 批1 本传逐字核录（清史稿卷437，国学网/虚阁网）；夺魁「道光二十七年，以一甲一名进士授修撰」、剿捻、军机、大学士、卒谥文达均本传明文。生卒 1811–1897 与「年八十七」合。书画评价「南戴北张」取维基百科/中文百科交叉，本传无此四字。

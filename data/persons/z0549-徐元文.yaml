@@ -1,46 +1,91 @@
 id: z0549
 name: 徐元文
 zi: 公肃
+hao: 立斋
 dynasty: qing
 exam_year: 1659
-reign: 顺治十六
+reign: 顺治十六年
 birth_year: 1634
 death_year: 1691
 native_hist: 江南崑山
-native_modern: ""
-ke_ci: 1659年进士
-bio_short: 字公肃，江南崑山人。顺治十六年进士第一。授翰林修撰。累迁户部尚书、文华殿大学士。卒年五十八。徐乾学、徐秉义之弟。
-tags: []
+native_modern: 江苏省苏州市昆山市
+ke_ci: 顺治十六年己亥科
+rank_detail: 一甲第一名
+bio_short: 顺治十六年状元——世祖召见乾清门，还启皇太后曰「今岁得一佳状元」。昆山三徐之季（兄乾学、秉义皆探花），兄弟三人同胞三鼎甲，科举史上仅见。康熙间两任国子监祭酒，规条严肃，满洲子弟不率教者辄加挞责，圣祖称「后人不能及也」；特召监修《明史》，荐万斯同、黄宗羲等入史馆。官至文华殿大学士兼掌翰林院事。晚年因兄乾学招权竞利被两江总督傅拉塔弹劾牵连，休致回籍——舟过临清，关吏大索，仅图书数千卷、光禄馔金三百而已，家居一年卒。
+tags:
+  - 昆山三徐
+  - 今岁得一佳状元
+  - 监修明史
+  - 文华殿大学士
 events:
   - year: 1659
-    type: 中举
-    title: 传为1659年进士第一
-    description: 正史本传。名次取本传，本轮未逐字核录。
+    type: 夺魁
+    title: 顺治十六年己亥科状元
+    description: 少沉潜好学，与兄乾学、弟秉义有声于时，称「三徐」（初冒姓陆，通籍后复姓）。举顺治十六年进士第一，世祖召见乾清门，还启皇太后曰：「今岁得一佳状元。」赐冠带、蟒服，授翰林院修撰。从幸南苑，赐乘御马；奉命撰《孚斋说》，世祖览之称善，命刊行。
     source_id: s0059
-    evidence: secondary
-  - year: 1691
-    type: 卒
-    title: 卒
-    description: 卒年取本传或年谱，本轮未逐字核录。
+    evidence: primary
+  - year_label: 康熙初—九年
+    precision: range
+    type: 贬谪
+    title: 江南逋赋狱牵累，谪銮仪卫经历
+    description: 康熙初江南逋赋狱起（奏销案），元文名丽籍中，坐谪銮仪卫经历；事白，复原官。丁父忧，居丧行古礼。起补国史院修撰，累迁国子监祭酒，充经筵讲官。
+    office: 銮仪卫经历
+    rank_grade: 7.0
+    estimated: true
     source_id: s0059
-    evidence: secondary
+    evidence: primary
+  - year_label: 康熙九—十三年
+    precision: range
+    type: 升迁
+    title: 两任国子监祭酒，端士习正文体
+    description: 居国学四年，端士习，正文体，条教大饬；疏请间岁举优生、复副榜额送监肄业，并著为令；复请永停纳粟。圣祖语阁臣：「徐元文为祭酒，规条严肃。满洲子弟不率教者，辄加挞责，咸敬惮之，后人不能及也。」十三年迁内阁学士，改翰林院掌院学士。
+    office: 国子监祭酒
+    rank_grade: 4.0
+    estimated: true
+    source_id: s0059
+    evidence: primary
+  - year: 1679
+    type: 著作
+    title: 特召监修《明史》
+    description: 康熙十八年特召监修明史，疏请征求遗书，荐李清、黄宗羲、曹溶、汪懋麟、黄虞稷、姜宸英、万言等征入史馆，不至者录所著书以上。后兼《平定三逆方略》《政治典训》《大清一统志》总裁官。
+    source_id: s0059
+    evidence: primary
+  - year_label: 康熙十九—二十八年
+    precision: range
+    type: 升迁
+    title: 左都御史整饬吏治，拜文华殿大学士
+    description: 明年擢左都御史，平三藩后疏请解散胁从、革三藩虐政，先后疏劾福建总督姚启圣、杭州副都统高国相等，谳鞫得实；力言捐纳事例系一时权宜，请降诏停止。二十七年复代乾学为左都御史，迁刑部尚书，调户部。二十八年拜文华殿大学士，兼掌翰林院事。
+    office: 文华殿大学士
+    rank_grade: 1.0
+    source_id: s0059
+    evidence: primary
+  - year: 1690
+    type: 贬谪
+    title: 兄案牵连休致，家居一年卒
+    description: 二十九年两江总督傅拉塔劾乾学子侄交结巡抚洪之杰、招权竞利，词连元文；上置不问，予休致回籍。舟过临清，关吏大索，仅图书数千卷、光禄馔金三百而已——位极人臣而清贫如此。家居一年卒，年五十八。
+    source_id: s0059
+    evidence: primary
 career:
   highest:
-    office: 文华殿大学士
+    office: 文华殿大学士（兼掌翰林院事）
+    category: 宰辅与执政
+    year_label: 康熙二十八年
     source_id: s0059
-    note: 清史稿卷 250
+    note: 本传明文「拜文华殿大学士，兼掌翰林院事」
   last:
-    office: 文华殿大学士
+    office: 文华殿大学士（休致回籍）
+    year_label: 康熙二十九年
     source_id: s0059
-    note: 清史稿卷 250
+    note: 傅拉塔劾案牵连，予休致回籍
   whereabouts:
     status: unknown
-    note: 材料只记官历，未见致仕或归里的记载
+    note: 休致回籍居昆山，家居一年卒——无归隐讲学记载，去向以卒地为准
   death:
     category: 待核
     year: 1691
     precision: circa
     source_id: s0059
-    note: 卒年取本传或年谱，死因未见记载
+    note: 本传「家居一年卒」，年五十八；死因本传未载
 research_status: compiled
-research_checked_at: "2026-10-21"
+research_checked_at: '2026-10-25'
+research_note: 2026-10-25 A1 批1 本传逐字核录（清史稿卷250，维基文库 zh-hans，WebSearch 取回全传）；夺魁「举顺治十六年进士第一」、终官「拜文华殿大学士」、卒「家居一年卒」均本传明文。生年 1634 取通行系年（本传未载），五十八岁卒与之合。

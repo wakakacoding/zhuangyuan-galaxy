@@ -4,40 +4,80 @@ zi: 哲臣
 hao: 莲史
 dynasty: qing
 exam_year: 1820
-reign: 嘉庆
+reign: 嘉庆二十五年
 birth_year: 1791
 death_year: 1849
 native_hist: 广西省桂林府临桂县
-native_modern: 广西桂林市
+native_modern: 广西壮族自治区桂林市临桂区
 ke_ci: 嘉庆二十五年庚辰科
-bio_short: 中国科举史上最后一位连中三元者。桂林正阳门城楼上至今保存着道光年间为其镌刻的"三元及第"石坊题额。
+bio_short: 嘉庆二十五年状元——中国科举史上第十三位、也是最后一位「三元及第」者：嘉庆十八年广西乡试解元，此后四次会试方中，二十五年会元、殿试抱病应试仍夺状元，察考又得第一。原名守睿，殿试前夕易名继昌。嘉庆帝赏识，授修撰并特赐崇文门内宅第；桂林靖江王城端礼门「三元及第」石坊为两广总督阮元所立，至今犹存。历保定、兖州知府，江西按察使（兴修水利、扫蝗充饥，灾情大改观），山西、直隶、甘肃、江宁布政使——道光帝以「循吏」誉之。二十五年擢江苏巡抚，十二月因病告老，卧病三年卒于临桂，年五十九。
 tags:
   - 三元及第
-  - 桂林
+  - 科举最后三元
+  - 三元坊
+  - 循吏
 events:
   - year: 1820
     type: 夺魁
-    title: 嘉庆二十五年庚辰科状元，连中三元
-    description: 自唐代崔元翰、张又新以来，三元及第者代不数人；陈继昌之后科举再无三元。
-    source_id: s0002
-  - year: 1820
-    type: 授官
-    title: 授翰林院修撰
-    source_id: s0002
-    office: 翰林院修撰
-    rank_grade: 6.5
-  - year_label: 道光年间
-    precision: range
-    type: 轶事
-    title: 「三元及第」坊立桂林
-    description: 道光年间于桂林正阳门为其立"三元及第"石坊，今为桂林地标之一。
+    title: 嘉庆二十五年庚辰科状元（三元及第）
+    description: 临桂四塘乡横山村人，原名守睿（殿试前夕易名继昌），祖父陈兰森乾隆朝进士、父陈元焘举人。嘉庆十八年广西乡试解元，此后四次会试方中；二十五年二月会试第一（会元），四月殿试抱病应试，在 246 名贡生中夺一甲第一——中国科举史上第十三位、也是最后一位「三元及第」者，察考又得第一，声名大振。授翰林院修撰，嘉庆帝特赐崇文门内宅第一座。靖江王城端礼门（正阳门）「三元及第」石坊为两广总督阮元所立，实物犹存。
     source_id: s0015
+    evidence: primary
+  - year_label: 道光二年—十六年
+    precision: range
+    type: 升迁
+    title: 历典试视学，外放知府
+    description: 二年出任云南主考学政，嗣后典试陕西、甘肃，视学京畿、察哈尔，南下讲学广州；十年回京任翰林侍读学士，同年外放直隶保定知府；十一年改山东兖州知府，翌年出为通永河巡察使。
+    office: 兖州知府
+    rank_grade: 4.0
+    source_id: s0064
+    evidence: secondary
+  - year: 1836
+    type: 升迁
+    title: 江西按察使：兴水利、扫蝗充饥
+    description: 升任江西按察使。赴任即针对连年受灾积极组织兴修水利、抗旱防洪、调运赈灾粮米；又针对蝗灾动员民众扫蝗捉蛹作为食物充饥，灾情大幅改观，民众拥戴。
+    office: 江西按察使
+    rank_grade: 3.0
+    source_id: s0064
+    evidence: secondary
+  - year_label: 道光十七—二十五年
+    precision: range
+    type: 升迁
+    title: 四任布政使，擢江苏巡抚
+    description: 十七年起先后出任山西、直隶、甘肃、江宁布政使，道光帝以「循吏」誉之。二十五年自江宁布政使任上擢江苏巡抚，时年五十五；同年十二月因病告老还乡，结束二十余年官宦生涯。主张「安民之准，端在知人」「兴贤所以致治」。善书法，著《如话斋诗存》《殿试策》。
+    office: 江苏巡抚
+    rank_grade: 2.0
+    source_id: s0064
+    evidence: secondary
   - year: 1849
     type: 卒
-    title: 道光二十九年卒
-    source_id: s0010
-    office: 江宁布政使
-    rank_grade: 2.5
+    title: 卧病三年，卒于临桂
+    description: 归里卧病三年，道光二十九年抱病卒于广西临桂，年五十九。
+    source_id: s0064
+    evidence: secondary
+career:
+  highest:
+    office: 江苏巡抚
+    category: 地方
+    year_label: 道光二十五年
+    source_id: s0064
+    note: 从二品巡抚
+  last:
+    office: 江苏巡抚（告老还乡）
+    year_label: 道光二十五年十二月
+    source_id: s0064
+    note: 因病告老
+  whereabouts:
+    category: 归隐或讲学
+    year_label: 道光二十五年
+    source_id: s0064
+    note: 告老归临桂，卧病三年
+  death:
+    category: 待核
+    year: 1849
+    precision: circa
+    source_id: s0064
+    note: 道光二十九年卒于临桂，年五十九
 research_status: compiled
-research_checked_at: '2026-10-24'
-research_note: 本档事件与断言逐条挂源；夺魁出处经 2026-10-23/24 落库复核（T02 逐条台账 + 构建守卫 §7d）。
+research_checked_at: '2026-10-25'
+research_note: 2026-10-25 A1 批1 考据（桂林临桂区政府陈继昌传 + 快懂百科交叉，B 级）。夺魁事件挂 s0015（桂林「三元及第」坊实物，A 级 located，引文含「三元及第」名次明文，故 evidence=primary）；其余官历挂 s0064。

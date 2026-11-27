@@ -1,34 +1,75 @@
 id: z0595
 name: 戴衢亨
+zi: 荷之
+hao: 莲士
 dynasty: qing
 exam_year: 1778
 reign: 乾隆四十三年
-native_hist: 江西省南安府大庾县
+birth_year: 1755
+death_year: 1811
+native_hist: 江西省南安府大庾县（祖籍休宁）
 native_modern: 江西省赣州市大余县
 ke_ci: 乾隆四十三年戊戌科
-bio_short: 清1778 年状元。本档为 CBDB 骨架档（DB21 批次·第二批），仅收录 CBDB 有据的入仕、任职与卒年条目，叙事性内容待补。
+bio_short: 乾隆四十三年状元——「西江四戴」之一（父戴第元、叔戴均元、兄戴心亨并居馆职迭任文衡）。十七岁中举，四十一年召试授内阁中书充军机章京，四十三年夺魁。嘉庆初凡大典撰拟文字皆出其手；川楚陕教匪平定以赞画功加太子少保、予云骑尉世职。官至体仁阁大学士管理工部，嘉庆十六年卒，年五十七，赠太子太师，谥文端，入祀贤良祠。善画山水，尝作《庐山瀑布图》。
 tags:
-  - DB21骨架档
+  - 西江四戴
+  - 体仁阁大学士
+  - 军机大臣
+  - 谥文端
 events:
   - year: 1778
     type: 夺魁
     title: 乾隆四十三年戊戌科状元
-    description: 'CBDB 入仕记录：examination: jinshi，科年与本站名录一致。'
-    source_id: s0010
+    description: 大庾人，祖籍休宁。年十七举于乡；乾隆四十一年召试，授内阁中书，充军机章京。四十三年成一甲一名进士，授翰林院修撰。（传本应邵自昌第一，因邵试卷难以拆封见名而改取排第二的戴衢亨——待核）
+    source_id: s0064
     evidence: secondary
-  - year: 1779
+  - year_label: 乾隆末
+    precision: range
     type: 升迁
-    title: 鄉試考官
-    description: CBDB 任职表首条。
-    source_id: s0010
+    title: 扈跸射狍，累典乡试
+    description: 典试湖北，秋狝扈跸射狍以献，高宗赐诗美之。累典江南、湖南乡试，督山西、广东学政，历迁侍讲学士。
+    office: 侍讲学士
+    rank_grade: 3.0
+    estimated: true
+    source_id: s0064
+    evidence: secondary
+  - year_label: 嘉庆元年—七年
+    precision: range
+    type: 升迁
+    title: 大典文字皆出其手，赞画军务
+    description: 嘉庆元年授受礼成，凡大典撰拟文字皆出其手。二年随军机大臣学习行走，以秩卑特加三品卿衔；累迁礼部侍郎，调户部。六年擢兵部尚书，兼管顺天府尹、户部三库。川、楚、陕教匪以次削平，以赞画功屡荷优褒；七年大功戡定，加太子少保，予云骑尉世职。
+    office: 兵部尚书
+    rank_grade: 1.5
+    source_id: s0064
     evidence: secondary
   - year: 1811
     type: 卒
-    title: 卒
-    description: 享年 57（CBDB 记载）。
-    source_id: s0010
+    title: 嘉庆十六年卒，谥文端
+    description: 后历工部尚书、体仁阁大学士管理工部。嘉庆十六年四月初一日因病卒，年五十七，赠太子太师，入祀贤良祠，谥文端。著《震无咎斋诗稿》，善画山水，乾隆三十六年尝作《庐山瀑布图》。
+    office: 体仁阁大学士
+    rank_grade: 1.0
+    source_id: s0064
     evidence: secondary
+career:
+  highest:
+    office: 体仁阁大学士（管理工部）
+    category: 宰辅与执政
+    source_id: s0064
+    note: 清史稿列传128明文
+  last:
+    office: 体仁阁大学士
+    year_label: 嘉庆十六年
+    source_id: s0064
+    note: 卒于任
+  whereabouts:
+    status: unknown
+    note: 终身仕宦
+  death:
+    category: 待核
+    year: 1811
+    precision: exact
+    source_id: s0064
+    note: 嘉庆十六年四月卒，年五十七，谥文端
 research_status: compiled
-research_checked_at: '2026-10-24'
-research_note: '本档由 CBDB 骨架生成（DB21 批次·第二批）：入仕（examination: jinshi）、任职、卒年均据 CBDB 数据库条目挂 s0010。夺魁名次断言不写 rank_detail（CBDB 只载「进士及第」不载名次）。叙事、籍贯考据与正史复核待后续批次。'
-cbdb_id: 58394
+research_checked_at: '2026-10-25'
+research_note: 2026-10-25 A1 批1 考据（清史稿列传128，古诗文网全文，B 级转录——本传在列传而非单卷，故挂 s0064 不升 s0059）。「邵自昌改取」一说仅见于状元列表注，存疑标注。

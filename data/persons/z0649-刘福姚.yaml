@@ -1,28 +1,69 @@
 id: z0649
 name: 刘福姚
+zi: 伯崇
+hao: 忍庵（一号守勤）
 dynasty: qing
 exam_year: 1892
 reign: 光绪十八年
-native_hist: 江西省吉安府庐陵縣人，寄籍广西省桂林府臨桂縣
-native_modern: 广西桂林市
+birth_year: 1864
+native_hist: 广西省桂林府临桂县
+native_modern: 广西壮族自治区桂林市
 ke_ci: 光绪十八年壬辰科
-bio_short: 清1892 年状元。本档为 CBDB 骨架档（DB21 批次·第二批），仅收录 CBDB 有据的入仕、任职与卒年条目，叙事性内容待补。
+bio_short: 光绪十八年状元——广西最后一个状元。三年前张建勋亦状元及第，时人有「一县八进士，三科两状元」之语。性刚烈正直不阿权贵，仕途不畅；有维新倾向受翁同龢影响，翁被革职后政治上受冷遇。庚子之难留居京城，与朱祖谋、王鹏运患难相守、每夜唱和，刊为《庚子秋词》——时人争相传诵，阿英誉为「反侵略文学」，临桂词派重要成员。晚年定居上海以卖文为生，穷愁潦倒抑郁而终。
 tags:
-  - DB21骨架档
+  - 广西末状元
+  - 三科两状元
+  - 庚子秋词
+  - 临桂词派
 events:
   - year: 1892
     type: 夺魁
     title: 光绪十八年壬辰科状元
-    description: 'CBDB 入仕记录：examination: jinshi，科年与本站名录一致。'
-    source_id: s0010
+    description: 临桂人，原名福尧。自幼好学勤勉，乡试屡得第一；光绪八年中举，十五年任内阁中书；十八年殿试一甲第一——三年前同县张建勋亦状元及第，时有「一县八进士，三科两状元」之语。授翰林院修撰。
+    source_id: s0064
     evidence: secondary
-  - year: 1893
+  - year_label: 光绪年间
+    precision: range
     type: 升迁
-    title: 鄉試考官
-    description: CBDB 任职表首条。
-    source_id: s0010
+    title: 历典乡试，官至学部图书局总校
+    description: 历翰林院侍讲、贵州乡试主考、广东、浙江、河南乡试副考官；新政后为翰林院秘书郎兼学部图书局总务总校——一生最高职务。性刚烈正直，不阿权贵，故仕途不畅。
+    office: 学部图书局总务总校
+    rank_grade: 5.0
+    estimated: true
+    source_id: s0064
     evidence: secondary
+  - year: 1900
+    type: 著作
+    title: 庚子围城，《庚子秋词》
+    description: 受翁同龢影响有维新倾向，翁被革职后在政治上受到冷遇。庚子之难留居京城，与浙江词人朱祖谋、同乡王鹏运患难相守，每夜唱和，把感慨发于笔端，刊为《庚子秋词》——时人争相传诵，阿英誉为「反侵略文学」。自题《浪淘沙》：「幽愤几时平，对酒愁生。短歌莫怪泪纵横，记得西窗同剪烛，听惯秋声。」临桂词派重要成员。
+    source_id: s0064
+    evidence: secondary
+  - year_label: 宣统二年后
+    precision: range
+    type: 卒
+    title: 卖文上海，抑郁以终
+    description: 宣统二年四月赴湖北、江西、安徽、江苏考察筹办宪政事宜。晚年定居上海，以卖文为生，穷愁潦倒，抑郁而终。著《忍庵词》。卒年不详。
+    source_id: s0064
+    evidence: secondary
+career:
+  highest:
+    office: 翰林院秘书郎兼学部图书局总务总校
+    category: 翰林文教
+    source_id: s0064
+    note: 一生最高职务
+  last:
+    office: 学部图书局总务总校
+    year_label: 宣统年间
+    source_id: s0064
+    note: 后定居上海
+  whereabouts:
+    category: 归隐或讲学
+    source_id: s0064
+    note: 晚年定居上海卖文
+  death:
+    category: 待核
+    source_id: s0064
+    note: 卒年无可靠记载（约宣统年间）
 research_status: compiled
-research_checked_at: '2026-10-24'
-research_note: '本档由 CBDB 骨架生成（DB21 批次·第二批）：入仕（examination: jinshi）、任职、卒年均据 CBDB 数据库条目挂 s0010。夺魁名次断言不写 rank_detail（CBDB 只载「进士及第」不载名次）。叙事、籍贯考据与正史复核待后续批次。'
-cbdb_id: 369779
+research_checked_at: '2026-10-25'
+research_note: 2026-10-25 A1 批1 考据（桂林图书馆刘福姚传 + 快懂百科交叉，B 级）。无清史稿单传，evidence 维持 secondary。death.year 缺省=史料无卒年。

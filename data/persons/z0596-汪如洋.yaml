@@ -1,32 +1,55 @@
 id: z0596
 name: 汪如洋
+zi: 润民
+hao: 云壑
 dynasty: qing
 exam_year: 1780
-native_hist: 浙江省嘉興府秀水县
-ke_ci: 1780 年科
-bio_short: 清1780 年状元。本档为 CBDB 骨架档（DB21 批次·第二批），仅收录 CBDB 有据的入仕、任职与卒年条目，叙事性内容待补。
+reign: 乾隆四十五年
+birth_year: 1755
+death_year: 1794
+native_hist: 浙江省嘉兴府秀水县（祖籍休宁）
+native_modern: 浙江省嘉兴市
+ke_ci: 乾隆四十五年庚子恩科
+bio_short: 乾隆四十五年恩科状元，祖籍休宁、寄籍秀水。书香世家：父汪孟鋗乾隆三十一年进士，兄汪如藻四十年进士，外祖金甡为乾隆七年状元——祖孙（外祖）皆二元。官至云南学政，博览典籍工诗，著《葆冲书屋诗集》。年四十而卒。
 tags:
-  - DB21骨架档
+  - 祖孙二元
+  - 云南学政
 events:
   - year: 1780
     type: 夺魁
-    title: 1780 年科状元
-    description: 'CBDB 入仕记录：examination: jinshi，科年与本站名录一致。'
-    source_id: s0010
+    title: 乾隆四十五年庚子恩科状元
+    description: 祖籍休宁西门，寄籍秀水。西门汪氏书香世家：高祖辈「汪氏三子」以藏书闻名；父汪孟鋗乾隆三十一年进士，兄汪如藻四十年进士；外祖金甡为乾隆七年状元。四十五年恩科殿试一甲第一，授翰林院修撰。
+    source_id: s0064
     evidence: secondary
-  - year: 1786
+  - year_label: 夺魁后
+    precision: range
     type: 升迁
-    title: 鄉試考官
-    description: CBDB 任职表首条。
-    source_id: s0010
+    title: 入值上书房，官至云南学政
+    description: 入值上书房，任山东乡试主考官，官至云南学政。博览典籍，雄于文章，工诗。著《葆冲书屋诗集》。乾隆五十九年卒，年四十。
+    office: 云南学政
+    rank_grade: 4.0
+    estimated: true
+    source_id: s0064
     evidence: secondary
-  - year: 1794
-    type: 卒
-    title: 卒
-    description: 享年 40（CBDB 记载）。
-    source_id: s0010
-    evidence: secondary
+career:
+  highest:
+    office: 云南学政
+    category: 翰林文教
+    source_id: s0064
+    note: 学政
+  last:
+    office: 云南学政
+    source_id: s0064
+    note: 卒年四十
+  whereabouts:
+    status: unknown
+    note: 无致仕记载
+  death:
+    category: 早逝
+    year: 1794
+    precision: circa
+    source_id: s0064
+    note: 乾隆五十九年卒，年四十
 research_status: compiled
-research_checked_at: '2026-10-24'
-research_note: '本档由 CBDB 骨架生成（DB21 批次·第二批）：入仕（examination: jinshi）、任职、卒年均据 CBDB 数据库条目挂 s0010。夺魁名次断言不写 rank_detail（CBDB 只载「进士及第」不载名次）。叙事、籍贯考据与正史复核待后续批次。'
-cbdb_id: 61199
+research_checked_at: '2026-10-25'
+research_note: 2026-10-25 A1 批1 考据（中华新闻网状元博物馆文 + 快懂百科汪如洋条 + 维基百科金甡条交叉，B 级）。evidence 维持 secondary。

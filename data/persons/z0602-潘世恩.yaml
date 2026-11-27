@@ -1,34 +1,83 @@
 id: z0602
 name: 潘世恩
+zi: 槐堂
+hao: 芝轩（别署思补老人）
 dynasty: qing
 exam_year: 1793
 reign: 乾隆五十八年
-native_hist: 江苏省苏州府吴县
+birth_year: 1769
+death_year: 1854
+native_hist: 江苏省苏州府吴县（祖籍歙县）
 native_modern: 江苏省苏州市
 ke_ci: 乾隆五十八年癸丑科
-bio_short: 清1793 年状元。本档为 CBDB 骨架档（DB21 批次·第二批），仅收录 CBDB 有据的入仕、任职与卒年条目，叙事性内容待补。
+bio_short: 乾隆五十八年状元，历事乾隆、嘉庆、道光、咸丰四朝的「四朝元老」。和珅欲招揽，谢绝不与来往，遭记恨题本扣留六月不呈——嘉庆亲政后一年三迁至内阁学士。母丧后以父老请在家侍养，仁宗以其「陈情轻率」降为侍郎，居吴县老家十年。道光间超授体仁阁大学士，入军机，晋武英殿大学士，与卓秉恬、穆彰阿、宝兴号称「满汉四相」；支持林则徐禁烟而心中反对主和却不能公开异议。帝宠遇特隆：紫禁城乘轿、入宫太监扶持。咸丰四年卒，年八十六，谥文恭，入祀贤良祠。与堂兄潘世璜、孙潘祖荫合称「苏州三杰」。
 tags:
-  - DB21骨架档
+  - 四朝元老
+  - 武英殿大学士
+  - 满汉四相
+  - 苏州三杰
+  - 拒和珅
 events:
   - year: 1793
     type: 夺魁
     title: 乾隆五十八年癸丑科状元
-    description: 'CBDB 入仕记录：examination: jinshi，科年与本站名录一致。'
-    source_id: s0010
+    description: 吴县人，祖籍歙县，初名世辅。童子试终日端坐，吴县令李昶亭出对「范文正以天下自任」，即对「韩昌黎为百世之师」，又对横批「朱绂方来」——李令惊诧。乾隆五十八年状元及第，授翰林院修撰。
+    source_id: s0064
     evidence: secondary
-  - year: 1799
+  - year_label: 嘉庆二年—十九年
+    precision: range
     type: 升迁
-    title: 同考官
-    description: CBDB 任职表首条。
-    source_id: s0010
+    title: 拒和珅，一年三迁；陈情降调，居乡十年
+    description: 嘉庆二年翰林院大考一等，擢侍读；和珅以其青年才俊欲招揽，谢绝不与来往，遭记恨，题本扣留六个月不呈。嘉庆亲政后升侍讲学士，一年三迁至内阁学士，历礼、兵、户、吏部侍郎，督云南、浙江、江西学政。十七年升工部尚书，十九年调户部尚书。母丧后上疏以老父年迈请在家侍养，仁宗以其陈情轻率有悖人臣之礼降为侍郎——居吴县老家十年。
+    office: 户部尚书
+    rank_grade: 1.5
+    source_id: s0064
+    evidence: secondary
+  - year_label: 道光七年—十八年
+    precision: range
+    type: 升迁
+    title: 军机大臣，晋武英殿大学士
+    description: 道光七年父丧服除，任吏部侍郎，升左都御史；十年再擢工部尚书；十三年四月超授体仁阁大学士管理户部；十四年正月军机大臣上行走兼翰林院掌院学士；十五年授东阁大学士，出任上书房总师傅，加太子太保；十八年五月晋武英殿大学士——与卓秉恬、穆彰阿、宝兴号称「满汉四相」。
+    office: 武英殿大学士
+    rank_grade: 1.0
+    source_id: s0064
+    evidence: secondary
+  - year_label: 道光年间
+    precision: range
+    type: 轶事
+    title: 主禁烟而不能公开异议
+    description: 黑龙江将军请在都尔特增六屯，世恩以为该地当为游牧之地，开垦失策不可许。言官请山东盐课归地丁，以为一旦归地丁听民自运自销必成两淮引课之累，不可行。鸦片战争爆发，支持林则徐赴广东禁烟，力主严内治方能御外侮；时穆彰阿主和，世恩心中反对却不能公开表示异议。又奏请开发甘肃、新疆召民垦种，节饷实边。
+    source_id: s0064
     evidence: secondary
   - year: 1854
     type: 卒
-    title: 卒
-    description: 享年 86（CBDB 记载）。
-    source_id: s0010
+    title: 晋太傅致仕，咸丰四年卒谥文恭
+    description: 道光二十八年以八十寿辰晋太傅衔，赐用紫缰；帝宠遇特隆，特许紫禁城乘轿、入宫派太监扶持，每逢大寿御书对联赐之。次年得病屡请退休，帝慰留，仅解军机。道光三十年以大学士致仕。咸丰二年以乾隆壬子科举人重与鹿鸣筵宴，三年重与恩荣筵宴。咸丰四年卒，年八十六，谥文恭，入祀贤良祠。曾任《四库全书》总裁，著《思补老人年谱》《思补斋诗集》《正学编》。故居今为苏州状元博物馆。
+    source_id: s0064
     evidence: secondary
+career:
+  highest:
+    office: 武英殿大学士
+    category: 宰辅与执政
+    year_label: 道光十八年
+    source_id: s0064
+    note: 正一品，后晋太傅衔
+  last:
+    office: 武英殿大学士（致仕）
+    year_label: 道光三十年
+    source_id: s0064
+    note: 以大学士致仕
+  whereabouts:
+    category: 归隐或讲学
+    year_label: 道光三十年
+    source_id: s0064
+    note: 致仕居京，重赴鹿鸣恩荣两宴
+  death:
+    category: 待核
+    year: 1854
+    precision: circa
+    source_id: s0064
+    note: 咸丰四年卒，年八十六，谥文恭
 research_status: compiled
-research_checked_at: '2026-10-24'
-research_note: '本档由 CBDB 骨架生成（DB21 批次·第二批）：入仕（examination: jinshi）、任职、卒年均据 CBDB 数据库条目挂 s0010。夺魁名次断言不写 rank_detail（CBDB 只载「进士及第」不载名次）。叙事、籍贯考据与正史复核待后续批次。'
-cbdb_id: 54483
+research_checked_at: '2026-10-25'
+research_note: 2026-10-25 A1 批1 考据（Wikiwand 潘世恩条 + 东城区图书馆 + 快懂百科三源交叉，B 级）。无清史稿单卷本传，evidence 维持 secondary。

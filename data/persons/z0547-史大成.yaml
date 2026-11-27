@@ -1,34 +1,80 @@
 id: z0547
 name: 史大成
+zi: 及超
+hao: 立庵
 dynasty: qing
 exam_year: 1655
 reign: 顺治十二年
-native_hist: 浙江省寧波府鄞縣
+birth_year: 1621
+death_year: 1682
+native_hist: 浙江省宁波府鄞县
 native_modern: 浙江省宁波市
-ke_ci: 顺治十二年乙未科
-bio_short: 清1655 年状元。本档为 CBDB 骨架档（DB21 批次·第二批），仅收录 CBDB 有据的入仕、任职与卒年条目，叙事性内容待补。
+ke_ci: 顺治十二年乙未科（汉榜）
+bio_short: 顺治十二年汉榜状元——清代浙江第一位状元，民间谚「浙江状元始于史，终于钟」（清浙最后一位状元钟骏声应验）。殿试卷被读卷官拟为第三，顺治帝御览「文气光昌，字法敬慎，必端人也」特拔第一。至孝：母病割股和药，官府以孝子名分授钱粮；在京四年，父思子成疾绘己像寄子，大成上疏「臣若忍此，不可以为人子，亦何以为人臣」，帝览疏泪盈特批归养——一去十年，屡召不还被削职。康熙五年起用，累官礼部左侍郎。弃官在乡捐资办学修水利，康熙赐「贤良方正」匾，宁波「贤良巷」由此得名。
 tags:
-  - DB21骨架档
+  - 浙江第一状元
+  - 割股疗母
+  - 贤良方正
+  - 始于史终于钟
 events:
   - year: 1655
     type: 夺魁
-    title: 顺治十二年乙未科状元
-    description: 'CBDB 入仕记录：examination: jinshi，科年与本站名录一致。'
-    source_id: s0010
+    title: 顺治十二年乙未科汉榜状元
+    description: 鄞县人，宁波「古藤史家」之后，家道式微出生农家。十六岁秀才，明崇祯十三年举人；见明朝风雨飘摇断绝入仕之念，在乡学授课养家；清初朝廷屡召屡拒。后与严我斯、蔡启僔同举顺治甲午科浙江乡试——三状元乡试同榜，传为佳话。顺治十二年会试汉人南人榜第十八名贡士；殿试卷被读卷官拟为第三，顺治帝御览：「文气光昌，字法敬慎，必端人也。」钦定一甲第一，时年四十，授翰林院修撰。
+    source_id: s0064
+    evidence: secondary
+  - year_label: 夺魁前
+    precision: range
+    type: 轶事
+    title: 割股和药，孝子得授钱粮
+    description: 天性至孝。母病服药无效，于焦虑中学古人割股肉和药为母疗疾，当地传为佳话；官府上报朝廷，以「孝子」名分得授钱粮。
+    source_id: s0064
     evidence: secondary
   - year: 1658
     type: 升迁
-    title: 會試同考官
-    description: CBDB 任职表首条。
-    source_id: s0010
+    title: 会试同考官，充日讲官
+    description: 顺治十五年为戊戌科会试同考官，随充日讲官——为皇帝及满族官员讲解汉族传统文化，深得顺治帝赏识。
+    office: 日讲官
+    rank_grade: 6.0
+    estimated: true
+    source_id: s0064
     evidence: secondary
-  - year: 1682
-    type: 卒
-    title: 卒
-    description: 享年 64（CBDB 记载）。
-    source_id: s0010
+  - year_label: 顺治十六年—康熙五年
+    precision: range
+    type: 致仕
+    title: 上疏归养，削职十年
+    description: 在京四年，父思子成疾，请画家绘己像寄子并命子回画像。大成接信大恸，上疏：「臣父思子不见，思见子之仪容；呼子不来，频呼子之名字。臣若忍此，不可以为人子，亦何以为人臣！」顺治帝览疏泪盈，特批归养。一去十年，朝廷屡召不还，遂削职。
+    source_id: s0064
     evidence: secondary
+  - year_label: 康熙五年—二十一年
+    precision: range
+    type: 升迁
+    title: 起用，累官礼部左侍郎
+    description: 康熙五年守丧期满起用，充讲官，累官礼部左侍郎，数次主持顺天乡试及会试，政绩卓著为官场楷模。弃官在乡捐资办学、修缮水利，康熙特赠「贤良方正」匾额——宁波「贤良巷」由此得名。著《八行堂诗文》。
+    office: 礼部左侍郎
+    rank_grade: 2.5
+    source_id: s0064
+    evidence: secondary
+career:
+  highest:
+    office: 礼部左侍郎
+    category: 部院
+    source_id: s0064
+    note: 正二品（满汉侍郎制，从二品）
+  last:
+    office: 礼部左侍郎
+    source_id: s0064
+    note: 晚年归里行善
+  whereabouts:
+    category: 归隐或讲学
+    source_id: s0064
+    note: 弃官在乡办学修水利
+  death:
+    category: 待核
+    year: 1682
+    precision: circa
+    source_id: s0064
+    note: 康熙二十一年卒，年六十二
 research_status: compiled
-research_checked_at: '2026-10-24'
-research_note: '本档由 CBDB 骨架生成（DB21 批次·第二批）：入仕（examination: jinshi）、任职、卒年均据 CBDB 数据库条目挂 s0010。夺魁名次断言不写 rank_detail（CBDB 只载「进士及第」不载名次）。叙事、籍贯考据与正史复核待后续批次。'
-cbdb_id: 73306
+research_checked_at: '2026-10-25'
+research_note: 2026-10-25 A1 批1 考据（搜狗百科史大成条 + 中国宁波网贤良巷旧事 + 维基百科镜像交叉，B 级）。无清史稿单传，evidence 维持 secondary；割股疗母为地方口碑，按轶事区处理。

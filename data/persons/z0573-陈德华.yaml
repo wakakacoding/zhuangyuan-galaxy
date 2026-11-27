@@ -3,44 +3,91 @@ name: 陈德华
 zi: 云倬
 dynasty: qing
 exam_year: 1724
-reign: 雍正二
+reign: 雍正二年
 birth_year: 1696
 death_year: 1779
 native_hist: 直隶安州
-native_modern: ""
-ke_ci: 1724年进士
-bio_short: 字云倬，直隶安州人。雍正二年进士第一。授翰林修撰。累迁礼部尚书。卒年八十三。
-tags: []
+native_modern: 河北省保定市安新县
+ke_ci: 雍正二年甲辰科
+rank_detail: 一甲第一名
+bio_short: 雍正二年状元。性笃俭，缊袍蔬食，萧然如寒素；京师富民俞民弼死，诸大臣皆往吊，独不往——乾隆以此益知其操守。历官户部、兵部、礼部三尚书；乾隆八年因隐匿弟德正酷刑案左迁，十二年夺职，十四年起复。立身循礼法而不自居道学，尝谓士大夫之患莫大于近名：求立德名则实行荒，求立言名则正理晦，求立功名则纷更旧制。晚年入致仕九老图，卒年八十三。
+tags:
+  - 三部尚书
+  - 不吊富室
+  - 致仕九老
 events:
   - year: 1724
-    type: 中举
-    title: 传为1724年进士第一
-    description: 正史本传。名次取本传，本轮未逐字核录。
+    type: 夺魁
+    title: 雍正二年甲辰科状元
+    description: 直隶安州人。雍正二年一甲一名进士，授修撰，再迁侍读学士。
     source_id: s0059
-    evidence: secondary
-  - year: 1779
-    type: 卒
-    title: 卒
-    description: 卒年取本传或年谱，本轮未逐字核录。
+    evidence: primary
+  - year_label: 雍正—乾隆初
+    precision: range
+    type: 升迁
+    title: 督学广东，未终制召充一统志馆副总裁
+    description: 提督广东肇高学政，旋调广韶学政。遭母丧归，未终制，召充一统志馆副总裁官。乾隆元年迁詹事，上书房行走，再迁刑部侍郎。
+    office: 广东肇高学政
+    rank_grade: 4.0
+    estimated: true
     source_id: s0059
-    evidence: secondary
+    evidence: primary
+  - year_label: 乾隆四—七年
+    precision: range
+    type: 升迁
+    title: 历户部、兵部尚书
+    description: 四年迁户部尚书，七年调兵部尚书。
+    office: 户部尚书
+    rank_grade: 1.5
+    source_id: s0059
+    evidence: primary
+  - year: 1743
+    type: 贬谪
+    title: 隐匿弟案左迁，逾年夺职
+    description: 八年以弟德正为陕西按察使，谳狱用酷刑为巡抚所劾；德正具密折拟揭部科，为书告德华，德华沮之，未奏闻。上以既知其非是当奏闻乃为隐匿，非大臣体，下部议夺职，命左迁兵部侍郎。十二年以议处江西总兵高琦武备废弛、违例邀誉，夺职。
+    office: 兵部侍郎
+    rank_grade: 2.5
+    source_id: s0059
+    evidence: primary
+  - year_label: 乾隆十四—四十四年
+    precision: range
+    type: 升迁
+    title: 起复历工礼二部尚书，致仕入九老图
+    description: 十四年起为左副都御史，上书房行走；以督诸皇子课怠，屡诘责夺俸。二十二年迁工部侍郎，二十三年迁礼部尚书，二十九年致仕。三十六年皇太后万寿，诏绘九老图，以德华入致仕九老中。四十四年卒，年八十三。
+    office: 礼部尚书
+    rank_grade: 1.5
+    source_id: s0059
+    evidence: primary
+  - year_label: 持身
+    precision: range
+    type: 轶事
+    title: 缊袍蔬食，独不吊富室
+    description: 性笃俭，缊袍蔬食，萧然如寒素。方为尚书时，京师富民俞民弼死，诸大臣皆往吊，上闻察未往者，德华与焉。尝谓：「士大夫之患，莫大于近名。求以立德名，则必有迂怪不情之举而实行荒；求以立言名，则必有异同胜负之论而正理晦；求以立功名，则必务见所长，纷更旧制。」
+    source_id: s0059
+    evidence: primary
 career:
   highest:
     office: 礼部尚书
+    category: 部院
+    year_label: 乾隆二十三年
     source_id: s0059
-    note: 清史稿卷 302
+    note: 本传明文「迁礼部尚书」；此前户部、兵部尚书
   last:
-    office: 礼部尚书
+    office: 礼部尚书（乾隆二十九年致仕）
+    year_label: 乾隆二十九年
     source_id: s0059
-    note: 清史稿卷 302
+    note: 本传明文「二十九年，致仕」
   whereabouts:
-    status: unknown
-    note: 材料只记官历，未见致仕或归里的记载
+    category: 归隐或讲学
+    year_label: 乾隆二十九年
+    source_id: s0059
+    note: 致仕归里，三十六年犹以致仕九老应诏——以归养终老论
   death:
     category: 待核
     year: 1779
-    precision: circa
+    precision: exact
     source_id: s0059
-    note: 卒年取本传或年谱，死因未见记载
+    note: 本传「四十四年，卒，年八十三」（乾隆四十四年=1779）；死因未载
 research_status: compiled
-research_checked_at: "2026-10-21"
+research_checked_at: '2026-10-25'
+research_note: 2026-10-25 A1 批1 本传逐字核录（清史稿卷302，维基文库/文林社本）；夺魁「雍正二年一甲一名进士」、历官、致仕、卒年八十三均本传明文。生卒 1696–1779 与「年八十三」合。career.whereabouts 归为「归隐或讲学」以「致仕归里」论，category 系本站归类非本传原文。

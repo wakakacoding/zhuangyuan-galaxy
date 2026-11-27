@@ -1,34 +1,84 @@
 id: z0599
 name: 史致光
+zi: 葆甫
+hao: 渔村
 dynasty: qing
 exam_year: 1787
 reign: 乾隆五十二年
+birth_year: 1752
+death_year: 1828
 native_hist: 浙江省绍兴府山阴县
 native_modern: 浙江省绍兴市
 ke_ci: 乾隆五十二年丁未科
-bio_short: 清1787 年状元。本档为 CBDB 骨架档（DB21 批次·第二批），仅收录 CBDB 有据的入仕、任职与卒年条目，叙事性内容待补。
+bio_short: 乾隆五十二年状元，山阴人，原名步云。章学诚弟子，拔贡选汤溪教谕。由修撰外放云南，历大理知府、盐法道、贵州布政使，巡抚福建、云南，嘉庆二十五年擢云贵总督。在闽整顿盐务，在滇办永北厅苗民起事善后。道光三年授都察院左都御史，半年后病归，道光八年卒。
 tags:
-  - DB21骨架档
+  - 云贵总督
+  - 左都御史
+  - 章学诚弟子
 events:
   - year: 1787
     type: 夺魁
     title: 乾隆五十二年丁未科状元
-    description: 'CBDB 入仕记录：examination: jinshi，科年与本站名录一致。'
-    source_id: s0010
+    description: 山阴人，原名步云，字葆甫，号渔村。早年随章学诚问学，由拔贡生选汤溪县教谕。乾隆五十二年殿试一甲第一，授翰林院修撰。
+    source_id: s0064
     evidence: secondary
   - year: 1789
     type: 升迁
-    title: 鄉試考官
-    description: CBDB 任职表首条。
-    source_id: s0010
+    title: 湖北乡试正考官
+    description: 乾隆五十四年充湖北乡试正考官。是年章学诚撰《原道》，致光评为沾染宋人习气；章氏论学书简多寄其处，《文史通义》中存致致光五信。
+    office: 湖北乡试正考官
+    source_id: s0064
+    evidence: secondary
+  - year_label: 乾隆五十八年—嘉庆二十五年
+    precision: range
+    type: 升迁
+    title: 由大理知府至云贵总督
+    description: 乾隆五十八年授云南大理府知府，嘉庆元年调云南府，十年升盐法道。十九年擢按察使，旋调贵州，升布政使。二十二年升福建巡抚，与闽浙总督董教增整顿盐务：复设验掣大使、并临近盐场、议加贴盐耗。二十四年调云南巡抚，次年擢云贵总督。
+    office: 云贵总督
+    rank_grade: 1.5
+    estimated: true
+    source_id: s0064
+    evidence: secondary
+  - year: 1821
+    type: 升迁
+    title: 永北厅苗民起事善后
+    description: 道光元年永北厅土司所属苗民与汉民争地起事，并与四川大姚苗民连动。事平后致光制善后事宜十四条：汉民典卖苗田皆令过户、禁土司陋规苛派、禁客民扣留苗人牲畜。又奏请豁除永北、大姚等厅州县额征条公耗羡，均得允。
+    office: 云贵总督
+    source_id: s0064
     evidence: secondary
   - year: 1828
     type: 卒
-    title: 卒
-    description: 卒年据 CBDB。
-    source_id: s0010
+    title: 道光八年卒
+    description: 道光三年正月授都察院左都御史，半年后以病辞归。道光八年卒。李慈铭记其为官四十余年「清节」。致仕后主讲宁波月湖书院、杭州敷文书院一说，与病归系年不合，本档不采。
+    office: 都察院左都御史
+    rank_grade: 1.5
+    estimated: true
+    source_id: s0064
     evidence: secondary
+career:
+  highest:
+    office: 云贵总督
+    category: 地方
+    year_label: 嘉庆二十五年
+    source_id: s0064
+    note: 从一品；左都御史同从一品
+  last:
+    office: 都察院左都御史（病免）
+    year_label: 道光三年
+    source_id: s0064
+    note: 授任半年后病归
+  whereabouts:
+    category: 归隐或讲学
+    year_label: 道光三年后
+    source_id: s0064
+    note: 病归山阴，至卒约五年
+  death:
+    category: 待核
+    year: 1828
+    precision: exact
+    source_id: s0064
+    note: 道光八年卒，年七十七
 research_status: compiled
-research_checked_at: '2026-10-24'
-research_note: '本档由 CBDB 骨架生成（DB21 批次·第二批）：入仕（examination: jinshi）、任职、卒年均据 CBDB 数据库条目挂 s0010。夺魁名次断言不写 rank_detail（CBDB 只载「进士及第」不载名次）。叙事、籍贯考据与正史复核待后续批次。'
+research_checked_at: '2026-10-25'
+research_note: 2026-10-25 A1 批1 考据（《国朝耆献类征初编·史致光传》系年，西北大学张峰《重访章学诚及其弟子史致光》转述，B 级）。字号「青路」与「葆甫」两说并存，本档取葆甫。籍贯绍兴日报作会稽，名录作山阴，从名录。不写 rank_detail。
 cbdb_id: 57231

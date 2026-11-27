@@ -1,32 +1,76 @@
 id: z0556
 name: 归允肃
+zi: 孝仪
+hao: 惺崖
 dynasty: qing
 exam_year: 1679
-native_hist: 江苏省苏州府常熟县
-ke_ci: 1679 年科
-bio_short: 清1679 年状元。本档为 CBDB 骨架档（DB21 批次·第二批），仅收录 CBDB 有据的入仕、任职与卒年条目，叙事性内容待补。
+reign: 康熙十八年
+birth_year: 1642
+death_year: 1689
+native_hist: 江南省苏州府常熟县
+native_modern: 江苏省苏州市常熟市
+ke_ci: 康熙十八年己未科
+bio_short: 康熙十八年状元。官宦之家：父归起先崇祯十六年进士，明亡避迹乡里杜门著书；允肃为第三子，处事稳重为人谨厚。夺魁次年即典顺天乡试，考前与同考官向神立誓「毋夺于威，毋诱于利，毋牵前恩，毋邀后报」，营私甘受「妻孥戮辱之惨、子孙灭绝之报」——榜发落第者非议欲兴狱，大司寇魏象枢亲临其门拜礼方息，朝野盛誉其持正不阿，科场风气为之一变。官至少詹事，以病辞归，康熙二十八年卒。
 tags:
-  - DB21骨架档
+  - 誓神持正
+  - 魏象枢拜门
+  - 科场风气一变
 events:
   - year: 1679
     type: 夺魁
-    title: 1679 年科状元
-    description: 'CBDB 入仕记录：examination: jinshi，科年与本站名录一致。'
-    source_id: s0010
+    title: 康熙十八年己未科状元
+    description: 常熟人。经多年苦读参加己未科殿试，一甲一名；同榜榜眼孙卓、探花茆存馨。授翰林院修撰。
+    source_id: s0064
     evidence: secondary
   - year: 1681
+    type: 轶事
+    title: 典顺天乡试，誓神持正
+    description: 康熙二十年任辛酉科顺天乡试主考官。欲应试者纷纷拜谒投行卷冀通关节；允肃接受君命后纠集众同考官撰文向神立誓：「允肃等素著清贫，谬叨荣遇，期为朝廷遴选真材，不为身家营谋私窟……倘或为己营私，徇情欺主，明正国法，幽伏冥诛，甘受妻孥戮辱之惨，必膺子孙灭绝之报」「毋夺于威，毋诱于利，毋牵前恩，毋邀后报」。
+    source_id: s0064
+    evidence: secondary
+  - year_label: 康熙二十年后
+    precision: range
+    type: 轶事
+    title: 非议鹊噪，魏象枢拜门
+    description: 榜发后落第者误以为中试者与主考有关节，非议鹊噪，欲朝廷兴狱惩治。经品学硕望的大司寇魏象枢严格审查后，亲临归允肃家门拜礼，朝野才盛誉其持正不阿——自归允肃后风气大变，科考任官惯例也大有改观。
+    source_id: s0064
+    evidence: secondary
+  - year_label: 康熙年间
+    precision: range
     type: 升迁
-    title: 鄉試考官
-    description: CBDB 任职表首条。
-    source_id: s0010
+    title: 历官至少詹事
+    description: 历官日讲起居注官、中允、侍讲、侍读、侍讲学士、侍读学士，官至少詹事，与议政事。
+    office: 少詹事
+    rank_grade: 4.0
+    estimated: true
+    source_id: s0064
     evidence: secondary
   - year: 1689
     type: 卒
-    title: 卒
-    description: 享年 48（CBDB 记载）。
-    source_id: s0010
+    title: 以病辞归，康熙二十八年卒
+    description: 后以疾告归，回归故里。工诗文，著《归宫詹集》《惺厓文集》《笔诠》《蚕箔词》。
+    source_id: s0064
     evidence: secondary
+career:
+  highest:
+    office: 少詹事
+    category: 翰林文教
+    source_id: s0064
+    note: 詹事府少詹事，正四品
+  last:
+    office: 少詹事（以病告归）
+    source_id: s0064
+    note: 归里后卒
+  whereabouts:
+    category: 归隐或讲学
+    source_id: s0064
+    note: 以病辞归故里常熟
+  death:
+    category: 待核
+    year: 1689
+    precision: circa
+    source_id: s0064
+    note: 康熙二十八年卒，年四十八（CBDB 与通行合）
 research_status: compiled
-research_checked_at: '2026-10-24'
-research_note: '本档由 CBDB 骨架生成（DB21 批次·第二批）：入仕（examination: jinshi）、任职、卒年均据 CBDB 数据库条目挂 s0010。夺魁名次断言不写 rank_detail（CBDB 只载「进士及第」不载名次）。叙事、籍贯考据与正史复核待后续批次。'
-cbdb_id: 73037
+research_checked_at: '2026-10-25'
+research_note: 2026-10-25 A1 批1 考据（百度百科归允肃条 + 稽古右文论坛辑交叉，B 级）。无清史稿单传，evidence 维持 secondary。生卒 1642–1689 与「年四十八」合。

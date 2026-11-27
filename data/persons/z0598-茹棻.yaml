@@ -1,34 +1,75 @@
 id: z0598
 name: 茹棻
+zi: 稚葵
+hao: 古香
 dynasty: qing
 exam_year: 1784
 reign: 乾隆四十九年
+birth_year: 1755
+death_year: 1821
 native_hist: 浙江省绍兴府会稽县
 native_modern: 浙江省绍兴市
 ke_ci: 乾隆四十九年甲辰科
-bio_short: 清1784 年状元。本档为 CBDB 骨架档（DB21 批次·第二批），仅收录 CBDB 有据的入仕、任职与卒年条目，叙事性内容待补。
+bio_short: 乾隆四十九年状元，会稽人，父茹敦和乾隆甲戌进士。授修撰，三通馆纂修编《六书略》《七音略》；山西乡试正考官一反科场不正之风。父丧守孝时逢绍兴大水，倡议捐赈，发起兴修三江应宿闸。历奉天府丞、内阁学士、工部侍郎、左都御史，官至兵部尚书。道光元年患黄疸归里，同年卒。诰封原配俞氏一品夫人。
 tags:
-  - DB21骨架档
+  - 兵部尚书
+  - 三江应宿闸
+  - 一品夫人
 events:
   - year: 1784
     type: 夺魁
     title: 乾隆四十九年甲辰科状元
-    description: 'CBDB 入仕记录：examination: jinshi，科年与本站名录一致。'
-    source_id: s0010
+    description: 会稽人，父茹敦和乾隆甲戌进士、湖北德安同知。少时致力经史博览群书；二十三岁为乾隆丁酉孝廉，四十九年殿试一甲第一，授翰林院修撰，旋授三通馆纂修兼提调，编辑《六书略》《七音略》。
+    source_id: s0064
     evidence: secondary
-  - year: 1788
+  - year_label: 乾隆末—嘉庆初
+    precision: range
     type: 升迁
-    title: 鄉試考官
-    description: CBDB 任职表首条。
-    source_id: s0010
+    title: 典试山西，守孝兴修应宿闸
+    description: 任山西乡试正考官，以提拔真才为己任，一反科场不正之风，颇得名声。父死回绍守孝，时逢绍兴大水，倡议捐赈灾民；为防患水灾，发起兴修三江应宿闸。嘉庆元年返京授右赞善；不久母病卒归绍。
+    office: 右赞善
+    rank_grade: 6.5
+    estimated: true
+    source_id: s0064
+    evidence: secondary
+  - year_label: 嘉庆十二—二十五年
+    precision: range
+    type: 升迁
+    title: 历都御史尚书，官至兵部
+    description: 丁忧期满返京，历左右中允、洗马、侍讲侍读，迁右庶子兼日讲起居注官。十二年由少詹事简任奉天府丞兼学正，陪都士子敬服。十五年充文渊阁直阁事，迁内阁学士、工部侍郎，充江南乡试正考官；冬，五城编查保甲，以分别造册更换稽查为请，允施行。十九年擢都察院左都御史；二十一年署经筵讲官，晋吏部侍郎署兵部侍郎；二十二年工部尚书；二十四年吏部尚书；二十五年九月转兵部尚书。仁宗遗诏赐一品官衔，庇荫其子。
+    office: 兵部尚书
+    rank_grade: 1.5
+    source_id: s0064
     evidence: secondary
   - year: 1821
     type: 卒
-    title: 卒
-    description: 享年 67（CBDB 记载）。
-    source_id: s0010
+    title: 道光元年归里病卒
+    description: 道光元年身患黄疸，请假回故里，同年卒。清廷下诏悼惜，诰封原配俞氏一品夫人，余子三人均授官职。
+    source_id: s0064
     evidence: secondary
+career:
+  highest:
+    office: 兵部尚书
+    category: 部院
+    year_label: 道光元年前
+    source_id: s0064
+    note: 从一品
+  last:
+    office: 兵部尚书（病假归里）
+    year_label: 道光元年
+    source_id: s0064
+    note: 患黄疸归里
+  whereabouts:
+    category: 归隐或讲学
+    year_label: 道光元年
+    source_id: s0064
+    note: 病归会稽，同年卒
+  death:
+    category: 待核
+    year: 1821
+    precision: exact
+    source_id: s0064
+    note: 道光元年九月十一日卒（搜狗百科系年）
 research_status: compiled
-research_checked_at: '2026-10-24'
-research_note: '本档由 CBDB 骨架生成（DB21 批次·第二批）：入仕（examination: jinshi）、任职、卒年均据 CBDB 数据库条目挂 s0010。夺魁名次断言不写 rank_detail（CBDB 只载「进士及第」不载名次）。叙事、籍贯考据与正史复核待后续批次。'
-cbdb_id: 54021
+research_checked_at: '2026-10-25'
+research_note: 2026-10-25 A1 批1 考据（搜狗百科茹棻条，B 级）。evidence 维持 secondary。

@@ -5,32 +5,57 @@ hao: 海岳
 dynasty: qing
 exam_year: 1652
 reign: 顺治九年
-native_hist: 江南省常州府无锡县
-native_modern: 江苏省无锡市
 birth_year: 1623
 death_year: 1654
+native_hist: 江南省常州府无锡县
+native_modern: 江苏省无锡市
 ke_ci: 顺治九年壬辰科（汉榜）
-bio_short: 顺治九年汉榜状元——是科仿元制分满汉两榜，满榜为麻勒吉。邹忠倚上一科进士殿试不第，发愤三年终夺魁，是清朝第一个「补考状元」。惜夺魁两年即病卒，年三十二。
+bio_short: 顺治九年汉榜状元——是科仿元制分满汉两榜，满榜为麻勒吉。上一科进士殿试未通过，发愤三年终夺魁，是清朝第一个「补考状元」。书法宗欧体「劲险刻厉，于平正中见险绝」，与顺治帝书法趣味相合而获擢。性至孝：父卧病，入城买药步行数十里鞋掉不觉。淡于名利，登科后即思出尘避世，辞官隐居深山以青松为伴，两年不到病死，年仅三十二。诗清远闲放，著《雪蕉集》。
 tags:
   - 满汉分榜
   - 补考状元
+  - 欧体书法
   - 早逝
 events:
   - year: 1652
     type: 夺魁
     title: 顺治九年壬辰科汉榜状元
-    description: 是科效元朝制分设满、汉两榜：满榜状元麻勒吉（满洲第一位状元），汉榜邹忠倚。邹上一科殿试未通过，发愤三年终获魁首，授秘书院修撰。
+    description: 无锡泰伯乡人。年少随父邹兑金隐居德清武康山听岁堂攻读四书。顺治六年己丑科中进士，殿试未通过；九年以进士身份补殿试，一举夺魁，授翰林院修撰。是科效元朝制分满汉两榜：满榜状元麻勒吉，汉榜邹忠倚。书法以欧体为宗，「劲险刻厉，于平正中见险绝」，与顺治帝书法趣味相合——史称邹忠倚与孙承恩皆因此被顺治帝擢为状元。
     source_id: s0005
+    evidence: secondary
+  - year_label: 少年
+    precision: range
+    type: 轶事
+    title: 父病买药，鞋掉不觉
+    description: 性至孝。父积劳成疾卧床，忠倚入城买药步行数十里，走得太急脚上鞋子掉了也不觉得。父业布商，京口江上遇风浪，见八只客船倾覆，振臂疾呼「谁救起一人，赏布一匹」，二十余客尽得生还——义举深深感染忠倚。
+    source_id: s0064
+    evidence: secondary
   - year: 1654
     type: 卒
-    title: 顺治十一年病卒，年三十二
-    description: 夺魁仅两年即病逝——清初汉榜第一位状元的才华未及施展。
-    source_id: s0005
+    title: 辞官隐居，两年即卒，年三十二
+    description: 淡于名利，登科后即思出尘避世，辞官隐居深山老林，整日以青松为伴；两年不到病死，年仅三十二——清初汉榜第一位状元的才华未及施展。做官时仍关心学友，邀无锡文人恭旦进京并资助路费赴昌平童试。诗清远闲放不染尘垢（《夜坐》《俞家坞》），著《雪蕉集》。
+    source_id: s0064
+    evidence: secondary
 career:
-  first_office: 秘书院修撰
-  first_category: 翰林院
-  final_office: 秘书院修撰（病卒）
-  final_category: 早逝
+  highest:
+    office: 翰林院修撰
+    category: 翰林文教
+    source_id: s0005
+    note: 夺魁即授，未及升迁
+  last:
+    office: 翰林院修撰（辞官隐居）
+    source_id: s0064
+    note: 辞官两年即卒
+  whereabouts:
+    category: 归隐或讲学
+    source_id: s0064
+    note: 隐居深山以青松为伴
+  death:
+    category: 早逝
+    year: 1654
+    precision: circa
+    source_id: s0064
+    note: 顺治十一年病卒，年三十二
 research_status: compiled
-research_checked_at: '2026-10-24'
-research_note: 本档事件与断言逐条挂源；夺魁出处经 2026-10-23/24 落库复核（T02 逐条台账 + 构建守卫 §7d）。
+research_checked_at: '2026-10-25'
+research_note: 2026-10-25 A1 批1 考据（百度百科邹忠倚条 + 搜狗百科交叉，B 级；夺魁事件沿用原档 s0005 清史稿）。无清史稿单传，evidence 维持 secondary；「欧体获擢」为史称口碑，按轶事区处理。

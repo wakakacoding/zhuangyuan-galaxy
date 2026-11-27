@@ -1,28 +1,73 @@
 id: z0608
 name: 彭浚
+zi: 映旟
+hao: 宝臣
 dynasty: qing
 exam_year: 1805
 reign: 嘉庆十年
+birth_year: 1769
+death_year: 1833
 native_hist: 湖南省衡州府衡山县
-native_modern: 湖南省衡阳市
+native_modern: 湖南省衡东县
 ke_ci: 嘉庆十年乙丑科
-bio_short: 清1805 年状元。本档为 CBDB 骨架档（DB21 批次·第二批），仅收录 CBDB 有据的入仕、任职与卒年条目，叙事性内容待补。
+bio_short: 嘉庆十年状元，衡山人，清代湖南第一位状元。历翰林修撰、左右春坊赞善、户部员外郎、内阁侍读学士、太仆寺少卿，出为奉天府府丞兼提督学政、顺天府府丞。道光十二年以脚疾辞归，倾积蓄购田三百六十亩作义田，建文成公所免费收贫家子弟。次年病卒，年六十五，入祀乡贤祠。
 tags:
-  - DB21骨架档
+  - 湖南首状元
+  - 义田三百六十亩
+  - 文成公所
 events:
   - year: 1805
     type: 夺魁
     title: 嘉庆十年乙丑科状元
-    description: 'CBDB 入仕记录：examination: jinshi，科年与本站名录一致。'
-    source_id: s0010
+    description: 衡山王子塘（今衡东县珍珠乡）人。嘉庆十年殿试一甲第一，授翰林院修撰——清代湖南第一位状元。
+    source_id: s0064
     evidence: secondary
-  - year: 1811
+  - year_label: 嘉庆十年后
+    precision: range
     type: 升迁
-    title: 同考官
-    description: CBDB 任职表首条。
-    source_id: s0010
+    title: 由赞善至顺天府府丞
+    description: 历左右春坊赞善、中允，翰林院侍讲，咸安宫总裁、教习庶吉士，户部员外郎，内阁侍读学士，太仆寺少卿，出为奉天府府丞兼提督学政，终于顺天府府丞。
+    office: 顺天府府丞
+    rank_grade: 3.0
+    estimated: true
+    source_id: s0064
     evidence: secondary
+  - year: 1832
+    type: 致仕
+    title: 以脚疾辞归，置义田
+    description: 道光十二年以脚疾辞官归衡山。倾积蓄购田三百六十亩作义田，资助贫困学生；筹资建文成公所，免费收贫家子弟。
+    source_id: s0064
+    evidence: secondary
+  - year: 1833
+    type: 卒
+    title: 道光十三年病卒
+    description: 归乡次年病卒，年六十五，入祀乡贤祠。
+    source_id: s0064
+    evidence: secondary
+career:
+  highest:
+    office: 顺天府府丞
+    category: 地方
+    year_label: 道光年间
+    source_id: s0064
+    note: 正三品；前此官太仆寺少卿
+  last:
+    office: 顺天府府丞（以脚疾辞）
+    year_label: 道光十二年
+    source_id: s0064
+    note: 病免归里
+  whereabouts:
+    category: 归隐或讲学
+    year_label: 道光十二年
+    source_id: s0064
+    note: 归衡山置义田、建文成公所
+  death:
+    category: 待核
+    year: 1833
+    precision: exact
+    source_id: s0064
+    note: 归乡次年病卒，年六十五
 research_status: compiled
-research_checked_at: '2026-10-24'
-research_note: '本档由 CBDB 骨架生成（DB21 批次·第二批）：入仕（examination: jinshi）、任职、卒年均据 CBDB 数据库条目挂 s0010。夺魁名次断言不写 rank_detail（CBDB 只载「进士及第」不载名次）。叙事、籍贯考据与正史复核待后续批次。'
+research_checked_at: '2026-10-25'
+research_note: 2026-10-25 A1 批1 考据（衡东方志与状元名录交叉，B 级）。字号取通行记载。不写 rank_detail。
 cbdb_id: 63549

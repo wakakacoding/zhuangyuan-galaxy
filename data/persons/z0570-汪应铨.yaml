@@ -1,42 +1,78 @@
 id: z0570
 name: 汪应铨
-zi: 度龄（一字杜林）
+zi: 杜林（一字度龄）
+hao: 梅林
 dynasty: qing
 exam_year: 1718
 reign: 康熙五十七年
-native_hist: 江苏省苏州府常熟县
-native_modern: 江苏省苏州市常熟市（原籍安徽休宁）
 birth_year: 1685
 death_year: 1745
+native_hist: 江南苏州府常熟县（原籍休宁）
+native_modern: 江苏省苏州市常熟市
 ke_ci: 康熙五十七年戊戌科
-bio_short: 康熙五十七年状元，原籍徽州休宁，迁居常熟——徽商后裔融入江南科举世家的典型。官至左春坊赞善。与同邑汪绎（1700 年状元）前后辉映。
+bio_short: 康熙五十七年状元——未及散馆即被破格提为庶子的奇遇，也是因锋芒太露得罪权贵遭弹劾的失意者。授修撰，奉旨入值南书房；六十年任会试同考官。将升转时遭弹劾，谢职离京归乡，晚年主讲钟山书院。袁枚《随园诗话》记其人「年已四十余，面麻，身长，腰腹十围」——新婚之夜慕名自荐为妾的陆小姐见状大失所望自尽，好事者送联「国色太娇难作妾，状元虽好却非郎」，成科举史上最惨烈一则婚闻。著《闲绿斋文摘》。
 tags:
-  - 常熟状元
-  - 徽迁常熟
+  - 破格擢庶子
+  - 锋芒太露
+  - 钟山书院
 events:
   - year: 1718
     type: 夺魁
     title: 康熙五十七年戊戌科状元
-    description: 原籍徽州府休宁县，占籍常熟夺魁，授翰林院修撰。
-    source_id: s0005
-  - year_label: 康熙末—雍正年间
+    description: 原籍休宁，常熟人，出身书香门第。康熙五十年中举；五十七年殿试一甲第一，授翰林院修撰掌修国史，奉旨入值南书房。
+    source_id: s0064
+    evidence: secondary
+  - year_label: 康熙五十七年后
     precision: range
     type: 升迁
-    title: 官至左春坊赞善
-    description: 历官左春坊赞善，以词臣供职。
+    title: 未及散馆破格擢庶子
+    description: 本应进士馆研习三年散馆后方得升迁，然未及散馆便被破格提为庶子；六十年任会试同考官。后几经升迁，官至左春坊赞善。
     office: 左春坊赞善
-    rank_grade: 6
+    rank_grade: 6.0
     estimated: true
-    source_id: s0005
-  - year: 1745
-    type: 卒
-    title: 乾隆十年卒
-    source_id: s0018
+    source_id: s0064
+    evidence: secondary
+  - year_label: 康熙末
+    precision: range
+    type: 贬谪
+    title: 锋芒太露遭弹劾，谢职归乡
+    description: 将被升转，因锋芒太露得罪权贵而遭弹劾。不久谢职离京，返归故乡常熟。
+    source_id: s0064
+    evidence: secondary
+  - year_label: 晚年
+    precision: range
+    type: 著作
+    title: 主讲钟山书院
+    description: 晚年主讲于江宁钟山书院。工小楷。著《闲绿斋文摘》。
+    source_id: s0064
+    evidence: secondary
+  - year_label: 轶闻
+    precision: range
+    type: 轶事
+    title: 「状元虽好却非郎」
+    description: 袁枚《随园诗话》：「汪度（龄）中状元时，年已四十余，面麻，身长，腰腹十围。」京城陆小姐慕状元名自荐为妾，洞房夜见汪貌奇丑且酩酊大醉，五更悬梁自尽——好事者送联「国色太娇难作妾，状元虽好却非郎」。（笔记传闻，聊备一说）
+    source_id: s0064
+    evidence: secondary
 career:
-  first_office: 翰林院修撰
-  first_category: 翰林院
-  final_office: 左春坊赞善
-  final_category: 学政文教
+  highest:
+    office: 左春坊赞善
+    category: 翰林文教
+    source_id: s0064
+    note: 正六品
+  last:
+    office: 左春坊赞善（谢职归乡）
+    source_id: s0064
+    note: 遭弹劾后谢职
+  whereabouts:
+    category: 归隐或讲学
+    source_id: s0064
+    note: 归乡主讲钟山书院
+  death:
+    category: 待核
+    year: 1745
+    precision: circa
+    source_id: s0064
+    note: 1745 年卒（苏州状元条系年）
 research_status: compiled
-research_checked_at: '2026-10-24'
-research_note: 本档事件与断言逐条挂源；夺魁出处经 2026-10-23/24 落库复核（T02 逐条台账 + 构建守卫 §7d）。
+research_checked_at: '2026-10-25'
+research_note: 2026-10-25 A1 批1 考据（搜狗百科汪应铨条 + Wikiwand 苏州状元条交叉，B 级）。无清史稿单传，evidence 维持 secondary；「陆小姐自尽」为笔记传闻，按轶事区处理不作事实断言。

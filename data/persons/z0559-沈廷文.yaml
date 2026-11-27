@@ -1,26 +1,64 @@
 id: z0559
 name: 沈廷文
+zi: 原蘅
+hao: 元洲
 dynasty: qing
 exam_year: 1688
+reign: 康熙二十七年
 native_hist: 浙江省嘉兴府秀水县
-ke_ci: 1688 年科
-bio_short: 清1688 年状元。本档为 CBDB 骨架档（DB21 批次·第二批），仅收录 CBDB 有据的入仕、任职与卒年条目，叙事性内容待补。
+native_modern: 浙江省嘉兴市
+ke_ci: 康熙二十七年戊辰科
+bio_short: 康熙二十七年状元。孝行为其立身底色——父沈仲霖曾效力南明，清军入粤后被监禁，廷文亲赴军营哭诉使父获释，在京期间坚持为父贺寿。殿试对策提出「治法之立恃乎行法之治人，实政之举存乎敷政之实心」；授修撰，康熙三十三年任会试同考官，所选拔十三人后多为知名之士。博览群书，针对史料纰漏编《广事同纂》，著《广居楼诗集》六卷。仕至修撰，生卒年不详。
 tags:
-  - DB21骨架档
+  - 赴营救父
+  - 广事同纂
 events:
   - year: 1688
     type: 夺魁
-    title: 1688 年科状元
-    description: 'CBDB 入仕记录：examination: jinshi，科年与本站名录一致。'
-    source_id: s0010
+    title: 康熙二十七年戊辰科状元
+    description: 秀水人。殿试对策提出「治法之立恃乎行法之治人，实政之举存乎敷政之实心」，一甲一名，授翰林院修撰。
+    source_id: s0064
+    evidence: secondary
+  - year_label: 夺魁前
+    precision: range
+    type: 轶事
+    title: 亲赴军营哭诉救父
+    description: 父沈仲霖曾效力南明，清军入粤后被监禁——廷文亲赴军营哭诉使父获释；在京期间坚持为父贺寿。
+    source_id: s0064
     evidence: secondary
   - year: 1694
     type: 升迁
-    title: 同考官
-    description: CBDB 任职表首条。
-    source_id: s0010
+    title: 充会试同考官，拔士十三人
+    description: 康熙三十三年任会试同考官，主持选拔十三人，后多为知名之士。仕至修撰。
+    office: 会试同考官
+    rank_grade: 6.0
+    estimated: true
+    source_id: s0064
     evidence: secondary
+  - year_label: 平生
+    precision: range
+    type: 著作
+    title: 编《广事同纂》，著《广居楼诗集》
+    description: 博览群书精熟典籍，针对史料纰漏编纂《广事同纂》；另著《广居楼诗集》六卷。
+    source_id: s0064
+    evidence: secondary
+career:
+  highest:
+    office: 翰林院修撰
+    category: 翰林文教
+    source_id: s0064
+    note: 「仕至修撰」——清代少数终生未离修撰的状元
+  last:
+    office: 翰林院修撰
+    source_id: s0064
+    note: 生卒年不详
+  whereabouts:
+    status: unknown
+    note: 无致仕归里记载
+  death:
+    category: 待核
+    source_id: s0064
+    note: 生卒年无可靠记载
 research_status: compiled
-research_checked_at: '2026-10-24'
-research_note: '本档由 CBDB 骨架生成（DB21 批次·第二批）：入仕（examination: jinshi）、任职、卒年均据 CBDB 数据库条目挂 s0010。夺魁名次断言不写 rank_detail（CBDB 只载「进士及第」不载名次）。叙事、籍贯考据与正史复核待后续批次。'
-cbdb_id: 35192
+research_checked_at: '2026-10-25'
+research_note: 2026-10-25 A1 批1 考据（百度百科清朝状元条 + 稽古右文论坛辑 + 东城区图书馆交叉，B 级）。无清史稿单传，evidence 维持 secondary；生卒不详为史料实况，非检索缺口。

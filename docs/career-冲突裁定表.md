@@ -5,7 +5,7 @@
 > **裁定方式**：在 `data/seed/career-override-reviewed.json` 的 `overrides` 内加 `{ "id", "field", "value", "reason" }`；`value` 只能在**深档值 / 回填值**中择一，`reason` 必填（如周延儒「赐死结局刻意降级」）。未在 `overrides` 中列出的冲突按默认「保留深档」处理，并在 `kept_deep` 中登记。
 > **数据指纹**：`c2929ecfbc6d50fe`（roster.tsv + careers.yaml + careers-mined-qing.yaml + career-override-reviewed.json）
 
-**冲突 57 条 / 31 人** ｜ 待裁定 **0** ｜ 已裁定·覆写 **5** ｜ 已裁定·保留深档 **52**
+**冲突 53 条 / 28 人** ｜ 待裁定 **0** ｜ 已裁定·覆写 **5** ｜ 已裁定·保留深档 **48**
 
 ## 一、待裁定（0 条）
 
@@ -21,7 +21,7 @@
 | z0465 | 马铎 | `final_category` | 其他 | 学政文教 | careers.yaml | 深档「其他」为空分类；马铎终官仍为翰林院系（修撰/侍讲），归学政文教信息量与既有归类似例更贴 |
 | z0587 | 毕沅 | `first_category` | 部院 | 翰林院 | seed/careers-mined-qing.yaml | 字段定义为「夺魁后首授官职」，深档原值取的是夺魁**前**之内阁中书、军机处行走；夺魁后首授为翰林院修撰 |
 
-## 三、已裁定 · 保留深档（52 条）
+## 三、已裁定 · 保留深档（48 条）
 
 | id | 姓名 | 字段 | 深档值（生效） | 回填值（未采用） | 回填来源 | 裁定 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -50,8 +50,6 @@
 | z0542 | 吕宫 | `final_office` | 弘文院大学士、太子太保（引咎归里） | 太子太保、內翰林弘文院大學士 | seed/careers-mined-qing.yaml | 保留深档（默认） |
 | z0543 | 刘子壮 | `first_office` | 国史馆修撰 | 翰林院修撰 | seed/careers-mined-qing.yaml | 保留深档（默认） |
 | z0543 | 刘子壮 | `final_office` | 国史馆修撰（会试同考官，病卒） | 內翰林國史院修撰 | seed/careers-mined-qing.yaml | 保留深档（默认） |
-| z0545 | 邹忠倚 | `first_office` | 秘书院修撰 | 翰林院修撰 | seed/careers-mined-qing.yaml | 保留深档（默认） |
-| z0545 | 邹忠倚 | `final_office` | 秘书院修撰（病卒） | 內翰林祕書院修撰 | seed/careers-mined-qing.yaml | 保留深档（默认） |
 | z0553 | 蔡启僔 | `first_office` | 翰林院修撰、日讲官 | 翰林院修撰 | seed/careers-mined-qing.yaml | 保留深档（默认） |
 | z0553 | 蔡启僔 | `final_office` | 翰林院检讨（病退） | 右春坊右贊善 | seed/careers-mined-qing.yaml | 保留深档（默认） |
 | z0553 | 蔡启僔 | `final_category` | 归隐 | 学政文教 | seed/careers-mined-qing.yaml | 显式保留深档：终点「翰林院检讨（病退）」与归隐自洽（对照 z0483 羅倫 讲学终老落归隐） |
@@ -60,8 +58,6 @@
 | z0557 | 蔡升元 | `first_office` | 翰林院修撰（入直南书房） | 翰林院修撰 | seed/careers-mined-qing.yaml | 保留深档（默认） |
 | z0557 | 蔡升元 | `final_office` | 礼部尚书 | 禮部尚書 | seed/careers-mined-qing.yaml | 保留深档（默认） |
 | z0558 | 陆肯堂 | `final_office` | 翰林院侍读学士（早逝） | 翰林院侍讀學士 | seed/careers-mined-qing.yaml | 保留深档（默认） |
-| z0563 | 汪绎 | `final_office` | 翰林院修撰（早逝） | 翰林院修撰 | seed/careers-mined-qing.yaml | 保留深档（默认） |
-| z0570 | 汪应铨 | `final_office` | 左春坊赞善 | 左春坊贊善 | seed/careers-mined-qing.yaml | 保留深档（默认） |
 | z0572 | 于振 | `first_office` | 翰林院修撰（入直南书房） | 翰林院修撰 | seed/careers-mined-qing.yaml | 保留深档（默认） |
 | z0572 | 于振 | `final_office` | 行人司司副 | 翰林院侍讀學士、日講起居注官 | seed/careers-mined-qing.yaml | 保留深档（默认） |
 | z0572 | 于振 | `final_category` | 其他 | 学政文教 | seed/careers-mined-qing.yaml | 显式保留深档：终点为乾隆初再起之行人司司副，非文教职；回填取其被贬前的湖北学政 |
@@ -82,9 +78,9 @@
 
 | 字段 | 冲突条数 | 待裁定 | 已裁定·覆写 |
 | --- | --- | --- | --- |
-| `first_office` | 15 | 0 | 0 |
+| `first_office` | 14 | 0 | 0 |
 | `first_category` | 5 | 0 | 4 |
-| `final_office` | 31 | 0 | 0 |
+| `final_office` | 28 | 0 | 0 |
 | `final_category` | 6 | 0 | 1 |
 
 ## 五、建议复核（建议项，未生效 · 待 X2 确认）

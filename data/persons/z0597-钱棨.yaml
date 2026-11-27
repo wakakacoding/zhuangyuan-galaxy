@@ -4,36 +4,67 @@ zi: 振威
 hao: 湘舲
 dynasty: qing
 exam_year: 1781
-reign: 乾隆
-birth_year: 1734
+reign: 乾隆四十六年
+birth_year: 1743
+birth_circa: true
 death_year: 1799
 native_hist: 江苏省苏州府长洲县
 native_modern: 江苏省苏州市
 ke_ci: 乾隆四十六年辛丑科
-bio_short: 清代第一位连中三元者（上距明代商辂已三百余年）。苏州"三元坊"地名即因他而立，是江南科举文化鼎盛期的象征。
+bio_short: 乾隆四十六年状元——中国科举史上罕见的「六元及第」：县试、府试、院试、乡试（解元）、会试（会元）、殿试（状元）皆第一。乡试前曾六次落榜，四十五岁中举；距明商辂三元（1445）已 336 年，清代第一人。乾隆帝亲作《御制三元诗》：「龙虎传胪唱，太和晓日暾。国朝经百载，春榜得三元。」苏州府学东建「三元坊」，御诗碑刻立其中。因拒绝和珅收罗门下，革职留任达八年；嘉庆亲政后一年间升至从二品内阁学士兼礼部侍郎衔、提督云南学政，按试云南受瘴湿成疾，嘉庆四年卒于任上。
 tags:
   - 三元及第
-  - 苏州
+  - 六元及第
+  - 御制三元诗
+  - 拒和珅
+  - 三元坊
 events:
   - year: 1781
     type: 夺魁
-    title: 乾隆四十六年辛丑科状元，连中三元
-    description: 清代开国以来首位三元及第，高宗亲赋《三元诗》志庆，苏州府建"三元坊"表其里。
-    source_id: s0002
-  - year: 1781
-    type: 授官
-    title: 授翰林院修撰
-    source_id: s0002
-    office: 翰林院修撰
-    rank_grade: 6.5
-  - year: 1799
-    type: 卒
-    title: 卒于云南学政任上
-    description: 嘉庆四年卒于云南学政任内，年六十六。
-    source_id: s0010
-    office: 内阁学士、云南学政
-    rank_grade: 2.5
+    title: 乾隆四十六年辛丑科状元（六元及第）
+    description: 长洲人，无锡钱氏后裔。童子试中长洲县县试、苏州府府试、江苏学政院试皆第一；乾隆四十四年己亥恩科江南乡试解元——此前曾六次落榜，四十五岁中举（主考谢墉阅卷夜梦神授彩笔，醒来读到钱棨卷当解元）。四十六年会试、殿试连摘会元、状元：从明正统十年商辂三元及第到此已相距 336 年，乃清代第一人。乾隆帝亲作《御制三元诗》：「龙虎传胪唱，太和晓日暾。国朝经百载，春榜得三元。」副主考翁方纲编《三元诗集》；苏州府学东建「三元坊」，御诗碑刻立府学中。
+    source_id: s0064
+    evidence: secondary
+  - year_label: 乾隆五十一—五十八年
+    precision: range
+    type: 贬谪
+    title: 拒和珅，革职留任八年
+    description: 授翰林院修撰；五十一年任顺天乡试同考官，五十二年入直上书房充皇子师傅。和珅遣人示好欲收罗门下，断然拒绝；同年以得罪和珅被革职留任，长达八年，复职之初最高仅从四品侍读学士。
+    office: 上书房行走
+    rank_grade: 5.0
     estimated: true
+    source_id: s0064
+    evidence: secondary
+  - year_label: 嘉庆三年—四年
+    precision: range
+    type: 升迁
+    title: 一年三迁，提督云南学政
+    description: 嘉庆四年正月乾隆帝驾崩、嘉庆亲政后，钱棨一年之间由侍读学士升至从二品内阁学士兼礼部侍郎衔，仍留任提督云南学政。按试澂江、临安等府，受瘴湿成蛊疾，卒于云南任上，归葬苏州胥口镇香山。著《湘舲诗稿》。
+    office: 内阁学士兼礼部侍郎衔
+    rank_grade: 2.5
+    source_id: s0064
+    evidence: secondary
+career:
+  highest:
+    office: 内阁学士兼礼部侍郎衔
+    category: 部院
+    year_label: 嘉庆四年
+    source_id: s0064
+    note: 从二品
+  last:
+    office: 内阁学士（提督云南学政）
+    year_label: 嘉庆四年
+    source_id: s0064
+    note: 卒于云南学政任上
+  whereabouts:
+    status: unknown
+    note: 卒于任
+  death:
+    category: 待核
+    year: 1799
+    precision: circa
+    source_id: s0064
+    note: 嘉庆四年受瘴湿成疾卒于云南，归葬苏州
 research_status: compiled
-research_checked_at: '2026-10-24'
-research_note: 本档事件与断言逐条挂源；夺魁出处经 2026-10-23/24 落库复核（T02 逐条台账 + 构建守卫 §7d）。
+research_checked_at: '2026-10-25'
+research_note: 2026-10-25 A1 批1 考据（Wikiwand 钱棨条 + 维基百科镜像交叉，B 级）。无清史稿单传，evidence 维持 secondary。生年 1734/1743 两说（苏州状元条作 1734），取 1743 与「四十五岁中举」合，标 birth_circa。2026-11-27 发布前审查恢复「三元及第」标签：六元及第包含三元及第，原删除会造成 q5 与 stats.sanyuan 漏计。

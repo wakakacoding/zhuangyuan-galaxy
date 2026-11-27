@@ -1,26 +1,65 @@
 id: z0569
 name: 徐陶璋
+zi: 端揆
+hao: 达夫（别署蘅圃）
 dynasty: qing
 exam_year: 1715
-native_hist: 江苏省苏州府崑山县
-ke_ci: 1715 年科
-bio_short: 清1715 年状元。本档为 CBDB 骨架档（DB21 批次·第二批），仅收录 CBDB 有据的入仕、任职与卒年条目，叙事性内容待补。
+reign: 康熙五十四年
+birth_year: 1674
+death_year: 1738
+native_hist: 江南苏州府长洲县（祖籍昆山）
+native_modern: 江苏省苏州市
+ke_ci: 康熙五十四年乙未科
+bio_short: 康熙五十四年状元——四次会试落第的大龄夺魁者，以工整楷书闻名于世。康熙六十年任会试同考官，从落选卷中拔出山东聊城邓钟岳，后者殿试被康熙帝钦点为状元——慧眼识人，一时誉满京师。乾隆元年应诏充《雍正朝实录》纂修官；三年「编校心劳，得疾而殁」。书法入《皇清书史》。
 tags:
-  - DB21骨架档
+  - 楷书名家
+  - 慧眼拔邓钟岳
+  - 编校心劳
 events:
   - year: 1715
     type: 夺魁
-    title: 1715 年科状元
-    description: 'CBDB 入仕记录：examination: jinshi，科年与本站名录一致。'
-    source_id: s0010
+    title: 康熙五十四年乙未科状元
+    description: 祖籍昆山，长洲人。自幼酷爱书法，以工整楷书闻名。康熙四十四年中举，四次会试未中；五十四年殿试夺魁（清代第29位状元），授翰林院修撰。
+    source_id: s0064
     evidence: secondary
   - year: 1721
-    type: 升迁
-    title: 同考官
-    description: CBDB 任职表首条。
-    source_id: s0010
+    type: 轶事
+    title: 从落卷中拔出下科状元邓钟岳
+    description: 康熙六十年出任分校礼部会试官，从落选卷中搜寻，拔出邓钟岳——后来邓钟岳果然高中下科状元。徐陶璋作为同考官慧眼识人，一时誉满京城。
+    source_id: s0064
     evidence: secondary
+  - year: 1736
+    type: 著作
+    title: 应诏纂修实录
+    description: 乾隆元年应诏入京，充任《雍正朝实录》纂修实录官。曾为萧云从《丹霞山十六景册》对题诗作。
+    source_id: s0064
+    evidence: secondary
+  - year: 1738
+    type: 卒
+    title: 编校心劳，得疾而殁
+    description: 乾隆三年「编校心劳，得疾而殁」，年六十五。其书法造诣被收录于《皇清书史》。
+    source_id: s0064
+    evidence: secondary
+career:
+  highest:
+    office: 翰林院修撰（实录纂修官）
+    category: 翰林文教
+    source_id: s0064
+    note: 官止修撰
+  last:
+    office: 实录纂修官（卒于任）
+    year_label: 乾隆三年
+    source_id: s0064
+    note: 卒于编校之役
+  whereabouts:
+    status: unknown
+    note: 长期在京任职，无归隐记载
+  death:
+    category: 待核
+    year: 1738
+    precision: circa
+    source_id: s0064
+    note: 乾隆三年「得疾而殁」，年六十五
 research_status: compiled
-research_checked_at: '2026-10-24'
-research_note: '本档由 CBDB 骨架生成（DB21 批次·第二批）：入仕（examination: jinshi）、任职、卒年均据 CBDB 数据库条目挂 s0010。夺魁名次断言不写 rank_detail（CBDB 只载「进士及第」不载名次）。叙事、籍贯考据与正史复核待后续批次。'
-cbdb_id: 354080
+research_checked_at: '2026-10-25'
+research_note: 2026-10-25 A1 批1 考据（百度百科清朝文科状元条 + 稽古右文论坛辑交叉，B 级）。无清史稿单传，evidence 维持 secondary。

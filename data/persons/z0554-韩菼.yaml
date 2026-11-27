@@ -3,44 +3,80 @@ name: 韩菼
 zi: 元少
 dynasty: qing
 exam_year: 1673
-reign: 康熙十二
+reign: 康熙十二年
 birth_year: 1637
 death_year: 1704
 native_hist: 江南长洲
-native_modern: ""
-ke_ci: 1673年进士
-bio_short: 字元少，江南长洲人。康熙十二年进士第一。授翰林修撰。累迁礼部尚书。卒年六十八，谥文懿。
-tags: []
+native_modern: 江苏省苏州市
+ke_ci: 康熙十二年癸丑科
+rank_detail: 一甲第一名
+bio_short: 康熙十二年状元——会试、殿试皆第一。应顺天乡试时本已落第，尚书徐乾学从遗卷中拔出，遂成大器。制举文为一代冠冕，圣祖称「韩菼天下才，美风度，奏对诚实」「学问优长，文章大雅，前代所仅有」。两次乞假归隐西山八年，点勘诸经注疏；官至礼部尚书，屡疏乞退不允，卒于任。一生敢言：驳达海从祀文庙、争道府不当捐纳、白徐乾学之诬，立朝有风概。
+tags:
+  - 会殿皆第一
+  - 天下才
+  - 笃志经学
+  - 西山点勘
 events:
   - year: 1673
-    type: 中举
-    title: 传为1673年进士第一
-    description: 正史本传。名次取本传，本轮未逐字核录。
+    type: 夺魁
+    title: 康熙十二年癸丑科状元（会试、殿试皆第一）
+    description: 读书通五经，恬旷好山水，特工制举文。应顺天乡试，尚书徐乾学拔之遗卷中。康熙十二年会试、殿试皆第一，授修撰，充日讲起居注官。圣祖知其能文，命撰《太极图说》以进，复谕进所作制举文，召入弘德殿讲《大学》；专任纂修《孝经衍义》。
     source_id: s0059
-    evidence: secondary
-  - year: 1704
-    type: 卒
-    title: 卒
-    description: 卒年取本传或年谱，本轮未逐字核录。
+    evidence: primary
+  - year_label: 康熙十四—二十四年
+    precision: range
+    type: 升迁
+    title: 典顺天试，乞假归
+    description: 十四年典顺天试，十五年迁赞善，十六年迁侍讲，十七年复典顺天试。十八年乞假归。二十三年起故官，寻转侍读；二十四年上亲试翰林，菼列第二，迁侍讲学士，寻擢内阁学士。
+    office: 侍讲
+    rank_grade: 4.5
+    estimated: true
     source_id: s0059
-    evidence: secondary
+    evidence: primary
+  - year_label: 康熙二十六—三十四年
+    precision: range
+    type: 致仕
+    title: 再假归，筑室西山点勘群经
+    description: 二十六年再假归，筑室西山，点勘诸经注疏，旁逮诸史，居八年。三十四年召至京，命以原官总裁《大清一统志》，迁礼部侍郎，兼掌院学士。
+    source_id: s0059
+    evidence: primary
+  - year_label: 康熙三十九—四十三年
+    precision: range
+    type: 升迁
+    title: 授礼部尚书，屡乞退不允
+    description: 三十九年充经筵讲官，授礼部尚书，教习庶吉士。四十一年上疏乞解职，专意纂辑承修诸书，诏慰留之，并赐「笃志经学、润色鸿业」榜。四十二年再称疾，上不悦，敕仍留原任；四十三年再疏乞退，仍不允。是岁秋卒，恤如礼。
+    office: 礼部尚书
+    rank_grade: 1.5
+    source_id: s0059
+    evidence: primary
+  - year_label: 立朝风概
+    precision: range
+    type: 轶事
+    title: 敢言有始终：白徐乾学之诬、驳从祀、争捐纳
+    description: 其再假归也，乾学方罢官家居，两江总督傅腊塔构乾学将兴大狱，素交皆引去，菼旦暮造门，且就当事白其诬，乃已。祭酒阿理瑚请故大学士达海从祀文庙，菼谓「从祀钜典，论定匪易。达海造国书，一艺耳」，持不可；又谓道府不当捐纳。圣祖尝曰：「韩菼天下才，美风度，奏对诚实。」
+    source_id: s0059
+    evidence: primary
 career:
   highest:
     office: 礼部尚书
+    category: 部院
+    year_label: 康熙三十九年
     source_id: s0059
-    note: 清史稿卷 266
+    note: 本传明文「授礼部尚书」
   last:
-    office: 礼部尚书
+    office: 礼部尚书（再疏乞退不允，卒于任）
+    year_label: 康熙四十三年
     source_id: s0059
-    note: 清史稿卷 266
+    note: 四十三年再疏乞退仍不允，是岁秋卒
   whereabouts:
     status: unknown
-    note: 材料只记官历，未见致仕或归里的记载
+    note: 两次乞假归里筑室西山八年，属请假而非致仕；无归隐讲学终老记载
   death:
     category: 待核
     year: 1704
     precision: circa
     source_id: s0059
-    note: 卒年取本传或年谱，死因未见记载
+    note: 本传「是岁秋，卒，恤如礼」（康熙四十三年）；死因为积劳患病，未明载
 research_status: compiled
-research_checked_at: "2026-10-21"
+research_checked_at: '2026-10-25'
+research_note: 2026-10-25 A1 批1 本传逐字核录（清史稿卷266，维基文库）；夺魁「会试、殿试皆第一」、终官「授礼部尚书」、卒「四十三年……是岁秋，卒」均本传明文。谥号本传未载（通行作「文懿」，不从）。生年 1637 为通行系年，本传未载。

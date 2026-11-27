@@ -1,32 +1,73 @@
 id: z0604
 name: 赵文楷
+zi: 逸书
+hao: 介山
 dynasty: qing
 exam_year: 1796
+reign: 嘉庆元年
+birth_year: 1760
+death_year: 1808
 native_hist: 安徽省安庆府太湖县
-ke_ci: 1796 年科
-bio_short: 清1796 年状元。本档为 CBDB 骨架档（DB21 批次·第二批），仅收录 CBDB 有据的入仕、任职与卒年条目，叙事性内容待补。
+native_modern: 安徽省安庆市太湖县
+ke_ci: 嘉庆元年丙辰科
+bio_short: 嘉庆元年状元——少年家贫几至辍学，六岁作咏百舌诗「能作百般声，枝头压众鸟」；传胪一甲一名，仁宗亲笔赐诗「文楷佳名期雅正，为霖渴望副求贤」。嘉庆五年充册封琉球正使，赐上卿鳞蟒服、白玉带；东海遇风暴历五昼夜抵琉球，驻留六月恪守严规、中山王赠厚礼不受——「廉洁之声，著于海外」。归后出任山西雁平兵备道，嘉庆十三年卒于任，年四十八。六世孙赵朴初。
 tags:
-  - DB21骨架档
+  - 册封琉球
+  - 廉洁著于海外
+  - 雁平兵备道
 events:
   - year: 1796
     type: 夺魁
-    title: 1796 年科状元
-    description: 'CBDB 入仕记录：examination: jinshi，科年与本站名录一致。'
-    source_id: s0010
+    title: 嘉庆元年丙辰科状元
+    description: 太湖县人。少年家贫几至辍学，父死无力举丧厝于西园七年；六岁作咏百舌诗「桃花红未了，百舌闹春晓。能作百般声，枝头压众鸟」，十岁重阳赋「龙归一潭静，落日万山秋」。乾隆五十二年举人；六十年北上赴试，嘉庆元年春太和殿传胪一甲一名——仁宗亲笔赋诗相赠：「文楷佳名期雅正，为霖渴望副求贤。」授翰林院修撰。
+    source_id: s0064
     evidence: secondary
-  - year: 1798
+  - year_label: 嘉庆三年—四年
+    precision: range
     type: 升迁
-    title: 同考官
-    description: CBDB 任职表首条。
-    source_id: s0010
+    title: 实录馆纂修，两任同考官
+    description: 授实录馆纂修、文渊阁校理、教习庶吉士；嘉庆三年顺天乡试、四年会试两任同考官。
+    office: 翰林院修撰
+    rank_grade: 7.5
+    estimated: true
+    source_id: s0064
+    evidence: secondary
+  - year: 1800
+    type: 轶事
+    title: 册封琉球，廉洁之声著于海外
+    description: 嘉庆四年琉球中山王尚温请袭封，帝派文楷充正使，赐上卿鳞蟒服、白玉带，时年三十三。五年五月开洋出五虎门，东海风云骤变雷雨交加，历五昼夜抵达琉球；七月二十四日册封礼成。驻留六月恪守严规、清慎自矢，毫无骚扰；中山王撰文为其母祝寿、赠厚礼不受而返——「廉洁之声，著于海外」，尚温为此作文向嘉庆帝表彰其德行。舟至马齿山得一石松（传为珊瑚别种）携归，时人誉为宝。
+    source_id: s0064
     evidence: secondary
   - year: 1808
     type: 卒
-    title: 卒
-    description: 享年 48（CBDB 记载）。
-    source_id: s0010
+    title: 卒于雁平兵备道任，年四十八
+    description: 琉球归来仍供职翰林院；嘉庆九年出任山西雁平兵备道，任期四年，十三年因病卒于任所，终年四十八。光绪二十三年骸骨由雁平运回太湖，与妻妾合葬景宁乡人形山。著《石柏山房诗存》八卷（诗525首）、《楚游稿》《槎上存稿》《独秀草堂古今文》。六世孙赵朴初。
+    office: 山西雁平兵备道
+    rank_grade: 4.0
+    estimated: true
+    source_id: s0064
     evidence: secondary
+career:
+  highest:
+    office: 山西雁平兵备道
+    category: 地方
+    year_label: 嘉庆九年
+    source_id: s0064
+    note: 正四品道员
+  last:
+    office: 山西雁平兵备道
+    year_label: 嘉庆十三年
+    source_id: s0064
+    note: 卒于任所
+  whereabouts:
+    status: unknown
+    note: 卒于任
+  death:
+    category: 早逝
+    year: 1808
+    precision: circa
+    source_id: s0064
+    note: 嘉庆十三年病卒于雁平任所，年四十八
 research_status: compiled
-research_checked_at: '2026-10-24'
-research_note: '本档由 CBDB 骨架生成（DB21 批次·第二批）：入仕（examination: jinshi）、任职、卒年均据 CBDB 数据库条目挂 s0010。夺魁名次断言不写 rank_detail（CBDB 只载「进士及第」不载名次）。叙事、籍贯考据与正史复核待后续批次。'
-cbdb_id: 84178
+research_checked_at: '2026-10-25'
+research_note: 2026-10-25 A1 批1 考据（安庆党史方志网 + 太湖县博物馆赵文楷传交叉，B 级）。无清史稿单传，evidence 维持 secondary。

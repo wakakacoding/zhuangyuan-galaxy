@@ -3,44 +3,86 @@ name: 金德瑛
 zi: 汝白
 dynasty: qing
 exam_year: 1736
-reign: 乾隆元
+reign: 乾隆元年
 birth_year: 1701
 death_year: 1762
 native_hist: 浙江仁和（祖籍休宁）
-native_modern: ""
-ke_ci: 1736年进士
-bio_short: 字汝白，浙江仁和人。乾隆元年进士第一。授翰林修撰。累迁都察院左都御史。卒年六十二。祖籍休宁。
-tags: []
+native_modern: 浙江省杭州市
+ke_ci: 乾隆元年丙辰科
+rank_detail: 一甲第一名
+bio_short: 乾隆元年状元——殿试卷初拟第六，高宗亲擢第一。是岁适开博学鸿词科，以荐征而既入翰林不更试，一身占两科盛事。三任学政（江西、山东、顺天），圣祖谕「德瑛甚有操守，取士公明」；圣祖问「汝元年状元，尚作四品官耶」，数日擢太常寺卿。官至左都御史，端平简直无偏党；论诗宗黄庭坚，谓当辞必己出，为秀水派先驱。通州查仓中寒成疾，帝巡幸在途犹问「德瑛久不入值，病必重」，即以其日卒。
+tags:
+  - 高宗亲擢第一
+  - 甚有操守
+  - 秀水派先驱
+  - 三任学政
 events:
   - year: 1736
-    type: 中举
-    title: 传为1736年进士第一
-    description: 正史本传。名次取本传，本轮未逐字核录。
+    type: 夺魁
+    title: 乾隆元年丙辰科状元（廷对初置第六，高宗亲擢第一）
+    description: 浙江仁和人。乾隆元年进士，廷对初置第六，高宗亲擢第一，授修撰。是岁举博学鸿词科，德瑛以荐征，既入翰林，不更试。旋命南书房行走，充江南乡试考官；以原籍休宁辞，不许。
     source_id: s0059
-    evidence: secondary
-  - year: 1762
-    type: 卒
-    title: 卒
-    description: 卒年取本传或年谱，本轮未逐字核录。
+    evidence: primary
+  - year_label: 乾隆初—十九年
+    precision: range
+    type: 升迁
+    title: 三任学政，帝谕「甚有操守，取士公明」
+    description: 再迁右庶子，督江西学政；任满，上特谕「德瑛甚有操守，取士公明」，命留任。疏请庶吉士分教之制，得旨俞允。复四迁太常寺卿，命祭告山西诸行省帝王陵寝；疏请毁女娲陵寝黩亵塑像、改立神主，下部议行。督山东学政。
+    office: 太常寺卿
+    rank_grade: 3.0
+    estimated: true
     source_id: s0059
-    evidence: secondary
+    evidence: primary
+  - year: 1754
+    type: 轶事
+    title: 邹滕饥荒入对，帝命展赈
+    description: 十九年岁饥，上发帑治赈，而邹、滕诸县灾尤重，有司格于例限不敢以请。德瑛任满还京师，入对具言状，上特命展赈。迁内阁学士。
+    source_id: s0059
+    evidence: primary
+  - year: 1756
+    type: 轶事
+    title: 徐州水情面陈，帝嘉「诚实不欺」
+    description: 二十一年迁礼部侍郎，充江西乡试考官。使还经徐州，时河决孙家集，微山湖暴涨入运河，江南、山东连壤诸州县被水。德瑛谘访形势，入陈于上前，上嘉德瑛诚实不欺；旋命尚书刘统勋董治疏筑。二十三年督顺天学政。
+    office: 礼部侍郎
+    rank_grade: 2.5
+    source_id: s0059
+    evidence: primary
+  - year: 1761
+    type: 升迁
+    title: 擢左都御史，请罢秋审旧事宣唱
+    description: 二十六年擢左都御史，疏言秋审旧事名册宜罢宣唱，陈案既省则近事得以从容详审；上韪其言，下大学士会刑部议，请如德瑛言。十二月命稽核通州仓储，中寒病作，二十七年正月卒。
+    office: 左都御史
+    rank_grade: 1.5
+    source_id: s0059
+    evidence: primary
+  - year_label: 帝眷
+    precision: range
+    type: 轶事
+    title: 「汝元年状元，尚作四品官耶？」
+    description: 方为少詹事入对，上曰：「汝元年状元，尚作四品官耶？」数日擢太常寺卿。及病，上每见廷臣问状，且曰：「德瑛辛巳生，长朕十岁。」及病革，上方出巡幸将启跸，犹曰：「德瑛久不入值，病必重。」德瑛即以其日卒。论诗宗黄庭坚，谓当辞必己出，不主故常；同县王又曾、万光泰辈相与唱酬，号秀水派。
+    source_id: s0059
+    evidence: primary
 career:
   highest:
     office: 左都御史
+    category: 部院
+    year_label: 乾隆二十六年
     source_id: s0059
-    note: 清史稿卷 305
+    note: 本传明文「擢左都御史」
   last:
-    office: 左都御史
+    office: 左都御史（稽核通州仓储中寒病作）
+    year_label: 乾隆二十六年十二月
     source_id: s0059
-    note: 清史稿卷 305
+    note: 卒于任上
   whereabouts:
     status: unknown
-    note: 材料只记官历，未见致仕或归里的记载
+    note: 终身仕宦，无致仕归里记载
   death:
     category: 待核
     year: 1762
-    precision: circa
+    precision: exact
     source_id: s0059
-    note: 卒年取本传或年谱，死因未见记载
+    note: 本传「二十七年正月，卒」（乾隆二十七年=1762）；辛巳生（1701），帝言「长朕十岁」与之合
 research_status: compiled
-research_checked_at: "2026-10-21"
+research_checked_at: '2026-10-25'
+research_note: 2026-10-25 A1 批1 本传逐字核录（清史稿卷305，维基文库）；夺魁「廷对初置第六，高宗亲擢第一」为本传明文（状元断言最强形态）；卒年乾隆二十七年正月=1762。注意：清史稿此处「上」为高宗乾隆帝（旧档「圣祖」为误，已纠正不沿用）。

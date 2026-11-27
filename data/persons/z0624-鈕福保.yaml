@@ -1,34 +1,72 @@
 id: z0624
 name: 鈕福保
+zi: 右申
+hao: 松泉
 dynasty: qing
 exam_year: 1838
 reign: 道光十八年
-native_hist: 浙江省湖州府烏程县
+birth_year: 1805
+death_year: 1854
+native_hist: 浙江省湖州府乌程县
 native_modern: 浙江省湖州市
 ke_ci: 道光十八年戊戌科
-bio_short: 清1838 年状元。本档为 CBDB 骨架档（DB21 批次·第二批），仅收录 CBDB 有据的入仕、任职与卒年条目，叙事性内容待补。
+bio_short: 道光十八年状元——与三甲第四十名曾国藩同榜，湖州十七位状元中最后一位。少年神童：书塾众读「临财毋苟得」为「临财母苟得」，宿儒窗外讽「典礼一篇无母狗」，应声对「春秋三传有公羊」，宿儒叹服。历江南、江西乡试副主考、广西学政，官至詹事府少詹事，「江左江右，迭掌文衡」。工书法尤精小楷，偶画山水追踪董源、巨然；兼通医理，曾国藩像赞「画宗董巨，术闻岐黄」。咸丰四年卒，年五十。湖州故宅「钮氏状元厅」为浙江省文物保护单位。
 tags:
-  - DB21骨架档
+  - 春秋三传有公羊
+  - 与曾国藩同榜
+  - 画宗董巨
+  - 钮氏状元厅
 events:
   - year: 1838
     type: 夺魁
     title: 道光十八年戊戌科状元
-    description: 'CBDB 入仕记录：examination: jinshi，科年与本站名录一致。'
-    source_id: s0010
+    description: 乌程人，湖州「花林钮氏」西支，汉代两皇后五公侯之后。十三岁秀才；道光十八年殿试一甲第一，与三甲第四十名曾国藩同榜——清朝开国以来第 84 位状元，湖州十七位状元中的最后一位。授翰林院修撰。
+    source_id: s0064
     evidence: secondary
-  - year: 1839
+  - year_label: 少年
+    precision: range
+    type: 轶事
+    title: 「春秋三传有公羊」
+    description: 书塾读《礼记》，众学生把「临财毋苟得」读成「临财母苟得」；一宿儒窗外经过哑然失笑，随口讽刺「典礼一篇无母狗」。福保探头窗外应声而对：「春秋三传有公羊。」宿儒大为赞叹，称真神童。
+    source_id: s0064
+    evidence: secondary
+  - year_label: 道光十九—咸丰二年
+    precision: range
     type: 升迁
-    title: 鄉試考官
-    description: CBDB 任职表首条。
-    source_id: s0010
+    title: 迭掌文衡，官至少詹事
+    description: 道光十九年江南乡试副主考，二十年江西乡试副主考，转广西学政（二十至二十三年）；二十五年、二十七年两任会试同考官，公允取士。历左中允、司经局洗马、右庶子，上书房行走，官至詹事府少詹事。在朝以主持试事为主，「江左江右，迭掌文衡，视学粤西，广被文化」。
+    office: 詹事府少詹事
+    rank_grade: 4.0
+    source_id: s0064
     evidence: secondary
   - year: 1854
     type: 卒
-    title: 卒
-    description: 享年 49（CBDB 记载）。
-    source_id: s0010
+    title: 咸丰四年卒，年五十
+    description: 咸丰初乞休归里，买下徽商汪氏木桥头大宅「理德堂」居内静修诗书。工书法尤精小楷，偶画山水追踪董源、巨然（南派）；兼通医理，「画则曾邀宸赏，医则屡济人危」——曾国藩像赞「画宗董巨，术闻岐黄」。退居后曾发起修建乌程县学尊经阁。咸丰四年卒，年五十，葬南墩。湖州故宅「钮氏状元厅」2005 年列入浙江省文物保护单位。
+    source_id: s0064
     evidence: secondary
+career:
+  highest:
+    office: 詹事府少詹事
+    category: 翰林文教
+    source_id: s0064
+    note: 正四品
+  last:
+    office: 詹事府少詹事（乞休归里）
+    year_label: 咸丰初
+    source_id: s0064
+    note: 乞休居理德堂
+  whereabouts:
+    category: 归隐或讲学
+    year_label: 咸丰初
+    source_id: s0064
+    note: 归湖州静修诗书
+  death:
+    category: 待核
+    year: 1854
+    precision: circa
+    source_id: s0064
+    note: 咸丰四年卒，年五十
 research_status: compiled
-research_checked_at: '2026-10-24'
-research_note: '本档由 CBDB 骨架生成（DB21 批次·第二批）：入仕（examination: jinshi）、任职、卒年均据 CBDB 数据库条目挂 s0010。夺魁名次断言不写 rank_detail（CBDB 只载「进士及第」不载名次）。叙事、籍贯考据与正史复核待后续批次。'
-cbdb_id: 125162
+research_checked_at: '2026-10-25'
+research_note: 2026-10-25 A1 批1 考据（快懂百科钮福保条 + 维基百科镜像 + 湖州历史街区文三源交叉，B 级）。无清史稿单传，evidence 维持 secondary。
