@@ -1,34 +1,69 @@
 id: z0285
 name: 许安世
+zi: 少张
 dynasty: song
 exam_year: 1067
 reign: 治平四年
 native_hist: 開封襄邑
 native_modern: 河南省睢县
 ke_ci: 治平四年丁未科
-bio_short: 宋1067 年状元。本档为 CBDB 骨架档（DB21 批次），仅收录 CBDB 有据的入仕、任职与卒年条目，叙事性内容待补。
+bio_short: 治平四年状元，开封襄邑人。省试《公生明赋》为司马光所赏，擢南省第一。历郓州观察推官、集贤校理、检正中书吏房公事，元丰三年任梓州路转运判官，七年卒于黄州，年四十四。工诗文，有《许少张集》。
 tags:
-  - DB21骨架档
+  - 公生明赋
+  - 南省第一
+  - 早逝
 events:
   - year: 1067
     type: 夺魁
     title: 治平四年丁未科状元
-    description: 'CBDB 入仕记录：examination: jinshi，科年与本站名录一致。'
-    source_id: s0010
+    description: 治平四年省试以《公生明》命赋，司马光权知贡举。许安世释题意与作赋皆受称赏，遂为南省第一，后殿试夺魁。其事见周南《山房集》及《宋会要辑稿》选举记载，按后出编纂维持secondary。
+    source_id: s0067
     evidence: secondary
-  - year: 1079
+  - year: 1072
+    type: 授官
+    title: 召为集贤校理
+    description: 许安世初调郓州观察推官，熙宁五年召为集贤校理、检正中书吏房公事；八年出签书濠州判官厅公事。其早年诗文为欧阳修、王珪等器重。
+    office: 集贤校理
+    rank_grade: 6.0
+    estimated: true
+    source_id: s0067
+    evidence: secondary
+  - year: 1080
     type: 升迁
-    title: 轉運司判官
-    description: CBDB 任职表首条。
-    source_id: s0010
+    title: 任梓州路转运判官
+    description: 元丰三年为梓州路转运判官，负责一路财赋与地方监察。旧骨架只写「转运司判官」，本批据《宋会要辑稿》职官记载补足路分与年份。
+    office: 梓州路转运判官
+    rank_grade: 4.0
+    estimated: true
+    source_id: s0067
     evidence: secondary
   - year: 1084
     type: 卒
-    title: 卒
-    description: 卒年据 CBDB。
-    source_id: s0010
+    title: 卒于黄州，年四十四
+    description: 元丰七年卒于黄州，年四十四。其《咏史》有「至公一以废，智术相维持。哀哉功名士，汲汲尚趋时」句，后人以志向高洁评之。
+    source_id: s0067
     evidence: secondary
+career:
+  highest:
+    office: 梓州路转运判官
+    category: 地方
+    year: 1080
+    source_id: s0067
+    note: 《宋会要辑稿》所记实际官职
+  last:
+    office: 梓州路转运判官
+    year: 1080
+    source_id: s0067
+    note: 元丰三年除授，后卒于黄州
+  whereabouts:
+    status: unknown
+    note: 材料以梓州路任职与黄州卒事收束，无致仕归里记载
+  death:
+    category: 早逝
+    year: 1084
+    source_id: s0067
+    note: 年四十四卒于黄州
 research_status: compiled
-research_checked_at: '2026-10-24'
-research_note: '本档由 CBDB 骨架生成（DB21 批次）：入仕（examination: jinshi）、任职、卒年均据 CBDB 数据库条目挂 s0010。夺魁名次断言不写 rank_detail（CBDB 只载「进士及第」不载名次）。叙事、籍贯考据与正史复核待后续批次。'
+research_checked_at: '2026-11-27'
+research_note: 2026-11-27 A1 批2核《续资治通鉴长编》卷231、《宋会要辑稿》职官六五之四二、六六之一三及周南《山房集》卷8。省试与仕履按编纂材料secondary，未虚构《宋史》本传。
 cbdb_id: 778

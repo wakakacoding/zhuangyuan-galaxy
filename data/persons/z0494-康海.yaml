@@ -1,34 +1,68 @@
 id: z0494
 name: 康海
+zi: 德涵
+hao: 对山
 dynasty: ming
 exam_year: 1502
 reign: 弘治十五年
 native_hist: 陝西西安府武功县
 native_modern: 陕西省西安市
 ke_ci: 弘治十五年壬戌科
-bio_short: 明1502 年状元。本档为 CBDB 骨架档（DB21 批次·第二批），仅收录 CBDB 有据的入仕、任职与卒年条目，叙事性内容待补。
+rank_detail: 一甲第一名
+bio_short: 弘治十五年状元，明代前七子之一。授修撰，与李梦阳等倡和。刘瑾慕其才欲招致，康海不肯往；李梦阳下狱，他为救友谒瑾说解，梦阳获释。瑾败后康海坐党落职，与王九思同里同废，相聚沜东、鄠杜间，制乐造曲，以寄怫郁，对明代文学与曲学影响深远。
 tags:
-  - DB21骨架档
+  - 前七子
+  - 对山救友
+  - 沜东曲学
 events:
   - year: 1502
     type: 夺魁
     title: 弘治十五年壬戌科状元
-    description: 'CBDB 入仕记录：examination: jinshi，科年与本站名录一致。'
-    source_id: s0010
-    evidence: secondary
-  - year: 1502
-    type: 升迁
-    title: 翰林院修撰
-    description: CBDB 任职表首条。
-    source_id: s0010
-    evidence: secondary
+    description: 《明史》卷286载，康海字德涵，武功人，弘治十五年殿试第一，授修撰。与李梦阳等相倡和，訾议诸先达，忌者颇众。
+    source_id: s0058
+    evidence: primary
+  - year_label: 正德初
+    precision: range
+    type: 轶事
+    title: 为救李梦阳谒刘瑾
+    description: 刘瑾以康海同乡慕其才，欲招致，海不肯往。李梦阳下狱，以片纸书「对山救我」，海乃谒瑾，设诡辞说之，瑾意解，明日释梦阳。此举救友与屈身权阉相连，成为其日后被论瑾党的背景。
+    source_id: s0058
+    evidence: primary
+  - year: 1510
+    type: 贬谪
+    title: 刘瑾败，坐党落职
+    description: 正德五年刘瑾败，康海坐党落职。与王九思同里、同官、同以瑾党废，二人相聚沜东、鄠杜间，挟声伎酣饮，制乐造歌曲，自比俳优，以寄怫郁。
+    source_id: s0058
+    evidence: primary
   - year: 1540
     type: 卒
     title: 卒
-    description: 享年 66（CBDB 记载）。
+    description: 卒年据CBDB及通行系年。《明史》本传论其文学与废居，不载具体卒年，故本事件维持secondary。
     source_id: s0010
     evidence: secondary
+career:
+  highest:
+    office: 翰林院修撰
+    category: 翰林文教
+    year: 1502
+    source_id: s0058
+    note: 本传所记实际官职
+  last:
+    office: 翰林院修撰（坐刘瑾党落职）
+    year: 1510
+    source_id: s0058
+    note: 落职后无再起记载
+  whereabouts:
+    category: 归隐或讲学
+    year: 1510
+    source_id: s0058
+    note: 落职后居乡里，从事诗文曲学活动
+  death:
+    category: 待核
+    year: 1540
+    source_id: s0010
+    note: 具体卒年取CBDB，非明史本传直接系年
 research_status: compiled
-research_checked_at: '2026-10-24'
-research_note: '本档由 CBDB 骨架生成（DB21 批次·第二批）：入仕（examination: jinshi）、任职、卒年均据 CBDB 数据库条目挂 s0010。夺魁名次断言不写 rank_detail（CBDB 只载「进士及第」不载名次）。叙事、籍贯考据与正史复核待后续批次。'
+research_checked_at: '2026-11-27'
+research_note: 2026-11-27 A1 批2核《明史》卷286康海附传。夺魁、救李梦阳、坐瑾党落职及废居曲学均本传明文；卒年保留CBDB secondary，不冒充明史引文。
 cbdb_id: 34645

@@ -1,28 +1,60 @@
 id: z0501
 name: 姚淶
+zi: 维东
 dynasty: ming
 exam_year: 1523
 reign: 嘉靖二年
 native_hist: 浙江寧波府慈溪县
 native_modern: 浙江省宁波市
 ke_ci: 嘉靖二年癸未科
-bio_short: 明1523 年状元。本档为 CBDB 骨架档（DB21 批次·第二批），仅收录 CBDB 有据的入仕、任职与卒年条目，叙事性内容待补。
+rank_detail: 一甲第一名
+bio_short: 嘉靖二年状元，姚镆之子。授翰林修撰，因争大礼受廷杖，又议郊祀合祀不当轻易，召修《明伦大典》恳辞不与，累官侍读学士。其仕履集中体现嘉靖初年翰林官员在礼制之争中的立场。
 tags:
-  - DB21骨架档
+  - 大礼议
+  - 侍读学士
+  - 姚镆之子
 events:
   - year: 1523
     type: 夺魁
     title: 嘉靖二年癸未科状元
-    description: 'CBDB 入仕记录：examination: jinshi，科年与本站名录一致。'
-    source_id: s0010
-    evidence: secondary
-  - year: 1523
-    type: 升迁
-    title: 翰林院修撰
-    description: CBDB 任职表首条。
-    source_id: s0010
-    evidence: secondary
+    description: 《明史》卷200姚镆传附载，姚涞字维东，嘉靖二年殿试第一，授翰林修撰。
+    source_id: s0058
+    evidence: primary
+  - year: 1524
+    type: 贬谪
+    title: 争大礼，受廷杖
+    description: 嘉靖初大礼议起，姚涞以翰林修撰参与争论，受廷杖。与左顺门事件中的同年、同僚相互呼应，反映新君即位后宫僚礼制冲突。
+    source_id: s0058
+    evidence: primary
+  - year_label: 嘉靖年间
+    precision: range
+    type: 著作
+    title: 辞修《明伦大典》，累官侍读学士
+    description: 姚涞又议郊祀合祀不当轻易，召修《明伦大典》恳辞不与，累官侍读学士。明史附传以此数事概括其翰林仕履与礼制立场。
+    office: 侍读学士
+    rank_grade: 4.0
+    estimated: true
+    source_id: s0058
+    evidence: primary
+career:
+  highest:
+    office: 侍读学士
+    category: 翰林文教
+    year_label: 嘉靖年间
+    source_id: s0058
+    note: 明史附传所记最高实际官职
+  last:
+    office: 侍读学士
+    year_label: 嘉靖年间
+    source_id: s0058
+    note: 附传止于累官侍读学士
+  whereabouts:
+    status: unknown
+    note: 明史附传未载致仕、归里或讲学去向
+  death:
+    status: unknown
+    note: 明史附传未载卒年卒事；其他文献系年待另批核录
 research_status: compiled
-research_checked_at: '2026-10-24'
-research_note: '本档由 CBDB 骨架生成（DB21 批次·第二批）：入仕（examination: jinshi）、任职、卒年均据 CBDB 数据库条目挂 s0010。夺魁名次断言不写 rank_detail（CBDB 只载「进士及第」不载名次）。叙事、籍贯考据与正史复核待后续批次。'
+research_checked_at: '2026-11-27'
+research_note: 2026-11-27 A1 批2核《明史》卷200姚镆传附姚涞。殿试第一、争大礼廷杖、郊祀与辞修明伦大典均本传明文。附传不载卒事，故 death 明确 unknown，不借二手年谱补齐。
 cbdb_id: 65816

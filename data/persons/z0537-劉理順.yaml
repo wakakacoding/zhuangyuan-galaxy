@@ -1,26 +1,65 @@
 id: z0537
 name: 劉理順
+zi: 复礼
+hao: 湛六
 dynasty: ming
 exam_year: 1634
+reign: 崇祯七年
 native_hist: 河南開封府杞县
-ke_ci: 1634 年科
-bio_short: 明1634 年状元。本档为 CBDB 骨架档（DB21 批次·第二批），仅收录 CBDB 有据的入仕、任职与卒年条目，叙事性内容待补。
+ke_ci: 崇祯七年甲戌科
+rank_detail: 一甲第一名
+bio_short: 崇祯七年状元，杞县人。十次会试方中式，廷对帝亲擢第一，还宫喜曰「朕今日得一耆硕矣」。历南京司业、左中允、右谕德，入侍经筵兼东宫讲官，论杨嗣昌夺情被夺讲官。京师危急时捐家赀犒守城卒，城破书「成仁取义」投缳，年六十三，妻妾及仆人多从死，后谥文正，清谥文烈。
 tags:
-  - DB21骨架档
+  - 十赴会试
+  - 成仁取义
+  - 殉国
 events:
   - year: 1634
     type: 夺魁
-    title: 1634 年科状元
-    description: 'CBDB 入仕记录：examination: jinshi，科年与本站名录一致。'
-    source_id: s0010
-    evidence: secondary
+    title: 十赴会试，帝亲擢第一
+    description: 《明史》卷266载，刘理顺字复礼，杞县人，万历中举于乡，十赴会试，至崇祯七年始中式。及廷对，帝亲擢第一，还宫喜曰「朕今日得一耆硕矣」，拜修撰。
+    source_id: s0058
+    evidence: primary
+  - year: 1639
+    type: 著作
+    title: 畿辅告警，疏陈六事
+    description: 崇祯十二年春畿辅告警，刘理顺疏陈作士气、矜穷民、简良吏、定师期、信赏罚、招胁从六事。历南京司业、左中允、右谕德，入侍经筵兼东宫讲官。
+    source_id: s0058
+    evidence: primary
+  - year_label: 崇祯年间
+    precision: range
+    type: 贬谪
+    title: 论杨嗣昌夺情，被夺讲官
+    description: 杨嗣昌夺情入阁，理顺昌言于朝，嗣昌夺其讲官。开封垂陷，又建议河北设重臣、练敢死士为后图，疏格不行。嗣昌、薛国观、周延儒迭用事，理顺一无所附丽。
+    source_id: s0058
+    evidence: primary
   - year: 1644
     type: 卒
-    title: 卒
-    description: 享年 62（CBDB 记载）。
-    source_id: s0010
-    evidence: secondary
+    title: 城破书「成仁取义」投缳
+    description: 贼犯京师急，守卒缺饷，理顺诣朝房请急发帑，众唯唯，遂捐家赀犒守城卒。城破，妻万、妾李请先死，理顺大书「成仁取义，孔、孟所传。文信践之，吾何不然」，书毕投缳，年六十三，仆四人皆从死。
+    source_id: s0058
+    evidence: primary
+career:
+  highest:
+    office: 左中允、右谕德、东宫讲官
+    category: 翰林文教
+    year_label: 崇祯年间
+    source_id: s0058
+    note: 本传所记实际文教官职
+  last:
+    office: 右谕德、东宫讲官
+    year: 1644
+    source_id: s0058
+    note: 京师城破前仕履
+  whereabouts:
+    status: unknown
+    note: 本传以城破殉难收束，无致仕归里记载
+  death:
+    category: 殉职或死事
+    year: 1644
+    source_id: s0058
+    note: 京师城破投缳，年六十三，后赠詹事谥文正，清谥文烈
 research_status: compiled
-research_checked_at: '2026-10-24'
-research_note: '本档由 CBDB 骨架生成（DB21 批次·第二批）：入仕（examination: jinshi）、任职、卒年均据 CBDB 数据库条目挂 s0010。夺魁名次断言不写 rank_detail（CBDB 只载「进士及第」不载名次）。叙事、籍贯考据与正史复核待后续批次。'
+research_checked_at: '2026-11-27'
+research_note: 2026-11-27 A1 批2核《明史》卷266刘理顺传。十赴会试、廷对第一、疏陈六事、论嗣昌夺情与城破殉难均本传明文；家属与仆从死亡数字按本传，不采用笔记异文。
 cbdb_id: 132825

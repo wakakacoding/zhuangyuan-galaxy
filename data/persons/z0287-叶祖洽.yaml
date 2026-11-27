@@ -1,34 +1,77 @@
 id: z0287
 name: 叶祖洽
+zi: 敦礼
 dynasty: song
 exam_year: 1070
 reign: 熙宁三年
 native_hist: 福建邵武
 native_modern: 福建省南平市邵武市
 ke_ci: 熙宁三年庚戌科
-bio_short: 宋1070 年状元。本档为 CBDB 骨架档（DB21 批次），仅收录 CBDB 有据的入仕、任职与卒年条目，叙事性内容待补。
+rank_detail: 一甲第一名
+bio_short: 熙宁三年状元。殿试对策专投合用事者，考官宋敏求、苏轼欲黜，吕惠卿擢为第一。历国子丞、校书郎、中书舍人、给事中、吏部侍郎，仕履屡随新旧党争起伏。徽宗怒其躁妄，降集贤殿修撰、提举冲佑观，后知洪州、亳州，加徽猷阁直学士，政和末卒。
 tags:
-  - DB21骨架档
+  - 熙宁策问
+  - 吏部侍郎
+  - 党争
 events:
   - year: 1070
     type: 夺魁
-    title: 熙宁三年庚戌科状元
-    description: 'CBDB 入仕记录：examination: jinshi，科年与本站名录一致。'
-    source_id: s0010
-    evidence: secondary
-  - year: 1092
+    title: 熙宁三年殿试第一
+    description: 《宋史》卷354载，叶祖洽字敦礼，邵武人。熙宁初策试进士，所对专投合用事者，考官宋敏求、苏轼欲黜之，吕惠卿擢为第一。签书奉国军判官、判登闻检院，由国子丞知湖州，留为校书郎。
+    source_id: s0055
+    evidence: primary
+  - year_label: 元祐初
+    precision: range
+    type: 贬谪
+    title: 对策议及宗庙，出提点淮西刑狱
+    description: 元祐初历职方、兵部员外郎，加集贤校理，进礼部郎中。给事中赵君锡论其对策讪及宗庙，苏轼、刘攽认为可称议论乖谬而不可称讪，于是但出提点淮西刑狱。
+    source_id: s0055
+    evidence: primary
+  - year_label: 绍圣年间
+    precision: range
     type: 升迁
-    title: 知某州軍州事
-    description: CBDB 任职表首条。
-    source_id: s0010
-    evidence: secondary
-  - year: 1118
+    title: 入为中书舍人、给事中
+    description: 绍圣中入为左司郎中、起居郎、中书舍人、给事中。其论王珪、司马光、蔡确等事多与绍述政治相连，哲宗称其不可大用。后坐举王回出知济州，徙洪州。
+    source_id: s0055
+    evidence: primary
+  - year_label: 崇宁以后
+    precision: range
+    type: 贬谪
+    title: 曾布罢后降提举冲佑观
+    description: 曾布用事引为吏部侍郎，布罢，叶祖洽出知定州。因徽宗怒其躁妄，降集贤殿修撰、提举冲佑观，自是不复用。久之知洪州，改亳州，加徽猷阁直学士。
+    office: 吏部侍郎
+    rank_grade: 3.0
+    source_id: s0055
+    evidence: primary
+  - year_label: 政和末
+    precision: range
     type: 卒
     title: 卒
-    description: 卒年据 CBDB。
-    source_id: s0010
-    evidence: secondary
+    description: 本传仅系「政和末，卒」。旧骨架以CBDB系1118年，本档不改写为本传确年。
+    source_id: s0055
+    evidence: primary
+career:
+  highest:
+    office: 吏部侍郎
+    category: 部院
+    year_label: 曾布用事时
+    source_id: s0055
+    note: 本传明文
+  last:
+    office: 徽猷阁直学士、知亳州
+    year_label: 政和末以前
+    source_id: s0055
+    note: 本传末段所记实际地方官职
+  whereabouts:
+    status: unknown
+    note: 本传仅记宫观提举与后续知州，未记主动归隐讲学
+  death:
+    category: 待核
+    year_label: 政和末
+    precision: range
+    source_id: s0055
+    note: 本传仅系政和末，未载具体年份和死因
 research_status: compiled
-research_checked_at: '2026-10-24'
-research_note: '本档由 CBDB 骨架生成（DB21 批次）：入仕（examination: jinshi）、任职、卒年均据 CBDB 数据库条目挂 s0010。夺魁名次断言不写 rank_detail（CBDB 只载「进士及第」不载名次）。叙事、籍贯考据与正史复核待后续批次。'
+research_checked_at: '2026-11-27'
+research_note: 2026-11-27 A1 批2核《宋史》卷354叶祖洽传。名次为本传明文，官历与卒事均据本传；旧骨架1118年不再冒充正史确年。传主评价涉及党争立场，叙事保留史文语境，不另作现代褒贬。
 cbdb_id: 14584

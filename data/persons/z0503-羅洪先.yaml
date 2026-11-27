@@ -1,34 +1,72 @@
 id: z0503
 name: 羅洪先
+zi: 达夫
 dynasty: ming
 exam_year: 1529
 reign: 嘉靖八年
 native_hist: 江西吉安府吉水县
 native_modern: 江西省吉安市
 ke_ci: 嘉靖八年己丑科
-bio_short: 明1529 年状元。本档为 CBDB 骨架档（DB21 批次·第二批），仅收录 CBDB 有据的入仕、任职与卒年条目，叙事性内容待补。
+rank_detail: 一甲第一名
+bio_short: 嘉靖八年状元，明代心学重要学者。幼慕罗伦，读王守仁《传习录》而好之，师事同邑李中。夺魁授修撰即请告归，后任春坊左赞善，因与唐顺之、赵时春疏请皇太子临朝，触怒世宗被除名。归乡后精研良知学与经世实学，于天文、地志、河渠、边塞、算数无不考究，隆庆初卒，谥文庄。
 tags:
-  - DB21骨架档
+  - 江右王门
+  - 石莲洞讲学
+  - 经世实学
 events:
   - year: 1529
     type: 夺魁
     title: 嘉靖八年己丑科状元
-    description: 'CBDB 入仕记录：examination: jinshi，科年与本站名录一致。'
-    source_id: s0010
-    evidence: secondary
-  - year: 1529
-    type: 升迁
-    title: 修撰
-    description: CBDB 任职表首条。
-    source_id: s0010
-    evidence: secondary
-  - year: 1564
+    description: 《明史》卷283载，罗洪先字达夫，吉水人。年十五读王守仁《传习录》好之，欲往受业，父循不可，乃师事同邑李中。嘉靖八年举进士第一，授修撰，即请告归。
+    source_id: s0058
+    evidence: primary
+  - year: 1539
+    type: 授官
+    title: 召拜春坊左赞善
+    description: 嘉靖十八年简宫僚，召拜春坊左赞善。次年冬，与司谏唐顺之、校书赵时春疏请来岁朝正后皇太子出御文华殿受朝贺，触世宗讳忌，三人遂除名。
+    office: 春坊左赞善
+    rank_grade: 5.0
+    estimated: true
+    source_id: s0058
+    evidence: primary
+  - year_label: 嘉靖十九年后
+    precision: range
+    type: 致仕
+    title: 除名归乡，精研良知与经世实学
+    description: 归乡后甘淡泊、炼寒暑，考图观史，于天文、地志、礼乐、河渠、边塞、战阵、算数靡不精究；又均田赋、赈饥民、筹战守。虽宗良知学，强调「以无欲为本」，反对现成良知之说。居石莲洞谢客默坐，三年不出户。
+    source_id: s0058
+    evidence: primary
+  - year_label: 隆庆初
+    precision: range
     type: 卒
-    title: 卒
-    description: 享年 61（CBDB 记载）。
-    source_id: s0010
-    evidence: secondary
+    title: 卒，赠光禄少卿，谥文庄
+    description: 本传载「隆庆初卒，赠光禄少卿，谥文庄」。旧骨架以 CBDB 系于1564年，与本传「隆庆初」不合，本批取消该具体年份断言。
+    source_id: s0058
+    evidence: primary
+career:
+  highest:
+    office: 春坊左赞善
+    category: 翰林文教
+    year: 1539
+    source_id: s0058
+    note: 本传所记实际官职
+  last:
+    office: 春坊左赞善（疏请太子临朝除名）
+    year_label: 嘉靖十九年
+    source_id: s0058
+    note: 与唐顺之、赵时春同除名
+  whereabouts:
+    category: 归隐或讲学
+    year_label: 嘉靖十九年后
+    source_id: s0058
+    note: 除名归乡，研学问学、赈济乡里
+  death:
+    category: 待核
+    year_label: 隆庆初
+    precision: range
+    source_id: s0058
+    note: 本传仅系隆庆初，旧CBDB具体卒年不采为本传断言
 research_status: compiled
-research_checked_at: '2026-10-24'
-research_note: '本档由 CBDB 骨架生成（DB21 批次·第二批）：入仕（examination: jinshi）、任职、卒年均据 CBDB 数据库条目挂 s0010。夺魁名次断言不写 rank_detail（CBDB 只载「进士及第」不载名次）。叙事、籍贯考据与正史复核待后续批次。'
+research_checked_at: '2026-11-27'
+research_note: 2026-11-27 A1 批2核《明史》卷283罗洪先传。夺魁、左赞善、除名、乡居学问与卒事均本传明文。旧骨架1564年卒与「隆庆初」冲突，已改 range，不沿用CBDB具体年。
 cbdb_id: 34702

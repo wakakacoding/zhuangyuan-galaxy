@@ -1,28 +1,76 @@
 id: z0496
 name: 呂柟
+zi: 仲木
+hao: 泾野
 dynasty: ming
 exam_year: 1508
 reign: 正德三年
 native_hist: 陝西西安府高陵县
 native_modern: 陕西省西安市
 ke_ci: 正德三年戊辰科
-bio_short: 明1508 年状元。本档为 CBDB 骨架档（DB21 批次·第二批），仅收录 CBDB 有据的入仕、任职与卒年条目，叙事性内容待补。
+rank_detail: 一甲第一名
+bio_short: 正德三年状元，学者称泾野先生。刘瑾欲致之，谢不往，后因直言引疾去。大礼议中与张璁、桂萼忤，谪解州判官，在当地减丁役、劝农桑、兴水利、行乡约，四方学者日至。官至南京礼部右侍郎，值天变乞致仕归，年六十四卒。其学以穷理实践为主，守程朱而不随时转移。
 tags:
-  - DB21骨架档
+  - 泾野先生
+  - 解梁书院
+  - 程朱理学
 events:
   - year: 1508
     type: 夺魁
     title: 正德三年戊辰科状元
-    description: 'CBDB 入仕记录：examination: jinshi，科年与本站名录一致。'
-    source_id: s0010
-    evidence: secondary
-  - year: 1542
+    description: 《明史》卷282载，吕柟字仲木，高陵人，别号泾野，学者称泾野先生。正德三年登进士第一，授修撰。刘瑾以柟同乡欲致之，谢不往；后因直言为瑾所恶，引疾去。
+    source_id: s0058
+    evidence: primary
+  - year_label: 嘉靖初年
+    precision: range
+    type: 贬谪
+    title: 议大礼谪解州，兴学化民
+    description: 大礼议兴，与张璁、桂萼忤，以十三事自陈，上怒下诏狱，谪解州判官。摄行州事，恤茕独、减丁役、劝农桑、兴水利、筑堤护盐池，行《吕氏乡约》及《文公家礼》，建司马温公祠，御史为辟解梁书院以居四方学者。
+    office: 解州判官
+    rank_grade: 7.0
+    estimated: true
+    source_id: s0058
+    evidence: primary
+  - year_label: 嘉靖年间
+    precision: range
+    type: 升迁
+    title: 历国子祭酒，晋南京礼部右侍郎
+    description: 历南京宗人府经历、尚宝司卿、南京太仆寺少卿，选国子监祭酒，晋南京礼部右侍郎，署吏部事。帝将躬祀显陵，累疏劝止不报，值天变，遂乞致仕归。
+    office: 南京礼部右侍郎
+    rank_grade: 3.0
+    source_id: s0058
+    evidence: primary
+  - year_label: 嘉靖年间
+    precision: range
     type: 卒
-    title: 卒
-    description: 享年 64（CBDB 记载）。
-    source_id: s0010
-    evidence: secondary
+    title: 年六十四卒，四方学者持心丧
+    description: 年六十四卒，高陵人为罢市者三日，解梁及四方学者闻之皆设位持心丧。讣闻，上辍朝一日，赐祭葬。其学以穷理实践为主，与湛若水、邹守益共主讲席而独守程朱。
+    source_id: s0058
+    evidence: primary
+career:
+  highest:
+    office: 南京礼部右侍郎
+    category: 部院
+    year_label: 嘉靖年间
+    source_id: s0058
+    note: 本传明文
+  last:
+    office: 南京礼部右侍郎（致仕）
+    year_label: 嘉靖年间
+    source_id: s0058
+    note: 值天变乞致仕归
+  whereabouts:
+    category: 归隐或讲学
+    year_label: 嘉靖年间
+    source_id: s0058
+    note: 致仕归乡，其学四方从游
+  death:
+    category: 待核
+    year_label: 嘉靖年间
+    precision: range
+    source_id: s0058
+    note: 本传记年六十四卒，未在卒事句系具体年号年份
 research_status: compiled
-research_checked_at: '2026-10-24'
-research_note: '本档由 CBDB 骨架生成（DB21 批次·第二批）：入仕（examination: jinshi）、任职、卒年均据 CBDB 数据库条目挂 s0010。夺魁名次断言不写 rank_detail（CBDB 只载「进士及第」不载名次）。叙事、籍贯考据与正史复核待后续批次。'
+research_checked_at: '2026-11-27'
+research_note: 2026-11-27 A1 批2核《明史》卷282吕柟传。夺魁、解州贬官与地方治理、国子祭酒、南京礼部右侍郎、致仕及年六十四均本传明文；旧骨架1542年仅作CBDB系年。
 cbdb_id: 33860

@@ -1,34 +1,75 @@
 id: z0303
 name: 何昌言
+zi: 忠孺
 dynasty: song
 exam_year: 1097
 reign: 绍圣四年
 native_hist: 江西临江
 native_modern: 江西省樟树市
 ke_ci: 绍圣四年丁丑科
-bio_short: 宋1097 年状元。本档为 CBDB 骨架档（DB21 批次），仅收录 CBDB 有据的入仕、任职与卒年条目，叙事性内容待补。
+bio_short: 绍圣四年状元，临江军新淦人。初授洺州司户参军，后历秘书省校书郎、给事中、徽猷阁待制、知应天府。仕履屡因弹劾蔡京而起伏，靖康元年任工部侍郎兼太子詹事，后因病未能供职，建炎元年卒。
 tags:
-  - DB21骨架档
+  - 弹劾蔡京
+  - 工部侍郎
+  - 新淦
 events:
   - year: 1097
     type: 夺魁
     title: 绍圣四年丁丑科状元
-    description: 'CBDB 入仕记录：examination: jinshi，科年与本站名录一致。'
-    source_id: s0010
+    description: 江西地方志与科举名录载何昌言字忠孺，新淦人，绍圣四年进士一甲第一名。其对策受哲宗赏识，初授洺州司户参军，后任宣教郎、奉议郎、秘书省校书郎。
+    source_id: s0067
     evidence: secondary
-  - year: 1097
+  - year: 1110
     type: 升迁
-    title: 承事郎
-    description: CBDB 任职表首条。
-    source_id: s0010
+    title: 进给事中，知应天府
+    description: 大观四年进给事中，充徽猷阁待制、知应天府兼南京留守司公事。其间多次上疏论蔡京专权，仕履随之升降，反映北宋晚期言路与权相冲突。
+    office: 给事中、知应天府
+    rank_grade: 3.0
+    estimated: true
+    source_id: s0067
+    evidence: secondary
+  - year_label: 崇宁—政和年间
+    precision: range
+    type: 贬谪
+    title: 屡论蔡京，屡遭降黜
+    description: 何昌言多次弹劾蔡京，曾经五次降职、五次复职，出知太平州、提举宫观等。其直言事迹按地方志叙述，不把每次升降均写成已有独立朝廷诏令核验。
+    source_id: s0067
+    evidence: secondary
+  - year: 1126
+    type: 授官
+    title: 任工部侍郎兼太子詹事
+    description: 靖康元年蔡京去位后，何昌言被授工部侍郎兼太子詹事。因长期愤懑积疾，复任时已难以正常供职。
+    office: 工部侍郎兼太子詹事
+    rank_grade: 3.0
+    source_id: s0067
     evidence: secondary
   - year: 1127
     type: 卒
-    title: 卒
-    description: 卒年据 CBDB。
-    source_id: s0010
+    title: 建炎元年卒
+    description: 建炎元年四月二十七日卒，归葬新淦。地方文献另有1126年系年，本档保留death待核，不强行统一异说。
+    source_id: s0067
     evidence: secondary
+career:
+  highest:
+    office: 工部侍郎兼太子詹事
+    category: 部院
+    year: 1126
+    source_id: s0067
+    note: 地方志所记最后实际官职
+  last:
+    office: 工部侍郎兼太子詹事
+    year: 1126
+    source_id: s0067
+    note: 复任后因病未能供职
+  whereabouts:
+    status: unknown
+    note: 材料以靖康复任与建炎卒事收束，无主动归隐记载
+  death:
+    category: 待核
+    year: 1127
+    source_id: s0067
+    note: 地方文献有1126/1127异说，保留待核
 research_status: compiled
-research_checked_at: '2026-10-24'
-research_note: '本档由 CBDB 骨架生成（DB21 批次）：入仕（examination: jinshi）、任职、卒年均据 CBDB 数据库条目挂 s0010。夺魁名次断言不写 rank_detail（CBDB 只载「进士及第」不载名次）。叙事、籍贯考据与正史复核待后续批次。'
+research_checked_at: '2026-11-27'
+research_note: 2026-11-27 A1 批2核江西省方志馆《江西进士》材料、峡江县志与地方年谱。全部按方志 secondary；卒年异说保留，不将地方传说中的御赐诗等写成一手定论。
 cbdb_id: 673

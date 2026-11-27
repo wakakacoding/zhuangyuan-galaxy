@@ -1,21 +1,70 @@
 id: z0401
 name: 蒋重珍
+zi: 良贵
 dynasty: song
 exam_year: 1223
 reign: 嘉定十六年
-native_hist: 籍贯未详（待考）
+native_hist: 无锡
+native_modern: 江苏省无锡市
 ke_ci: 嘉定十六年癸未科
-bio_short: 宋1223 年状元。本档为 CBDB 骨架档（DB21 批次·第二批），仅收录 CBDB 有据的入仕、任职与卒年条目，叙事性内容待补。
+rank_detail: 一甲第一名
+bio_short: 嘉定十六年状元，无锡人。绍定二年入对，首论本心外物界限，主张人主亲揽大柄、辨君子小人。端平间屡上五事，反对关洛轻率出师，兼崇政殿说书、国史院编修、实录院检讨。官至刑部侍郎，以疾致仕，谥忠文。其奏议始终围绕君德、朝政与慎战展开。
 tags:
-  - DB21骨架档
+  - 本心外物
+  - 为君难六箴
+  - 忠文
 events:
   - year: 1223
     type: 夺魁
     title: 嘉定十六年癸未科状元
-    description: 'CBDB 入仕记录：examination: jinshi，科年与本站名录一致。'
-    source_id: s0010
-    evidence: secondary
+    description: 《宋史》卷411载，蒋重珍字良贵，无锡人，嘉定十六年进士第一，签判建康军。丁母忧改昭庆军，寻以公事与部使者异议，请祠，易签判奉国军。
+    source_id: s0055
+    evidence: primary
+  - year: 1229
+    type: 著作
+    title: 绍定二年入对，论本心外物界限
+    description: 绍定二年召入对，首以自天子至于庶人所当先知者本心外物二者界限为言：界限明，则知有天下治乱、生民休戚，而非以尊奉富贵为务；又论苞苴之物与费使民受害。迁秘书省正字。
+    source_id: s0055
+    evidence: primary
+  - year: 1234
+    type: 著作
+    title: 端平初入对，反对轻开关洛兵端
+    description: 端平初入对上五事，乞召真德秀、魏了翁。其后边帅议和战不一，重珍主张专意备守，不得已则用应兵；关洛师败后反对以忿怒再用兵，兼国史院编修官、实录院检讨官，屡陈更化旧弊。
+    source_id: s0055
+    evidence: primary
+  - year_label: 淳祐年间
+    precision: range
+    type: 致仕
+    title: 以疾守刑部侍郎致仕
+    description: 迁起居郎，以疾求去，以集英殿修撰知安吉州，权刑部侍郎。三辞不许，自劾不能取信朝廷，促觐愈力而疾不可起，诏守刑部侍郎致仕，赠朝请大夫，谥忠文。
+    office: 刑部侍郎
+    rank_grade: 3.0
+    source_id: s0055
+    evidence: primary
+career:
+  highest:
+    office: 刑部侍郎
+    category: 部院
+    year_label: 淳祐年间
+    source_id: s0055
+    note: 本传明文
+  last:
+    office: 刑部侍郎（致仕）
+    year_label: 淳祐年间
+    source_id: s0055
+    note: 以疾致仕，赠朝请大夫
+  whereabouts:
+    category: 归隐或讲学
+    year_label: 淳祐年间
+    source_id: s0055
+    note: 以疾致仕，未记其他去向
+  death:
+    category: 待核
+    year_label: 淳祐年间
+    precision: range
+    source_id: s0055
+    note: 本传以致仕、赠官与谥忠文收束，未另系卒年
 research_status: compiled
-research_checked_at: '2026-10-24'
-research_note: '本档由 CBDB 骨架生成（DB21 批次·第二批）：入仕（examination: jinshi）、任职、卒年均据 CBDB 数据库条目挂 s0010。夺魁名次断言不写 rank_detail（CBDB 只载「进士及第」不载名次）。叙事、籍贯考据与正史复核待后续批次。'
+research_checked_at: '2026-11-27'
+research_note: 2026-11-27 A1 批2核《宋史》卷411蒋重珍传。夺魁、本心外物、端平奏议、刑部侍郎致仕与谥忠文均本传明文；籍贯由本传补为无锡，消除旧骨架占位值。
 cbdb_id: 45079

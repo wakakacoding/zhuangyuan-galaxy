@@ -1,34 +1,70 @@
 id: z0538
 name: 劉同升
+zi: 晋卿
 dynasty: ming
 exam_year: 1637
 reign: 崇祯十年
 native_hist: 江西吉安府吉水县
 native_modern: 江西省吉安市
 ke_ci: 崇祯十年丁丑科
-bio_short: 明1637 年状元。本档为 CBDB 骨架档（DB21 批次·第二批），仅收录 CBDB 有据的入仕、任职与卒年条目，叙事性内容待补。
+rank_detail: 一甲第一名
+bio_short: 崇祯十年状元，刘应秋之子，师同里邹元标。廷对时年五十一，帝勉以「若尚如少年，勉之」，授翰林修撰。抗疏论杨嗣昌夺情入阁，谪福建按察司知事，移疾归。南都不守后与杨廷麟谋兴复，唐王加祭酒，入赣州筹兵食，加詹事兼兵部左侍郎，抚南、赣，十二月卒于赣州。
 tags:
-  - DB21骨架档
+  - 抗疏夺情
+  - 赣州兴复
+  - 刘应秋之子
 events:
   - year: 1637
     type: 夺魁
     title: 崇祯十年丁丑科状元
-    description: 'CBDB 入仕记录：examination: jinshi，科年与本站名录一致。'
-    source_id: s0010
-    evidence: secondary
-  - year: 1637
-    type: 升迁
-    title: 翰林修撰
-    description: CBDB 任职表首条。
-    source_id: s0010
-    evidence: secondary
+    description: 《明史》卷216载，刘同升字晋卿，师同里邹元标，崇祯十年殿试第一。庄烈帝问年几何，对曰「五十有一」，帝曰「若尚如少年，勉之」，授翰林修撰。
+    source_id: s0058
+    evidence: primary
+  - year_label: 崇祯年间
+    precision: range
+    type: 贬谪
+    title: 抗疏杨嗣昌夺情，谪福建知事
+    description: 杨嗣昌夺情入阁，刘同升抗疏指其缞绖在身骤入办事，兼枢部与纶扉，和议自专、掩败为胜，并直言「嗣昌得罪名教，臣亦得罪名教矣」。疏入，帝大怒，谪福建按察司知事，移疾归。
+    office: 福建按察司知事
+    rank_grade: 8.0
+    estimated: true
+    source_id: s0058
+    evidence: primary
+  - year: 1645
+    type: 授官
+    title: 与杨廷麟谋兴复，入赣州筹兵食
+    description: 南都不守，江西郡县多失，刘同升携家将入福建，止雩都，与杨廷麟谋兴复。唐王加同升祭酒，乃入赣州，偕廷麟筹兵食，取吉安、临江，加詹事兼兵部左侍郎。
+    office: 詹事兼兵部左侍郎
+    rank_grade: 3.0
+    source_id: s0058
+    evidence: primary
   - year: 1645
     type: 卒
-    title: 卒
-    description: 享年 48（CBDB 记载）。
-    source_id: s0010
-    evidence: secondary
+    title: 抚南、赣，十二月卒于赣州
+    description: 同升已羸疾，日与士大夫讲忠孝大节，闻者咸奋。以廷麟请，抚南、赣，十二月卒于赣州。本传明载其卒地与月份，旧骨架享年四十八仅作CBDB系年。
+    source_id: s0058
+    evidence: primary
+career:
+  highest:
+    office: 詹事兼兵部左侍郎
+    category: 部院
+    year: 1645
+    source_id: s0058
+    note: 本传明文
+  last:
+    office: 詹事兼兵部左侍郎、抚南赣
+    year: 1645
+    source_id: s0058
+    note: 在赣州筹划兴复期间去世
+  whereabouts:
+    status: unknown
+    note: 本传以赣州兴复与卒事收束，非主动致仕归隐
+  death:
+    category: 待核
+    year: 1645
+    source_id: s0058
+    note: 本传载羸疾、十二月卒于赣州，非战场阵亡
 research_status: compiled
-research_checked_at: '2026-10-24'
-research_note: '本档由 CBDB 骨架生成（DB21 批次·第二批）：入仕（examination: jinshi）、任职、卒年均据 CBDB 数据库条目挂 s0010。夺魁名次断言不写 rank_detail（CBDB 只载「进士及第」不载名次）。叙事、籍贯考据与正史复核待后续批次。'
+research_checked_at: '2026-11-27'
+research_note: 2026-11-27 A1 批2核《明史》卷216刘应秋传附刘同升。夺魁、抗疏夺情、赣州兴复与十二月卒均本传明文；death按羸疾记待核，不误标战死。
 cbdb_id: 123769

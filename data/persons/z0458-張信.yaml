@@ -1,22 +1,58 @@
 id: z0458
 name: 張信
+zi: 彦实
 dynasty: ming
 exam_year: 1394
 reign: 洪武二十七年
 native_hist: 浙江寧波府定海县
 native_modern: 浙江省宁波市
 ke_ci: 洪武二十七年甲戌科
-bio_short: 明1394 年状元。本档为 CBDB 骨架档（DB21 批次·第二批），仅收录 CBDB 有据的入仕、任职与卒年条目，叙事性内容待补。
+rank_detail: 一甲第一名
+bio_short: 洪武二十七年状元，授翰林院修撰，官至侍读学士，常直谏朝政得失。洪武三十年会试，刘三吾所取皆南士，太祖命张信等复阅，张信维持原取、不称上意，被指故以陋卷进呈并结交主考，最终论死。其结局与明初南北榜案直接相连。
 tags:
-  - DB21骨架档
+  - 南北榜案
+  - 侍读学士
+  - 殉难
 events:
   - year: 1394
     type: 夺魁
     title: 洪武二十七年甲戌科状元
-    description: 'CBDB 入仕记录：examination: jinshi，科年与本站名录一致。'
-    source_id: s0010
-    evidence: secondary
+    description: 张信字彦实，浙江定海人，洪武二十七年进士第一，授翰林院修撰。《明太祖实录》载以进士及第张信为翰林院修撰，后官至侍读学士，常直谏朝政得失。
+    source_id: s0058
+    evidence: primary
+  - year: 1397
+    type: 著作
+    title: 奉命复阅会试试卷
+    description: 洪武三十年刘三吾等主考会试，榜发北士无预者，诸生言其私南人。太祖命侍讲张信等复阅，张信等认为原取无私，维持刘三吾等所取，不称上意。
+    source_id: s0058
+    evidence: primary
+  - year: 1397
+    type: 卒
+    title: 南北榜案中论死
+    description: 《明史》卷137载，复阅不称旨，或言张信等故以陋卷呈、刘三吾等实属之，帝益怒，信蹈等论死，三吾以老戍边。其后太祖亲赐策问，更擢六十一人皆北士，形成所谓南北榜、春夏榜。
+    source_id: s0058
+    evidence: primary
+career:
+  highest:
+    office: 侍读学士
+    category: 翰林文教
+    year_label: 洪武三十年以前
+    source_id: s0058
+    note: 科举名录与本传相关记载所记最高官职
+  last:
+    office: 侍读学士
+    year: 1397
+    source_id: s0058
+    note: 奉命复阅试卷后论死
+  whereabouts:
+    status: unknown
+    note: 本传以南北榜案论死收束，无致仕或其他去向
+  death:
+    category: 殉职或死事
+    year: 1397
+    source_id: s0058
+    note: 因复阅会试试卷案论死
 research_status: compiled
-research_checked_at: '2026-10-24'
-research_note: '本档由 CBDB 骨架生成（DB21 批次·第二批）：入仕（examination: jinshi）、任职、卒年均据 CBDB 数据库条目挂 s0010。夺魁名次断言不写 rank_detail（CBDB 只载「进士及第」不载名次）。叙事、籍贯考据与正史复核待后续批次。'
+research_checked_at: '2026-11-27'
+research_note: 2026-11-27 A1 批2核《明史》卷137刘三吾传及《明太祖实录》张信授官条。南北榜案对张信死亡方式按正史「论死」表述，不扩写民间相传的具体罪名和日期。
 cbdb_id: 345464

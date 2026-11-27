@@ -1,28 +1,70 @@
 id: z0522
 name: 唐文獻
+zi: 元征
 dynasty: ming
 exam_year: 1586
 reign: 万历十四年
 native_hist: 南直隸松江府华亭县
 native_modern: 上海市松江区
 ke_ci: 万历十四年丙戌科
-bio_short: 明1586 年状元。本档为 CBDB 骨架档（DB21 批次·第二批），仅收录 CBDB 有据的入仕、任职与卒年条目，叙事性内容待补。
+rank_detail: 一甲第一名
+bio_short: 万历十四年状元，华亭人。授修撰，历詹事，官至礼部右侍郎、掌翰林院事。沈一贯以妖书事倾郭正域，唐文献与杨道宾、周如砥、陶望龄往见力争，使狱事稍解。又援助李沂、华钰，掌翰林考察时拒绝执政私请，卒于官，赠礼部尚书，谥文恪。
 tags:
-  - DB21骨架档
+  - 妖书案
+  - 礼部右侍郎
+  - 文恪
 events:
   - year: 1586
     type: 夺魁
     title: 万历十四年丙戌科状元
-    description: 'CBDB 入仕记录：examination: jinshi，科年与本站名录一致。'
-    source_id: s0010
-    evidence: secondary
-  - year: 1605
+    description: 《明史》卷216载，唐文献字元征，华亭人，万历十四年进士第一，授修撰，历詹事。
+    source_id: s0058
+    evidence: primary
+  - year_label: 万历年间
+    precision: range
+    type: 著作
+    title: 力争郭正域狱事
+    description: 沈一贯以妖书事倾尚书郭正域，唐文献偕杨道宾、周如砥、陶望龄往见，指出台省承风下石，若不及早了此狱，将无以谢天下。狱得稍解，文献等以是失政府意。
+    source_id: s0058
+    evidence: primary
+  - year_label: 万历年间
+    precision: range
+    type: 轶事
+    title: 援李沂、救华钰
+    description: 同年生给事中李沂劾张鲸被廷杖，文献掖之出，资给汤药；荆州推官华钰忤税监逮下诏狱，文献力周旋，得无死。其出赵用贤门，以名节相矜许。
+    source_id: s0058
+    evidence: primary
+  - year_label: 万历年间
+    precision: range
     type: 卒
-    title: 卒
-    description: 卒年据 CBDB。
-    source_id: s0010
-    evidence: secondary
+    title: 卒于官，赠礼部尚书
+    description: 拜礼部右侍郎、掌翰林院事。掌翰林日当考察，执政欲庇一人，文献执不许，后卒于官，赠礼部尚书，谥文恪。
+    office: 礼部右侍郎
+    rank_grade: 3.0
+    source_id: s0058
+    evidence: primary
+career:
+  highest:
+    office: 礼部右侍郎、掌翰林院事
+    category: 部院
+    year_label: 万历后期
+    source_id: s0058
+    note: 本传明文
+  last:
+    office: 礼部右侍郎、掌翰林院事
+    year: 1605
+    source_id: s0058
+    note: 卒于官，赠礼部尚书
+  whereabouts:
+    status: unknown
+    note: 本传以掌翰林院任内卒事收束，无致仕归里记载
+  death:
+    category: 待核
+    year_label: 万历年间
+    precision: range
+    source_id: s0058
+    note: 本传载卒官、赠礼部尚书、谥文恪，未记具体病因
 research_status: compiled
-research_checked_at: '2026-10-24'
-research_note: '本档由 CBDB 骨架生成（DB21 批次·第二批）：入仕（examination: jinshi）、任职、卒年均据 CBDB 数据库条目挂 s0010。夺魁名次断言不写 rank_detail（CBDB 只载「进士及第」不载名次）。叙事、籍贯考据与正史复核待后续批次。'
+research_checked_at: '2026-11-27'
+research_note: 2026-11-27 A1 批2核《明史》卷216唐文献传。夺魁、郭正域案、援李沂华钰、掌翰林考察与卒官均本传明文，career 分类按礼部右侍郎实际官职。
 cbdb_id: 123861

@@ -1,28 +1,75 @@
 id: z0532
 name: 錢士升
+zi: 抑之
 dynasty: ming
 exam_year: 1616
 reign: 万历四十四年
 native_hist: 浙江嘉興府嘉善县
 native_modern: 浙江省嘉兴市
 ke_ci: 万历四十四年丙辰科
-bio_short: 明1616 年状元。本档为 CBDB 骨架档（DB21 批次·第二批），仅收录 CBDB 有据的入仕、任职与卒年条目，叙事性内容待补。
+rank_detail: 一甲第一名
+bio_short: 万历四十四年状元，晚明阁臣、学者。天启初以养母乞归，赵南星、魏大中等遭阉党之祸，皆力为营护，破产相助。崇祯间起南京礼部右侍郎，后拜礼部尚书兼东阁大学士。献「宽、简、虚、平」四箴，反对籍没江南富户，以去就争之，终致仕归。著有《南宋书》《逊国逸书》等。
 tags:
-  - DB21骨架档
+  - 四箴
+  - 东林营护
+  - 文渊阁大学士
 events:
   - year: 1616
     type: 夺魁
     title: 万历四十四年丙辰科状元
-    description: 'CBDB 入仕记录：examination: jinshi，科年与本站名录一致。'
-    source_id: s0010
-    evidence: secondary
+    description: 《明史》卷251载，钱士升字抑之，嘉善人，万历四十四年殿试第一，授修撰。天启初以养母乞归，进左中允不赴。
+    source_id: s0058
+    evidence: primary
+  - year_label: 天启年间
+    precision: range
+    type: 轶事
+    title: 破产营救东林诸人
+    description: 高邑赵南星、同里魏大中受珰祸，及江西同年生万燝杖死追赃，钱士升皆力为营护，破产助之，以此为东林所推。
+    source_id: s0058
+    evidence: primary
+  - year: 1633
+    type: 升迁
+    title: 拜礼部尚书兼东阁大学士
+    description: 崇祯元年起少詹事，四年起南京礼部右侍郎，六年九月召拜礼部尚书兼东阁大学士，参预机务。明年入朝，请停事例、罢鼓铸、严赃吏、止遣官督催新旧饷，帝悉从之。
+    office: 礼部尚书兼东阁大学士
+    rank_grade: 1.5
+    source_id: s0058
+    evidence: primary
+  - year: 1636
+    type: 致仕
+    title: 献四箴，反对籍没富民而乞休
+    description: 钱士升撰「宽以御众、简以临下、虚以宅心、平以出政」四箴。武生李琎请括江南富户，士升斥为乱本，以去就争之；帝责其沽名，士升惶惧引罪乞休，帝即许之。
+    source_id: s0058
+    evidence: primary
   - year: 1652
     type: 卒
     title: 卒
-    description: 享年 78（CBDB 记载）。
+    description: 卒年据CBDB及通行年谱，明史本传主体止于致仕，具体卒年不作为明史原文断言。
     source_id: s0010
     evidence: secondary
+career:
+  highest:
+    office: 礼部尚书兼东阁大学士
+    category: 宰辅与执政
+    year: 1633
+    source_id: s0058
+    note: 本传明文，后兼文渊阁
+  last:
+    office: 礼部尚书兼东阁大学士（致仕）
+    year: 1636
+    source_id: s0058
+    note: 以四箴及反对籍没富民去位
+  whereabouts:
+    category: 归隐或讲学
+    year: 1636
+    source_id: s0058
+    note: 致仕归乡，晚年治学与著述见通行年谱
+  death:
+    category: 待核
+    year: 1652
+    source_id: s0010
+    note: 具体卒年取CBDB，非明史本传直接系年
 research_status: compiled
-research_checked_at: '2026-10-24'
-research_note: '本档由 CBDB 骨架生成（DB21 批次·第二批）：入仕（examination: jinshi）、任职、卒年均据 CBDB 数据库条目挂 s0010。夺魁名次断言不写 rank_detail（CBDB 只载「进士及第」不载名次）。叙事、籍贯考据与正史复核待后续批次。'
+research_checked_at: '2026-11-27'
+research_note: 2026-11-27 A1 批2核《明史》卷251钱士升传。夺魁、营救东林、入阁、四箴与致仕均本传明文；卒年仍按CBDB secondary单列，不与明史引文混用。
 cbdb_id: 86453

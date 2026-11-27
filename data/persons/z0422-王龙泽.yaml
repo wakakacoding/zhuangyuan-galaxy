@@ -1,27 +1,67 @@
 id: z0422
 name: 王龙泽
+zi: 潜渊
 dynasty: song
 exam_year: 1274
 reign: 咸淳十年
-native_hist: 籍贯未详（待考）
+native_hist: 义乌
+native_modern: 浙江省金华市义乌市
 ke_ci: 咸淳十年甲戌科
-bio_short: 宋1274 年状元。本档为 CBDB 骨架档（DB21 批次·第二批），仅收录 CBDB 有据的入仕、任职与卒年条目，叙事性内容待补。
+rank_detail: 一甲第一名
+bio_short: 咸淳十年状元，南宋末代状元，义乌人。授承事郎、签书昭庆军节度判官厅公事，因宋亡未上。乡居读书讲学多年，入元后由留梦炎荐，特授江南行台监察御史，在任尊贤养老、剪除豪蠹，并以赈恤民生为务。其生平跨越南宋亡国与入元出仕两个时期。
 tags:
-  - DB21骨架档
+  - 南宋末代状元
+  - 江南行台监察御史
+  - 义乌
 events:
   - year: 1274
     type: 夺魁
     title: 咸淳十年甲戌科状元
-    description: 'CBDB 入仕记录：examination: jinshi，科年与本站名录一致。'
-    source_id: s0010
+    description: 《文献通考·宋登科记总目》载咸淳十年状元王龙泽，《宋季三朝政要》记度宗以疾未及临轩而崩，上谅阴类试，王龙泽等比廷试出身。授承事郎、签书昭庆军节度判官厅公事，未上。
+    source_id: s0070
+    evidence: primary
+  - year: 1276
+    type: 致仕
+    title: 宋亡未仕，回乡读书讲学
+    description: 德祐二年元军进攻临安，恭帝君臣投降，南宋亡。王龙泽以状元授官而未及赴任，回乡读书、教书、研究理学，乡居多年。所谓「龙在泽，飞不得」民谣反映末世才俊难以履职的处境。
+    source_id: s0070
     evidence: secondary
   - year: 1291
-    type: 升迁
-    title: 南臺察院監察御史
-    description: CBDB 任职表首条。
-    source_id: s0010
+    type: 授官
+    title: 入元，特授江南行台监察御史
+    description: 《元史·熊朋耒传》载，元世祖初得江南，求宋遗士而用之，以故相留梦炎为尚书，召甲戌状元王龙泽为江南行台监察御史。方志记其到任后尊贤养老、剪除豪蠹，遇旱蝗捐俸赈恤。
+    office: 江南行台监察御史
+    rank_grade: 4.0
+    estimated: true
+    source_id: s0070
+    evidence: primary
+  - year: 1294
+    type: 卒
+    title: 至元三十一年卒
+    description: 卒年据地方文献与宗谱系年。《元史》只载入元授官，不载卒事，故本事件维持secondary，不把被害传说写成定论。
+    source_id: s0070
     evidence: secondary
+career:
+  highest:
+    office: 江南行台监察御史
+    category: 部院
+    year: 1291
+    source_id: s0070
+    note: 《元史》明文
+  last:
+    office: 江南行台监察御史
+    year: 1291
+    source_id: s0070
+    note: 入元后实际所授官职
+  whereabouts:
+    status: unknown
+    note: 宋亡后曾乡居讲学，入元又出仕，不能单以归隐概括最终去向
+  death:
+    category: 待核
+    year: 1294
+    source_id: s0070
+    note: 卒年取地方文献，死因传说未作定论
 research_status: compiled
-research_checked_at: '2026-10-24'
-research_note: '本档由 CBDB 骨架生成（DB21 批次·第二批）：入仕（examination: jinshi）、任职、卒年均据 CBDB 数据库条目挂 s0010。夺魁名次断言不写 rank_detail（CBDB 只载「进士及第」不载名次）。叙事、籍贯考据与正史复核待后续批次。'
+research_checked_at: '2026-11-27'
+research_note: 2026-11-27 A1 批2核《文献通考》《宋季三朝政要》《元史·熊朋耒传》及金华地方文献。夺魁与入元授官有一手/权威编纂依据；乡居、赈恤和卒年按方志 secondary。籍贯由义乌补正。
 cbdb_id: 38426

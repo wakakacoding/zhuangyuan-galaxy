@@ -1,22 +1,68 @@
 id: z0520
 name: 張懋修
+zi: 维时
+hao: 斗枢
 dynasty: ming
 exam_year: 1580
 reign: 万历八年
 native_hist: 湖廣荊州府江陵县
 native_modern: 湖北省荆州市
 ke_ci: 万历八年庚辰科
-bio_short: 明1580 年状元。本档为 CBDB 骨架档（DB21 批次·第二批），仅收录 CBDB 有据的入仕、任职与卒年条目，叙事性内容待补。
+rank_detail: 一甲第一名
+bio_short: 万历八年状元，张居正第三子，授翰林院修撰。其父当国时，兄弟先后高中，科场公正性由此受到时人议论。张居正死后家被抄，张懋修削籍为民，长兄敬修自缢，他投井、绝食未死，后与兄嗣修同被发配。天启间张居正案昭雪后获归，崇祯时复官，并搜集整理《张居正全集》。
 tags:
-  - DB21骨架档
+  - 张居正之子
+  - 抄家戍边
+  - 墨卿谈乘
 events:
   - year: 1580
     type: 夺魁
     title: 万历八年庚辰科状元
-    description: 'CBDB 入仕记录：examination: jinshi，科年与本站名录一致。'
-    source_id: s0010
+    description: 《明史·选举志》载，神宗初张居正当国，五年其子嗣修以一甲第二人及第，至八年其子懋修以一甲第一人及第。辅臣子弟相继高中引发时人关于科场公正的争论，御史魏允贞疏陈时弊而被谪。
+    source_id: s0058
+    evidence: primary
+  - year: 1584
+    type: 贬谪
+    title: 张居正家被抄，削籍戍边
+    description: 万历十二年诏查抄张居正家产，长兄张敬修不胜刑自缢。张懋修冤愤投井未死，又绝食数日不死，后与二兄张嗣修同被发配边远。其家族由首辅荣耀骤入政治清算。
+    source_id: s0071
     evidence: secondary
+  - year_label: 天启—崇祯年间
+    precision: range
+    type: 授官
+    title: 父案昭雪，归乡复官
+    description: 泰昌元年张懋修上疏陈父冤，天启二年张居正被准复原职、予祭葬，张懋修自戍地归乡。崇祯三年公论昭雪，恢复其官职。后搜集整理父亲遗文，成《张居正全集》，并著《墨卿谈乘》。
+    source_id: s0071
+    evidence: secondary
+  - year: 1634
+    type: 卒
+    title: 卒于家
+    description: 卒年据方志年谱，明史张居正传及选举志不载其卒事，故维持secondary，不混入正史引文。
+    source_id: s0071
+    evidence: secondary
+career:
+  highest:
+    office: 翰林院修撰
+    category: 翰林文教
+    year: 1580
+    source_id: s0058
+    note: 科举名录所记夺魁后授官
+  last:
+    office: 翰林院修撰（昭雪后复官）
+    year: 1630
+    source_id: s0071
+    note: 方志年谱记崇祯三年恢复官职
+  whereabouts:
+    category: 归隐或讲学
+    year: 1630
+    source_id: s0071
+    note: 归乡后整理文献著述
+  death:
+    category: 待核
+    year: 1634
+    source_id: s0071
+    note: 具体卒年取方志年谱，非明史直接系年
 research_status: compiled
-research_checked_at: '2026-10-24'
-research_note: '本档由 CBDB 骨架生成（DB21 批次·第二批）：入仕（examination: jinshi）、任职、卒年均据 CBDB 数据库条目挂 s0010。夺魁名次断言不写 rank_detail（CBDB 只载「进士及第」不载名次）。叙事、籍贯考据与正史复核待后续批次。'
+research_checked_at: '2026-11-27'
+research_note: 2026-11-27 A1 批2核《明史·选举志》《明史·张居正传》及《湖广通志》相关张懋修材料。夺魁用正史；抄家、昭雪、著述与卒年按方志年谱secondary，避免把家族传记细节全部冒充明史原文。
 cbdb_id: 206482

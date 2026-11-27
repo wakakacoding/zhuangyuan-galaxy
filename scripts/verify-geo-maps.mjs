@@ -38,8 +38,8 @@ const EXPECT = {
 const DYNASTIES = Object.keys(EXPECT);
 const TOTAL_BYTES = 87215;
 const QING_MD5_UNCHANGED = '49498d55b611438b1f6ae16893340ace';
-const EXPECT_ASSIGNED = 422;
-const EXPECT_POINTS = 422;
+const EXPECT_ASSIGNED = 423;
+const EXPECT_POINTS = 423;
 const BBOX_TOL = 0.02;
 
 // ---------- 小工具 ----------
@@ -193,7 +193,7 @@ const songMd5 = md5(readFileSync(join(mapsDir, 'song.json')));
 const liaoMd5 = md5(readFileSync(join(mapsDir, 'liao.json')));
 info('辽/宋 同源', songMd5 === liaoMd5 ? `仍同 md5 ${liaoMd5.slice(0, 8)}…（结构性，重切不解决）` : '已不同');
 
-// ---------- 6. 点面归属（414 点 / 316 归属 / 0 变化） ----------
+// ---------- 6. 点面归属（423 点 / 423 归属 / 0 变化） ----------
 let assignedNow = 0;
 let assignedBase = 0;
 let changed = 0;
@@ -221,7 +221,7 @@ if (existsSync(geoFile)) {
   check('geo.json regions 无「流求/琉球/台湾」', badRegion.length === 0, badRegion.join('; ') || '0 条');
   const cov = geo.coverage ?? {};
   const covAssigned = Object.values(cov).reduce((n, c) => n + (c.assigned ?? 0), 0);
-  check('geo.json coverage.assigned 合计 = 316', covAssigned === EXPECT_ASSIGNED, `实际 ${covAssigned}`);
+  check(`geo.json coverage.assigned 合计 = ${EXPECT_ASSIGNED}`, covAssigned === EXPECT_ASSIGNED, `实际 ${covAssigned}`);
   info('coverage.liao.assigned', String(cov.liao?.assigned ?? 'n/a'));
 } else {
   info('点面归属', `未找到 ${geoFile}，跳过`);

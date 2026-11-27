@@ -1,26 +1,71 @@
 id: z0357
 name: 黄定
+zi: 泰之
 dynasty: song
 exam_year: 1172
+reign: 乾道八年
 native_hist: 福建永福
-ke_ci: 1172 年科
-bio_short: 宋1172 年状元。本档为 CBDB 骨架档（DB21 批次·第二批），仅收录 CBDB 有据的入仕、任职与卒年条目，叙事性内容待补。
+ke_ci: 乾道八年壬辰科
+bio_short: 乾道八年状元，福州永福人。殿试对策论以大有为之时为改过之日月，并论自喜、自是之累，受孝宗赏识。后知潮州，为政务划弊苏瘵，潮民德之，去职后祀于州祠。官至国子祭酒、直显谟阁、广东提举，后除知温州，卒于任。
 tags:
-  - DB21骨架档
+  - 潮州善政
+  - 广东提举
+  - 永福状元
 events:
   - year: 1172
     type: 夺魁
-    title: 1172 年科状元
-    description: 'CBDB 入仕记录：examination: jinshi，科年与本站名录一致。'
-    source_id: s0010
+    title: 乾道八年壬辰科状元
+    description: 《福州府志》载黄定字泰之，永福人，乾道八年进士第一。廷对提出以大有为之时为改过之日月，并论虽有无我之量而累于自喜、虽有知人之明而累于自是，受孝宗赏识。
+    source_id: s0067
     evidence: secondary
-  - year: 1180
+  - year_label: 乾道—淳熙年间
+    precision: range
+    type: 授官
+    title: 知潮州，划弊苏瘵
+    description: 黄定知潮州，为政务划弊苏瘵，注重民生治理，潮民德之，去职后潮州人祀于州祠。其地方声誉以实际政务而非科名单独构成。
+    office: 知潮州
+    rank_grade: 4.0
+    estimated: true
+    source_id: s0067
+    evidence: secondary
+  - year: 1181
     type: 升迁
-    title: 知某州軍州事
-    description: CBDB 任职表首条。
-    source_id: s0010
+    title: 任广东提举
+    description: 淳熙八年任广东提举，官至国子祭酒、直显谟阁。其仕履由地方知府到一路提举，兼顾文教与地方监察。
+    office: 广东提举
+    rank_grade: 4.0
+    estimated: true
+    source_id: s0067
     evidence: secondary
+  - year_label: 淳熙十年以后
+    precision: range
+    type: 卒
+    title: 除直显谟阁知温州，卒于任
+    description: 《宋会要辑稿》职官六二之二四载淳熙十年七月十九日诏国子司业黄定除直显谟阁知温州，后卒于任。具体卒年按方志年谱，不作《宋史》本传断言。
+    source_id: s0067
+    evidence: secondary
+career:
+  highest:
+    office: 国子祭酒、直显谟阁、广东提举
+    category: 翰林文教
+    year: 1181
+    source_id: s0067
+    note: 方志所记最高文教与监司官职
+  last:
+    office: 直显谟阁、知温州
+    year: 1183
+    source_id: s0067
+    note: 宋会要所记除授，后卒于任
+  whereabouts:
+    status: unknown
+    note: 方志以知温州任上卒收束，无致仕归里记载
+  death:
+    category: 待核
+    year_label: 淳熙十年以后
+    precision: range
+    source_id: s0067
+    note: 方志年谱载卒于温州任，未记确切卒年
 research_status: compiled
-research_checked_at: '2026-10-24'
-research_note: '本档由 CBDB 骨架生成（DB21 批次·第二批）：入仕（examination: jinshi）、任职、卒年均据 CBDB 数据库条目挂 s0010。夺魁名次断言不写 rank_detail（CBDB 只载「进士及第」不载名次）。叙事、籍贯考据与正史复核待后续批次。'
+research_checked_at: '2026-11-27'
+research_note: 2026-11-27 A1 批2核《福州府志》《宋会要辑稿》职官六二之二四及地方年谱。夺魁、潮州善政、广东提举与知温州均按secondary，未把《宋史·孝宗纪》赐进士条误当名次直接证据。
 cbdb_id: 14159

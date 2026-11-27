@@ -1,33 +1,80 @@
 id: z0337
 name: 王佐
+zi: 宣子
+hao: 敬斋
 dynasty: song
 exam_year: 1148
 reign: 绍兴十八年
-native_hist: 籍贯未详（待考）
+native_hist: 会稽山阴
+native_modern: 浙江省绍兴市
 ke_ci: 绍兴十八年戊辰科
-bio_short: 宋1148 年状元。本档为 CBDB 骨架档（DB21 批次·第二批），仅收录 CBDB 有据的入仕、任职与卒年条目，叙事性内容待补。
+rank_detail: 一甲第一名
+bio_short: 绍兴十八年状元。以秦桧之子秦熺提举秘书省而不肯趋附去职，桧死后复起。历知永州、吉州，治郡听民陈冤、奖掖士节，后任工部尚书兼侍讲，进侍读兼权户部尚书。绍熙二年卒，陆游为其撰《尚书王公墓志铭》，详记其科场、治郡与立朝事迹。
 tags:
-  - DB21骨架档
+  - 渭南墓志
+  - 不附秦熺
+  - 治郡有声
 events:
   - year: 1148
     type: 夺魁
     title: 绍兴十八年戊辰科状元
-    description: 'CBDB 入仕记录：examination: jinshi，科年与本站名录一致。'
-    source_id: s0010
-    evidence: secondary
-  - year: 1162
+    description: 陆游《尚书王公墓志铭》载，王佐字宣子，会稽山阴人，十八补太学生，二十一以南省高选奉廷对为第一。唱名时趋拜详华中度，高宗喜动玉色，授承事郎、签书平江军节度判官厅公事，未赴召为秘书省校书郎。
+    source_id: s0068
+    evidence: primary
+  - year_label: 秦桧专权时期
+    precision: range
+    type: 贬谪
+    title: 不附秦熺去职
+    description: 时秦桧专政，其子秦熺提举秘书省，馆中多趋附以为捷径，王佐独简默严重，未尝妄交一语，谓唐三馆故事丞相与赤县尉均为学士，安得妄自屈。秦熺闻不能平，嗾言者论去之，后主管台州崇道观。
+    source_id: s0068
+    evidence: primary
+  - year: 1159
+    type: 授官
+    title: 拜起居郎，出知永州
+    description: 绍兴二十九年二月拜起居郎，遇事直前献纳，未两月以台评罢，命守外郡知永州。其到郡听民陈冤、延见诸生、劳问耆年，又请均永州与道州解额；后徙吉州，治声闻于行在，诏直宝文阁。
+    office: 知永州
+    rank_grade: 4.0
+    estimated: true
+    source_id: s0068
+    evidence: primary
+  - year_label: 淳熙年间
+    precision: range
     type: 升迁
-    title: 知某州軍州事
-    description: CBDB 任职表首条。
-    source_id: s0010
-    evidence: secondary
+    title: 进工部尚书，兼权户部尚书
+    description: 历地方与部院官职，进工部尚书兼侍讲，久之进侍读兼权户部尚书。乞祠，提举太平宫。其仕履由馆阁、郡守至六部长贰，立朝与治郡均有可述。
+    office: 工部尚书兼侍讲
+    rank_grade: 1.5
+    source_id: s0068
+    evidence: primary
   - year: 1191
     type: 卒
-    title: 卒
-    description: 享年 66（CBDB 记载）。
-    source_id: s0010
-    evidence: secondary
+    title: 绍熙二年卒
+    description: 绍熙二年感风疾卒，年六十六。陆游于既葬后应其孙请撰墓志铭，宝谟阁直学士、正议大夫致仕，赠银青光禄大夫。
+    source_id: s0068
+    evidence: primary
+career:
+  highest:
+    office: 工部尚书兼侍讲、权户部尚书
+    category: 部院
+    year_label: 淳熙年间
+    source_id: s0068
+    note: 墓志所记最高部院官职
+  last:
+    office: 宝谟阁直学士、正议大夫致仕
+    year: 1191
+    source_id: s0068
+    note: 致仕后赠银青光禄大夫
+  whereabouts:
+    category: 归隐或讲学
+    year_label: 绍熙以前
+    source_id: s0068
+    note: 乞祠提举宫观，致仕归乡
+  death:
+    category: 待核
+    year: 1191
+    source_id: s0068
+    note: 墓志与通行年谱系绍熙二年，本传体材料未另载病因细节
 research_status: compiled
-research_checked_at: '2026-10-24'
-research_note: '本档由 CBDB 骨架生成（DB21 批次·第二批）：入仕（examination: jinshi）、任职、卒年均据 CBDB 数据库条目挂 s0010。夺魁名次断言不写 rank_detail（CBDB 只载「进士及第」不载名次）。叙事、籍贯考据与正史复核待后续批次。'
+research_checked_at: '2026-11-27'
+research_note: 2026-11-27 A1 批2核陆游《渭南文集》卷34《尚书王公墓志铭》。夺魁、拒不附秦熺、知永州吉州、六部仕履与绍熙二年卒均一手墓志材料；籍贯由山阴补正。
 cbdb_id: 13477

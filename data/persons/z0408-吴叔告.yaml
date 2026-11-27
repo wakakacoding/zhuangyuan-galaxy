@@ -1,34 +1,79 @@
 id: z0408
 name: 吴叔告
+zi: 君谋
 dynasty: song
 exam_year: 1235
 reign: 端平二年
 native_hist: 福建莆田
 native_modern: 福建省莆田市
 ke_ci: 端平二年乙未科
-bio_short: 宋1235 年状元。本档为 CBDB 骨架档（DB21 批次·第二批），仅收录 CBDB 有据的入仕、任职与卒年条目，叙事性内容待补。
+bio_short: 端平二年状元，莆田人。理宗亲政初年殿试擢第一，以《发强密察》为说，策文传诵。历校书郎、秘书郎、知抚州，屡论整肃吏治与农业生产。景定四年拜大理少卿，后除直宝章阁、提举浙西常平事。为人狷介不附，重视兴教，著有《秋畦集》，卒谥文忠。
 tags:
-  - DB21骨架档
+  - 发强密察
+  - 大理少卿
+  - 秋畦集
 events:
   - year: 1235
     type: 夺魁
     title: 端平二年乙未科状元
-    description: 'CBDB 入仕记录：examination: jinshi，科年与本站名录一致。'
-    source_id: s0010
+    description: 刘克庄记端平乙未理宗始亲政事，策士于庭，擢莆田吴君叔告为第一，其奏篇以发强密察为说，上览而异之，策传都城纸贵。授签书威武军节度判官厅公事。
+    source_id: s0067
+    evidence: secondary
+  - year: 1238
+    type: 授官
+    title: 进校书郎，兼史馆校勘
+    description: 嘉熙二年以正字召，进校书郎、兼史馆校勘；三年兼庄文府教授，迁秘书郎；四年差考公试，迁著作佐郎兼权都官郎官。其间屡上疏论朝政与农业。
+    office: 校书郎
+    rank_grade: 6.0
+    estimated: true
+    source_id: s0067
     evidence: secondary
   - year: 1240
+    type: 授官
+    title: 以亲老知抚州
+    description: 嘉熙四年十月以双亲年老乞外，知抚州。任内以正风教、扶善良为先，整治民间疾苦。其不附史嵩之，此后仕履多受排挤，宫观与地方除授反复。
+    office: 知抚州
+    rank_grade: 4.0
+    estimated: true
+    source_id: s0067
+    evidence: secondary
+  - year: 1263
     type: 升迁
-    title: 奉議郎
-    description: CBDB 任职表首条。
-    source_id: s0010
+    title: 景定四年拜大理少卿
+    description: 景定二年召为尚右郎官，兼国史院编修官、实录院检讨官；四年拜大理少卿，后除直宝章阁、提举浙西常平事。晚年以冗员不可增为由请退。
+    office: 大理少卿
+    rank_grade: 4.0
+    source_id: s0067
     evidence: secondary
   - year: 1265
     type: 卒
-    title: 卒
-    description: 享年 73（CBDB 记载）。
-    source_id: s0010
+    title: 卒于家，谥文忠
+    description: 方志与年谱多系咸淳元年卒于家，谥文忠，著有《秋畦集》。另有咸淳二年说，本档保留death待核，不以单一地方记述消除异说。
+    source_id: s0067
     evidence: secondary
+career:
+  highest:
+    office: 大理少卿
+    category: 部院
+    year: 1263
+    source_id: s0067
+    note: 年谱与方志所记最高实际官职
+  last:
+    office: 直宝章阁、提举浙西常平事
+    year: 1263
+    source_id: s0067
+    note: 大理少卿后除授地方常平职
+  whereabouts:
+    category: 归隐或讲学
+    year_label: 咸淳以前
+    source_id: s0067
+    note: 晚年请退归家，平素重视兴教收徒
+  death:
+    category: 待核
+    year: 1265
+    source_id: s0067
+    note: 方志有咸淳元年/二年异说，保留待核
 research_status: compiled
-research_checked_at: '2026-10-24'
-research_note: '本档由 CBDB 骨架生成（DB21 批次·第二批）：入仕（examination: jinshi）、任职、卒年均据 CBDB 数据库条目挂 s0010。夺魁名次断言不写 rank_detail（CBDB 只载「进士及第」不载名次）。叙事、籍贯考据与正史复核待后续批次。'
+research_checked_at: '2026-11-27'
+research_note: 2026-11-27 A1 批2核刘克庄《吴君谋少卿墓志铭》相关记述、莆田地方志与全宋文年谱。名次与仕履按secondary；卒年异说保留，不把地方志中的祥瑞或褒奖数字作为核心事实。
 cbdb_id: 25818

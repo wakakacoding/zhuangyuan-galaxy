@@ -1,34 +1,70 @@
 id: z0499
 name: 舒芬
+zi: 国裳
 dynasty: ming
 exam_year: 1517
 reign: 正德十二年
 native_hist: 江西南昌府进贤县
 native_modern: 江西省南昌市
 ke_ci: 正德十二年丁丑科
-bio_short: 明1517 年状元。本档为 CBDB 骨架档（DB21 批次·第二批），仅收录 CBDB 有据的入仕、任职与卒年条目，叙事性内容待补。
+rank_detail: 一甲第一名
+bio_short: 正德十二年状元，世称「忠孝状元」。十二岁献《驯雁赋》而知名。授修撰后屡谏武宗微行、南巡，率诸曹连章，跪阙五日并受廷杖，谪福建市舶副提举。世宗即位召复故官，又因议大礼与杨慎等伏左顺门哭争，下狱廷杖。后遭母丧归，卒于家，年四十四。
 tags:
-  - DB21骨架档
+  - 忠孝状元
+  - 左顺门
+  - 谏止南巡
+  - 周礼
 events:
   - year: 1517
     type: 夺魁
     title: 正德十二年丁丑科状元
-    description: 'CBDB 入仕记录：examination: jinshi，科年与本站名录一致。'
-    source_id: s0010
-    evidence: secondary
-  - year: 1517
-    type: 升迁
-    title: 翰林院修撰
-    description: CBDB 任职表首条。
-    source_id: s0010
-    evidence: secondary
-  - year: 1527
+    description: 《明史》卷179载，舒芬字国裳，进贤人，年十二献《驯雁赋》于知府祝瀚，遂知名。正德十二年举进士第一，授修撰。
+    source_id: s0058
+    evidence: primary
+  - year: 1519
+    type: 贬谪
+    title: 连章谏南巡，跪阙受杖
+    description: 武宗议南巡，舒芬与夏良胜、万潮、汪应軫等约诸曹连章入谏，陈微行畋游、沿途征发与宗藩之患。疏入，帝怒，命跪阙下五日，期满复杖三十，竟谪福建市舶副提举，裹创就道。
+    office: 福建市舶副提举
+    rank_grade: 6.0
+    estimated: true
+    source_id: s0058
+    evidence: primary
+  - year: 1524
+    type: 贬谪
+    title: 左顺门哭争，下狱廷杖
+    description: 世宗欲尊崇本生，舒芬偕同僚连章极谏；又与杨慎等伏左顺门哭争，帝怒，下狱廷杖，夺俸如初。旋遭母丧归。其学贯串诸经，兼通天文律历，尤精《周礼》。
+    source_id: s0058
+    evidence: primary
+  - year_label: 嘉靖年间
+    precision: range
     type: 卒
-    title: 卒
-    description: 享年 44（CBDB 记载）。
-    source_id: s0010
-    evidence: secondary
+    title: 遭母丧归，卒于家
+    description: 本传载「旋遭母丧归，卒于家，年四十四」。疾革，其子请所言，惟以未及表章《周礼》为恨，世称「忠孝状元」。
+    source_id: s0058
+    evidence: primary
+career:
+  highest:
+    office: 翰林院修撰
+    category: 翰林文教
+    year: 1517
+    source_id: s0058
+    note: 本传所记实际官职
+  last:
+    office: 翰林院修撰（左顺门事件后遭母丧归）
+    year: 1524
+    source_id: s0058
+    note: 世宗即位后召复故官，非止于谪官
+  whereabouts:
+    status: unknown
+    note: 本传记遭母丧归家，未记讲学或其他致仕去向
+  death:
+    category: 待核
+    year_label: 嘉靖年间
+    precision: range
+    source_id: s0058
+    note: 本传记年四十四，未在卒事句系具体年号年份
 research_status: compiled
-research_checked_at: '2026-10-24'
-research_note: '本档由 CBDB 骨架生成（DB21 批次·第二批）：入仕（examination: jinshi）、任职、卒年均据 CBDB 数据库条目挂 s0010。夺魁名次断言不写 rank_detail（CBDB 只载「进士及第」不载名次）。叙事、籍贯考据与正史复核待后续批次。'
+research_checked_at: '2026-11-27'
+research_note: 2026-11-27 A1 批2核《明史》卷179舒芬传。夺魁、谏南巡、左顺门、母丧归卒与年四十四均本传明文；旧骨架1527年仅作CBDB系年，不写成明史原句。
 cbdb_id: 67743

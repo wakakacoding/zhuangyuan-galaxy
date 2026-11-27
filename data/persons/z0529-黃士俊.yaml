@@ -6,23 +6,65 @@ reign: 万历三十五年
 native_hist: 廣東廣州府顺德县
 native_modern: 广东省广州市
 ke_ci: 万历三十五年丁未科
-bio_short: 明1607 年状元。本档为 CBDB 骨架档（DB21 批次·第二批），仅收录 CBDB 有据的入仕、任职与卒年条目，叙事性内容待补。
+rank_detail: 一甲第一名
+bio_short: 万历三十五年状元，顺德人。授修撰，历官礼部尚书，崇祯九年入阁，累加少傅，后予告归。父母俱在堂，锦衣侍养，时人以为荣。唐王以原官召未赴，后又相永明王，因年迈难以决事屡为台省论列，辞归而卒。
 tags:
-  - DB21骨架档
+  - 崇祯阁臣
+  - 永明王相
+  - 锦衣侍养
 events:
   - year: 1607
     type: 夺魁
     title: 万历三十五年丁未科状元
-    description: 'CBDB 入仕记录：examination: jinshi，科年与本站名录一致。'
-    source_id: s0010
-    evidence: secondary
-  - year: 1607
+    description: 《明史》卷253载，黄士俊顺德人，万历三十五年殿试第一，授修撰，历官礼部尚书。
+    source_id: s0058
+    evidence: primary
+  - year: 1636
     type: 升迁
-    title: 翰林院修撰
-    description: CBDB 任职表首条。
-    source_id: s0010
-    evidence: secondary
+    title: 崇祯九年入阁
+    description: 崇祯九年与贺逢圣等入阁，累加少傅。后予告归，父母俱在堂，黄士俊以锦衣侍养，乡里以此为荣。
+    office: 礼部尚书、内阁大学士
+    rank_grade: 1.0
+    source_id: s0058
+    evidence: primary
+  - year_label: 南明时期
+    precision: range
+    type: 致仕
+    title: 唐王召未赴，后相永明王
+    description: 唐王以原官召，黄士俊未赴。后相永明王，因年迈不能决事，数为台省论列，最终辞归。其晚节跨越崇祯、唐王与永明王多个政权阶段。
+    source_id: s0058
+    evidence: primary
+  - year_label: 南明时期
+    precision: range
+    type: 卒
+    title: 辞归而卒
+    description: 本传以「辞归而卒」收束，未载具体卒年。旧骨架无卒年记录，本档不借地方生卒表补作正史断言。
+    source_id: s0058
+    evidence: primary
+career:
+  highest:
+    office: 礼部尚书、内阁大学士
+    category: 宰辅与执政
+    year: 1636
+    source_id: s0058
+    note: 本传明文，累加少傅
+  last:
+    office: 永明王相
+    year_label: 南明时期
+    source_id: s0058
+    note: 后相永明王，年迈辞归
+  whereabouts:
+    category: 归隐或讲学
+    year_label: 南明时期
+    source_id: s0058
+    note: 辞归而卒，未记其他去向
+  death:
+    category: 待核
+    year_label: 南明时期
+    precision: range
+    source_id: s0058
+    note: 本传未系具体卒年
 research_status: compiled
-research_checked_at: '2026-10-24'
-research_note: '本档由 CBDB 骨架生成（DB21 批次·第二批）：入仕（examination: jinshi）、任职、卒年均据 CBDB 数据库条目挂 s0010。夺魁名次断言不写 rank_detail（CBDB 只载「进士及第」不载名次）。叙事、籍贯考据与正史复核待后续批次。'
+research_checked_at: '2026-11-27'
+research_note: 2026-11-27 A1 批2核《明史》卷253黄士俊传。殿试第一、礼部尚书、崇祯入阁、侍养与南明仕履均本传明文；卒年不强补。
 cbdb_id: 64943

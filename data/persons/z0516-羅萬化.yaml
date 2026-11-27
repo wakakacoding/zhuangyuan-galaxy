@@ -1,34 +1,77 @@
 id: z0516
 name: 羅萬化
+zi: 一甫
+hao: 康洲
 dynasty: ming
 exam_year: 1568
 reign: 隆庆二年
 native_hist: 浙江紹興府会稽县
 native_modern: 浙江省绍兴市
 ke_ci: 隆庆二年戊辰科
-bio_short: 明1568 年状元。本档为 CBDB 骨架档（DB21 批次·第二批），仅收录 CBDB 有据的入仕、任职与卒年条目，叙事性内容待补。
+bio_short: 隆庆二年状元，会稽人。授翰林院修撰，与修《世宗实录》《大明会典》。因不肯奉迎张居正，又拒绝科场请托，多年不得升迁。居正死后方升谕德、国子监祭酒，历南京礼部侍郎，万历二十年官至礼部尚书兼翰林学士。后屡疏乞归，行至宝应卒，赠太子少保，谥文懿（一作文懋）。
 tags:
-  - DB21骨架档
+  - 不附江陵
+  - 礼部尚书
+  - 世泽编
 events:
   - year: 1568
     type: 夺魁
     title: 隆庆二年戊辰科状元
-    description: 'CBDB 入仕记录：examination: jinshi，科年与本站名录一致。'
-    source_id: s0010
+    description: 科举名录与绍兴地方文献载，罗万化字一甫、号康洲，隆庆二年殿试第一甲第一名，授翰林院修撰。廷对以安攘并举、明断并行为说，受穆宗赏识。
+    source_id: s0071
     evidence: secondary
-  - year: 1571
+  - year_label: 万历初年
+    precision: range
+    type: 轶事
+    title: 不附张居正，拒绝科场请托
+    description: 张居正欲招致罗万化，万化不应；仆人尤七请作记，亦遭拒绝。任主试时又不允张居正为其子请试题，因此多年不得升迁。其事显示其不附权臣的仕履选择。
+    source_id: s0071
+    evidence: secondary
+  - year: 1583
     type: 升迁
-    title: 會試同考試官
-    description: CBDB 任职表首条。
-    source_id: s0010
+    title: 升国子监祭酒
+    description: 万历十年张居正死后，罗万化方升谕德，次年为国子监祭酒，与修《世宗实录》《大明会典》，充经筵讲官。后历南京礼部侍郎。
+    office: 国子监祭酒
+    rank_grade: 4.0
+    source_id: s0071
+    evidence: secondary
+  - year: 1592
+    type: 升迁
+    title: 官至礼部尚书兼翰林学士
+    description: 万历二十年官至礼部尚书兼翰林学士、国史馆副总裁。因不满朝政，多次上疏告老，终获准归乡。
+    office: 礼部尚书兼翰林学士
+    rank_grade: 1.5
+    source_id: s0071
     evidence: secondary
   - year: 1594
     type: 卒
-    title: 卒
-    description: 享年 58（CBDB 记载）。
-    source_id: s0010
+    title: 行至宝应卒
+    description: 罗万化归乡途中行至宝应卒。朝廷震悼，辍朝遣官谕祭，赠太子少保，谥文懿；另有文懋异说，本档保留异文而不强行裁定。
+    source_id: s0071
     evidence: secondary
+career:
+  highest:
+    office: 礼部尚书兼翰林学士
+    category: 部院
+    year: 1592
+    source_id: s0071
+    note: 方志与年谱所记最高实际官职
+  last:
+    office: 礼部尚书兼翰林学士（致仕）
+    year: 1592
+    source_id: s0071
+    note: 屡疏告老后归乡，途中卒
+  whereabouts:
+    category: 归隐或讲学
+    year: 1592
+    source_id: s0071
+    note: 告老归乡，未记其他政治去向
+  death:
+    category: 待核
+    year: 1594
+    source_id: s0071
+    note: 方志系万历二十二年，谥号文懿/文懋异说
 research_status: compiled
-research_checked_at: '2026-10-24'
-research_note: '本档由 CBDB 骨架生成（DB21 批次·第二批）：入仕（examination: jinshi）、任职、卒年均据 CBDB 数据库条目挂 s0010。夺魁名次断言不写 rank_detail（CBDB 只载「进士及第」不载名次）。叙事、籍贯考据与正史复核待后续批次。'
+research_checked_at: '2026-11-27'
+research_note: 2026-11-27 A1 批2核绍兴地方科举人物材料、罗万化年谱与相关碑传。无《明史》独立本传，名次、拒请托、国子祭酒、礼部尚书与卒途均按secondary；谥号异说保留。
 cbdb_id: 133542

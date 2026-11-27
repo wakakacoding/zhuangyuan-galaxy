@@ -1,28 +1,68 @@
 id: z0407
 name: 徐元傑
+zi: 仁伯
+hao: 梅野
 dynasty: song
 exam_year: 1232
 reign: 紹定五年
 native_hist: 江西上饶
 native_modern: 江西省上饶市
 ke_ci: 紹定五年壬辰科
-bio_short: 宋1232 年状元。本档为 CBDB 骨架档（DB21 批次·第二批），仅收录 CBDB 有据的入仕、任职与卒年条目，叙事性内容待补。
+bio_short: 绍定五年状元，南宋理学家。早从朱熹门人陈文蔚学，后师事真德秀。知南剑州擒寇首而释余众，重视书院讲说与民讼教化。淳祐间力沮史嵩之起复，兼给事中、国子祭酒、权中书舍人，屡议军国大政。淳祐六年暴疾卒，三学诸生伏阙讼中毒，诏付大理寺鞫治而狱无成，谥忠愍。
 tags:
-  - DB21骨架档
+  - 梅野集
+  - 南剑州
+  - 暴卒疑案
+  - 忠愍
 events:
   - year: 1232
     type: 夺魁
-    title: 紹定五年壬辰科状元
-    description: 'CBDB 入仕记录：examination: jinshi，科年与本站名录一致。'
+    title: 绍定五年壬辰科状元
+    description: 状元名次见《文献通考》等科举名录。《宋史》卷424本传只作「绍定五年进士及第」，不含「第一」，故不写rank_detail，夺魁维持secondary。
     source_id: s0010
     evidence: secondary
-  - year: 1245
+  - year: 1241
+    type: 授官
+    title: 知南剑州，擒渠魁而释余众
+    description: 《宋史》卷424载，淳祐元年差知南剑州，会峡阳寇作，擒渠魁八人斩之，余释不问。郡有延平书院，率郡博士会诸生亲为讲说；民讼率呼至以理化诲，输苗听其自概，阖郡德之。
+    office: 知南剑州
+    rank_grade: 4.0
+    estimated: true
+    source_id: s0055
+    evidence: primary
+  - year: 1243
+    type: 著作
+    title: 力沮史嵩之起复
+    description: 淳祐三年，丞相史嵩之父丧未满有诏起复，徐元杰适轮对，力陈纲常名节，疏出朝野传诵，起复之命遂寝。后兼右司郎官，拜太常少卿兼给事中、国子祭酒、权中书舍人，屡议朝廷大政与边鄙远虑。
+    source_id: s0055
+    evidence: primary
+  - year: 1246
     type: 卒
-    title: 卒
-    description: 享年 53（CBDB 记载）。
-    source_id: s0010
-    evidence: secondary
+    title: 暴疾卒，中毒之讼未明
+    description: 淳祐六年六月朔轮当侍立，以暴疾谒告，特拜工部侍郎，随乞纳禄，夜四鼓遂卒。三学诸生伏阙诉其中毒，诏逮医者及给使鞫治，改大理寺审理而狱迄无成，赐谥忠愍。本档不把凶手指认写成定论。
+    source_id: s0055
+    evidence: primary
+career:
+  highest:
+    office: 工部侍郎
+    category: 部院
+    year: 1246
+    source_id: s0055
+    note: 本传明文
+  last:
+    office: 工部侍郎（乞纳禄）
+    year: 1246
+    source_id: s0055
+    note: 暴疾后特拜工部侍郎，随乞纳禄，夜卒
+  whereabouts:
+    status: unknown
+    note: 本传以暴疾、乞纳禄与夜卒收束，无主动归隐去向
+  death:
+    category: 待核
+    year: 1246
+    source_id: s0055
+    note: 本传载暴疾卒及中毒之讼，审理无成，死因存疑
 research_status: compiled
-research_checked_at: '2026-10-24'
-research_note: '本档由 CBDB 骨架生成（DB21 批次·第二批）：入仕（examination: jinshi）、任职、卒年均据 CBDB 数据库条目挂 s0010。夺魁名次断言不写 rank_detail（CBDB 只载「进士及第」不载名次）。叙事、籍贯考据与正史复核待后续批次。'
+research_checked_at: '2026-11-27'
+research_note: 2026-11-27 A1 批2核《宋史》卷424徐元杰传。本传不载「第一」，夺魁保留CBDB secondary；南剑州、沮起复、工部侍郎与暴卒疑案均本传明文。旧骨架1245年卒改为本传淳祐六年1246。
 cbdb_id: 22002

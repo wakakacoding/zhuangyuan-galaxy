@@ -1,26 +1,66 @@
 id: z0490
 name: 錢福
+zi: 与谦
+hao: 鹤滩
 dynasty: ming
 exam_year: 1490
+reign: 弘治三年
 native_hist: 南直隸松江府华亭县
-ke_ci: 1490 年科
-bio_short: 明1490 年状元。本档为 CBDB 骨架档（DB21 批次·第二批），仅收录 CBDB 有据的入仕、任职与卒年条目，叙事性内容待补。
+ke_ci: 弘治三年庚戌科
+bio_short: 弘治三年状元，华亭人，号鹤滩。幼颖异，八岁能属文，会试第一，廷对策三千言，授翰林院修撰。弘治六年同考会试后以疾乞归，放意山水，后以大计罢。其诗文敏捷，有《鹤滩稿》，《明日歌》即见集中，弘治十七年卒。
 tags:
-  - DB21骨架档
+  - 鹤滩稿
+  - 明日歌
+  - 会元状元
 events:
   - year: 1490
     type: 夺魁
-    title: 1490 年科状元
-    description: 'CBDB 入仕记录：examination: jinshi，科年与本站名录一致。'
-    source_id: s0010
+    title: 弘治三年会试、殿试皆第一
+    description: 《鹤滩先生遗事》载钱福字与谦，家近放鹤滩因自号，弱冠补博士弟子，年二十六举于乡，三十魁省试，及奉廷对赐进士第一人。《明孝宗实录》载弘治三年三月授第一甲进士钱福为翰林院修撰。
+    source_id: s0071
+    evidence: secondary
+  - year: 1493
+    type: 致仕
+    title: 同考会试后以疾乞归
+    description: 钱福夺魁后声名著盛，工书法，远近以笺版乞题者无虚日。弘治六年同考会试，后以疾乞归，放意山水间，饮酒无度，其诗文以敏捷见长。
+    source_id: s0071
+    evidence: secondary
+  - year_label: 弘治年间
+    precision: range
+    type: 贬谪
+    title: 大计罢官
+    description: 遗事以「三年告归，又四年以大计罢」记其登第后仕履。钱福在翰林时间不长，后因考察被黜，不复以状元身份推演其长期升迁。
+    source_id: s0071
     evidence: secondary
   - year: 1504
     type: 卒
-    title: 卒
-    description: 享年 43（CBDB 记载）。
-    source_id: s0010
+    title: 弘治十七年卒
+    description: 遗事记大计罢后「又七年而终」，与1490年登第后十四年相合，为弘治十七年。其《明日歌》见《鹤滩稿》卷一，后世选本文字略有差异。
+    source_id: s0071
     evidence: secondary
+career:
+  highest:
+    office: 翰林院修撰
+    category: 翰林文教
+    year: 1490
+    source_id: s0071
+    note: 明实录与遗事所记实际官职
+  last:
+    office: 翰林院修撰（大计罢）
+    year_label: 弘治年间
+    source_id: s0071
+    note: 告归后又被大计罢
+  whereabouts:
+    category: 归隐或讲学
+    year: 1493
+    source_id: s0071
+    note: 乞归后放意山水、从事诗文
+  death:
+    category: 待核
+    year: 1504
+    source_id: s0071
+    note: 遗事按登第后十四年推得，具体卒年仍属后出汇编
 research_status: compiled
-research_checked_at: '2026-10-24'
-research_note: '本档由 CBDB 骨架生成（DB21 批次·第二批）：入仕（examination: jinshi）、任职、卒年均据 CBDB 数据库条目挂 s0010。夺魁名次断言不写 rank_detail（CBDB 只载「进士及第」不载名次）。叙事、籍贯考据与正史复核待后续批次。'
+research_checked_at: '2026-11-27'
+research_note: 2026-11-27 A1 批2核《鹤滩先生遗事》《明孝宗实录》弘治三年授官条及《鹤滩稿》。无《明史》本传，全部按secondary；不把语文教材异文当作原作版本依据。
 cbdb_id: 133132

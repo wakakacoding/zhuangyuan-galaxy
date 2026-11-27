@@ -1,22 +1,70 @@
 id: z0492
 name: 朱希周
+zi: 懋忠
 dynasty: ming
 exam_year: 1496
 reign: 弘治九年
 native_hist: 南直隸蘇州府崑山县
 native_modern: 江苏省苏州市
 ke_ci: 弘治九年丙辰科
-bio_short: 明1496 年状元。本档为 CBDB 骨架档（DB21 批次·第二批），仅收录 CBDB 有据的入仕、任职与卒年条目，叙事性内容待补。
+rank_detail: 一甲第一名
+bio_short: 弘治九年状元，昆山人徙吴县。孝宗喜其姓名擢为第一，授修撰，官至南京吏部尚书。议大礼时数与其长争执，左顺门伏阙，又请宽释系狱诸臣。嘉靖六年大计京官，拒绝以黜革言官塞责，力称疾乞休。林居三十年，荐举三十余疏不复起，卒年八十四，谥恭靖。
 tags:
-  - DB21骨架档
+  - 左顺门
+  - 南京吏部尚书
+  - 恭靖
 events:
   - year: 1496
     type: 夺魁
-    title: 弘治九年丙辰科状元
-    description: 'CBDB 入仕记录：examination: jinshi，科年与本站名录一致。'
-    source_id: s0010
-    evidence: secondary
+    title: 孝宗喜其姓名，擢为第一
+    description: 《明史》卷191载，朱希周字懋忠，昆山人徙吴县。希周举弘治九年进士，孝宗喜其姓名，擢为第一，授修撰，进侍讲，充经筵讲官。
+    source_id: s0058
+    evidence: primary
+  - year: 1524
+    type: 贬谪
+    title: 议大礼，左顺门伏阙
+    description: 嘉靖三年议大礼，朱希周率郎中余才、汪必东等疏谏，反对去本生之号。群臣相率诣左顺门跪伏，希周亦偕跪伏以请，帝怒，命与何孟春等俱待罪，庶僚多系诏狱。后又请早宽缧绁以襄大典，不纳。
+    source_id: s0058
+    evidence: primary
+  - year: 1527
+    type: 致仕
+    title: 大计不黜言官，称疾乞休
+    description: 嘉靖六年大计京官，桂萼以议礼嫌希周，责其畏势曲庇。希周答南京六科止七人，实无可去者，不能因言路私之，也不能避嫌诛责塞责，因力称疾乞休，温旨许之，仍敕有司岁给夫廪。
+    office: 南京吏部尚书
+    rank_grade: 1.5
+    source_id: s0058
+    evidence: primary
+  - year_label: 嘉靖年间
+    precision: range
+    type: 卒
+    title: 林居三十年，卒年八十四
+    description: 林居三十年，中外论荐者三十余疏，竟不复起。性恭谨，不妄取予，卒年八十四，赠太子少保，谥恭靖。
+    source_id: s0058
+    evidence: primary
+career:
+  highest:
+    office: 南京吏部尚书
+    category: 部院
+    year: 1525
+    source_id: s0058
+    note: 左顺门事件次年由左侍郎迁南京吏部尚书
+  last:
+    office: 南京吏部尚书（致仕）
+    year: 1527
+    source_id: s0058
+    note: 嘉靖六年称疾乞休
+  whereabouts:
+    category: 归隐或讲学
+    year: 1527
+    source_id: s0058
+    note: 林居三十年，不再起用
+  death:
+    category: 待核
+    year_label: 嘉靖年间
+    precision: range
+    source_id: s0058
+    note: 本传记卒年八十四，未在此句系具体年号年份
 research_status: compiled
-research_checked_at: '2026-10-24'
-research_note: '本档由 CBDB 骨架生成（DB21 批次·第二批）：入仕（examination: jinshi）、任职、卒年均据 CBDB 数据库条目挂 s0010。夺魁名次断言不写 rank_detail（CBDB 只载「进士及第」不载名次）。叙事、籍贯考据与正史复核待后续批次。'
+research_checked_at: '2026-11-27'
+research_note: 2026-11-27 A1 批2核《明史》卷191朱希周传。夺魁、议礼伏阙、南京吏部尚书、嘉靖六年乞休与林居三十年均本传明文，career 分类按实际官职而非旧 final_category。
 cbdb_id: 28807

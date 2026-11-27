@@ -1,34 +1,74 @@
 id: z0523
 name: 焦竑
+zi: 弱侯
+hao: 澹园
 dynasty: ming
 exam_year: 1589
 reign: 万历十七年
 native_hist: 南直隸應天府江宁县
 native_modern: 江苏省南京市
 ke_ci: 万历十七年己丑科
-bio_short: 明1589 年状元。本档为 CBDB 骨架档（DB21 批次·第二批），仅收录 CBDB 有据的入仕、任职与卒年条目，叙事性内容待补。
+rank_detail: 一甲第一名
+bio_short: 万历十七年状元，明代学者。为诸生已有盛名，从耿定向学，复质疑罗汝芳。授翰林修撰，讨习国朝典章，任皇长子讲官，启发问难以进学。万历二十五年主顺天乡试被劾，谪福宁州同知，大计复镌秩，遂不出。博极群书，古文典正驯雅，讲学以罗汝芳为宗，万历四十八年卒，年八十，后谥文端。
 tags:
-  - DB21骨架档
+  - 澹园集
+  - 皇长子讲官
+  - 博学
 events:
   - year: 1589
     type: 夺魁
-    title: 万历十七年己丑科状元
-    description: 'CBDB 入仕记录：examination: jinshi，科年与本站名录一致。'
-    source_id: s0010
-    evidence: secondary
-  - year: 1589
-    type: 升迁
-    title: 翰林院修撰
-    description: CBDB 任职表首条。
-    source_id: s0010
-    evidence: secondary
+    title: 万历十七年殿试第一
+    description: 《明史》卷288载，焦竑字弱侯，江宁人，为诸生有盛名，从督学御史耿定向学，复质疑于罗汝芳。万历十七年始以殿试第一人官翰林修撰，益讨习国朝典章。
+    source_id: s0058
+    evidence: primary
+  - year_label: 万历年间
+    precision: range
+    type: 授官
+    title: 任皇长子讲官，启发问难
+    description: 焦竑为皇长子讲官，主张博学审问功用维均，愿殿下不耻下问。讲《舜典》举「稽于众，舍己从人」为问，又举「上帝降衷，若有恒性」启导，皇长子答问无滞。尝采古储君事为《养正图说》。
+    office: 翰林修撰、皇长子讲官
+    rank_grade: 5.0
+    estimated: true
+    source_id: s0058
+    evidence: primary
+  - year: 1597
+    type: 贬谪
+    title: 主顺天乡试被劾，谪福宁州同知
+    description: 万历二十五年主顺天乡试，举子曹蕃等九人文多险诞语，竑被劾，谪福宁州同知。岁余大计复镌秩，竑遂不出。其负盛名而疏直，政府亦恶之。
+    office: 福宁州同知
+    rank_grade: 6.0
+    estimated: true
+    source_id: s0058
+    evidence: primary
   - year: 1620
     type: 卒
-    title: 卒
-    description: 享年 80（CBDB 记载）。
-    source_id: s0010
-    evidence: secondary
+    title: 万历四十八年卒，年八十
+    description: 焦竑博极群书，自经史至稗官杂说无不淹贯，集名《澹园》，讲学以汝芳为宗，而善定向兄弟及李贽。万历四十八年卒，年八十。熹宗时以先朝讲读恩复官赠谕德，福王时追谥文端。
+    source_id: s0058
+    evidence: primary
+career:
+  highest:
+    office: 翰林修撰、皇长子讲官
+    category: 翰林文教
+    year_label: 万历年间
+    source_id: s0058
+    note: 本传所记实际文教官职
+  last:
+    office: 福宁州同知
+    year: 1597
+    source_id: s0058
+    note: 被劾谪官后再镌秩，遂不出
+  whereabouts:
+    category: 归隐或讲学
+    year: 1597
+    source_id: s0058
+    note: 谪后不复出，以学问著述为主
+  death:
+    category: 待核
+    year: 1620
+    source_id: s0058
+    note: 本传明载万历四十八年卒，年八十
 research_status: compiled
-research_checked_at: '2026-10-24'
-research_note: '本档由 CBDB 骨架生成（DB21 批次·第二批）：入仕（examination: jinshi）、任职、卒年均据 CBDB 数据库条目挂 s0010。夺魁名次断言不写 rank_detail（CBDB 只载「进士及第」不载名次）。叙事、籍贯考据与正史复核待后续批次。'
+research_checked_at: '2026-11-27'
+research_note: 2026-11-27 A1 批2核《明史》卷288焦竑传。夺魁、皇长子讲官、乡试谪官、学术与卒年均本传明文；卒年不扩写为其他文献的虚岁差异。
 cbdb_id: 65804

@@ -1,28 +1,77 @@
 id: z0524
 name: 翁正春
+zi: 兆震
 dynasty: ming
 exam_year: 1592
 reign: 万历二十年
 native_hist: 福建福州府侯官县
 native_modern: 福建省福州市
 ke_ci: 万历二十年壬辰科
-bio_short: 明1592 年状元。本档为 CBDB 骨架档（DB21 批次·第二批），仅收录 CBDB 有据的入仕、任职与卒年条目，叙事性内容待补。
+rank_detail: 一甲第一名
+bio_short: 万历二十年状元，侯官人，此前为龙溪教谕。历少詹事、礼部左侍郎，献清君心、遵祖制、振国纪、信臣僚、宝贤才、谨财用、恤民命、重边防八箴。又议宗藩封爵、贵妃葬地、代王储位与琉球入贡，主张礼制与边防并重。天启元年起礼部尚书，因忤魏忠贤再乞归，加太子少保驰传还里，后卒，谥文简。
 tags:
-  - DB21骨架档
+  - 八箴
+  - 礼部尚书
+  - 龙溪教谕
 events:
   - year: 1592
     type: 夺魁
     title: 万历二十年壬辰科状元
-    description: 'CBDB 入仕记录：examination: jinshi，科年与本站名录一致。'
-    source_id: s0010
-    evidence: secondary
-  - year: 1607
+    description: 《明史》卷216载，翁正春字兆震，侯官人，万历中为龙溪教谕，二十年擢进士第一，授修撰，累迁少詹事。其与曹鼐分别为以典史、教谕冠廷对者。
+    source_id: s0058
+    evidence: primary
+  - year: 1611
+    type: 著作
+    title: 万寿节献八箴
+    description: 万历三十八年九月拜礼部左侍郎，代吴道南署部事。明年秋万寿节，正春献八箴：清君心、遵祖制、振国纪、信臣僚、宝贤才、谨财用、恤民命、重边防，帝不省。
+    source_id: s0058
+    evidence: primary
+  - year_label: 万历年间
+    precision: range
+    type: 著作
+    title: 议宗藩、贵妃葬与琉球入贡
+    description: 吉王请封支子为郡王，正春以条例止本爵；王贵妃久不卜葬，正春力争不可因烦费俭天下；代王欲废长子，正春集众议使长子得立。琉球使臣多倭人、贡物多倭器，正春主张拒绝或量留土物，帝是之。
+    source_id: s0058
+    evidence: primary
+  - year: 1621
+    type: 升迁
+    title: 起礼部尚书，忤魏忠贤再归
+    description: 天启元年起礼部尚书、协理詹事府事，抗论忤魏忠贤被旨谯责。明年再疏乞归，帝以正春曾为皇祖讲官，特加太子少保、赐敕驰传。时正春年逾七十，母百岁，率子孙奉觞上寿，乡闾艳之。
+    office: 礼部尚书
+    rank_grade: 1.5
+    source_id: s0058
+    evidence: primary
+  - year_label: 天启年间
+    precision: range
     type: 卒
-    title: 卒
-    description: 享年 62（CBDB 记载）。
-    source_id: s0010
-    evidence: secondary
+    title: 归里后卒，谥文简
+    description: 本传记归里未几卒，崇祯初谥文简。旧骨架以CBDB系1607年，早于天启复出，显然不合，本批取消该具体年。
+    source_id: s0058
+    evidence: primary
+career:
+  highest:
+    office: 礼部尚书
+    category: 部院
+    year: 1621
+    source_id: s0058
+    note: 本传明文
+  last:
+    office: 礼部尚书（太子少保致仕）
+    year: 1622
+    source_id: s0058
+    note: 再疏乞归，赐敕驰传
+  whereabouts:
+    category: 归隐或讲学
+    year: 1622
+    source_id: s0058
+    note: 归里奉母，未再起用
+  death:
+    category: 待核
+    year_label: 天启年间
+    precision: range
+    source_id: s0058
+    note: 本传仅记归里未几卒；旧1607年与天启仕履冲突
 research_status: compiled
-research_checked_at: '2026-10-24'
-research_note: '本档由 CBDB 骨架生成（DB21 批次·第二批）：入仕（examination: jinshi）、任职、卒年均据 CBDB 数据库条目挂 s0010。夺魁名次断言不写 rank_detail（CBDB 只载「进士及第」不载名次）。叙事、籍贯考据与正史复核待后续批次。'
+research_checked_at: '2026-11-27'
+research_note: 2026-11-27 A1 批2核《明史》卷216翁正春传。夺魁、八箴、礼制诸议、天启礼部尚书与归里均本传明文。旧骨架1607年卒明显早于天启元年，已改 range，不沿用。
 cbdb_id: 123782
